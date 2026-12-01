@@ -115,9 +115,11 @@ const [all,CG,QR]=await Promise.all([get('certificates'),get('certificate-groups
 
 const L=(v,l)=>v&&typeof v==='object'?(v[l]??v.en??''):(v??'');
 const artPick=a=>a.langs[lang]||a.langs[a.primary]||a.langs.en||a.langs.ar||{};
-const artCard=a=>{const x=artPick(a);return h('a',{class:'art-card',href:`${R}articles/${a.slug}/`},
+const artCard=a=>{const x=artPick(a);return h('a',{class:'art-card'+(a.cover?' has-cover':''),href:`${R}articles/${a.slug}/`},
+ a.cover?h('span',{class:'art-thumb'},img(a.cover,x.title,{width:1600,height:900})):null,
+ h('div',{class:'art-body'},
  h('p',{class:'art-meta'},h('time',{datetime:a.date},fmtDate(a.date)),h('span',{class:'dot'},'·'),h('span',{},`${x.minutes} ${ui('minRead')}`),a.draft?h('span',{class:'badge'},ui('draftNote')):null),
- h('h3',{dir:'auto'},x.title),h('p',{class:'mut',dir:'auto'},x.summary),(x.tags||a.tags)?.length?chips(x.tags||a.tags):null)};
+ h('h3',{dir:'auto'},x.title),h('p',{class:'mut',dir:'auto'},x.summary),(x.tags||a.tags)?.length?chips(x.tags||a.tags):null))};
 const artUrl=a=>((site?.siteUrl)||location.origin+'/').replace(/\/$/,'')+`/articles/${a.slug}/`;
 const shareRow=(a,v)=>{const u=artUrl(a),tx=v.title,
  links=[['whatsapp','WhatsApp',`https://wa.me/?text=${encodeURIComponent(tx+' '+u)}`],
