@@ -14,7 +14,7 @@ const path=p=>R+(p==='home'?'':p+'/');
 const asset=p=>/^https:/.test(p)?p:R+p;
 const ph=alt=>h('div',{class:'ph',role:'img','aria-label':alt},ui('imgMissing'));
 const img=(p,alt,a={})=>p?h('img',{src:asset(p),alt,loading:'lazy',decoding:'async',...a,onerror(){this.replaceWith(ph(alt))}}):ph(alt);
-const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08}):null;
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -40px 0px'}):null;
 const rv=e=>{e.classList.add('rv');io?io.observe(e):e.classList.add('in');return e};
 const sec=(title,body,cls='')=>rv(h('section',{class:'sec '+cls},h('div',{class:'wrap'},title&&h('h2',{},title),body)));
 const head=x=>h('section',{class:'phead'},h('div',{class:'wrap'},h('h1',{},x)));
