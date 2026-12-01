@@ -7,7 +7,8 @@ import {readFileSync, writeFileSync} from 'fs';
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i18n.json'),
       SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'),
-      TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json');
+      TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json'),
+      CG = J('data/certificate-groups.json');
 const SITE = J('data/site.json').siteUrl;
 const lang = 'en', ui = k => I[lang][k] ?? I.en[k] ?? k, t = v => v && typeof v === 'object' ? v[lang] ?? v.en ?? '' : v ?? '';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -63,10 +64,15 @@ const pages = {
     head(ui('portfolio')),
     sec(null, PR.length ? `<div class="grid">${PR.map(p => `<a class="card" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(p.title))}</h3><p class="mut">${esc(t(p.shortDescription))}</p></a>`).join('')}</div>` : `<p class="empty">${esc(ui('soon'))}</p>`)
   ],
-  certifications: () => [
-    head(ui('certifications')),
-    sec(null, CF.length ? `<div class="grid">${CF.map(c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p></article>`).join('')}</div>` : `<p class="empty">${esc(ui('emptyCerts'))}</p>`)
-  ],
+  certifications: () => {
+    const card = c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}${c.featured ? `<span class="badge">${esc(ui('featured'))}</span>` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p>${c.description ? `<p class="mut small clamp3">${esc(t(c.description))}</p>` : ''}</article>`;
+    const group = gr => {
+      const items = CF.filter(c => c.group === gr.id),
+            body = `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${gr.intro ? `<p class="mut">${esc(t(gr.intro))}</p>` : ''}${items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''}`;
+      return sec(t(gr.title), body);
+    };
+    return [head(ui('certifications')), CG.intro ? sec(null, `<p class="lead">${esc(t(CG.intro))}</p>`) : '', ...CG.groups.map(group), CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
+  },
   social: () => {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
     S.forEach(s => (g[s.type === 'personal' ? 'Personal' : s.category] ??= []).push(s));
