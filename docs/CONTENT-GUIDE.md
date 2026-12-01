@@ -70,3 +70,13 @@ draft: false
 - إضافة مقال من الموبايل: GitHub > `content/articles` > Add file > Create new file > اكتب الاسم `my-article.ar.md` > الصق القالب > Commit changes. بعد ما النشر يخلص، المقال يبقى على `/articles/my-article/`.
 - رابط المقال `/articles/<slug>/` ثابت وبيدخل في كل بوستات السوشيال، فبلاش تغيّر الـ`slug` بعد النشر لأنه بيكسر كل الروابط اللي اتنشرت. لو محتاج تعدّل عنوان المقال عدّل `title` بس.
 - صفحة المقال بتولّد لوحدها بيانات المشاركة (Open Graph) وبيانات Article لمحركات البحث، وفيها بلوك الكاتب وأزرار مشاركة (واتساب، فيسبوك، X، لينكدإن، تليجرام، ونسخ الرابط).
+
+
+## Certificate verification barcodes
+
+A certificate record can carry a `credentialUrl`. When it does, `scripts/build-certs.mjs`
+renders a QR of that exact URL into `data/cert-qr.json` at build time, and the
+certifications page shows it: scannable on the card, and as a clickable, labelled link in
+the certificate view next to the verify button. A record without `credentialUrl` gets no
+barcode at all - never a code that leads nowhere. `scripts/validate.mjs` rejects a
+`credentialUrl` that is not https.
