@@ -1,3 +1,4 @@
+import {mdToHtml,stripFm} from './md.mjs';
 const D=document,H=D.documentElement,R=H.dataset.root,PAGE=H.dataset.page;
 const DEV=['localhost','127.0.0.1'].includes(location.hostname)&&location.search.includes('sample');
 const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{return null}};
@@ -22,8 +23,10 @@ const btn=(href,txt,p)=>h('a',{class:'btn'+(p?' p':''),href},txt);
 const chips=a=>h('ul',{class:'tags'},a.map(x=>h('li',{class:'tag'},t(x))));
 const logo=()=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',{width:900,height:600}));
 const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono','aria-hidden':'true'},s.icon)))));
-const copy=(txt,label)=>{const b=h('button',{class:'btn sm','aria-label':`${ui('copy')} ${label}`,onclick:async()=>{try{await navigator.clipboard.writeText(txt);b.textContent=ui('copied');D.getElementById('st').textContent=ui('copied')}catch{b.textContent='!'}setTimeout(()=>{b.textContent=ui('copy');D.getElementById('st').textContent=''},1600)}},ui('copy'));return b};
-const NAV=['home','services','information','portfolio','certifications','social','contact'];
+const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'btn sm','aria-label':`${base} ${label}`,onclick:async()=>{try{await navigator.clipboard.writeText(txt);b.textContent=ui('copied');D.getElementById('st').textContent=ui('copied')}catch{b.textContent='!'}setTimeout(()=>{b.textContent=base;D.getElementById('st').textContent=''},1600)}},base);return b};
+const NAV=['home','services','information','portfolio','articles','certifications','social','contact'];
+const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateString(l==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch{return d}};
+const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
 const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},t(P.professionalName)),
  h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
  h('button',{id:'lt',class:'btn sm',lang:lang==='en'?'ar':'en',onclick:async()=>{lang=lang==='en'?'ar':'en';ls('lang',lang);await render();D.getElementById('lt')?.focus()}},lang==='en'?'العربية':'English'));
@@ -105,6 +108,57 @@ const [all,CG]=await Promise.all([get('certificates'),get('certificate-groups')]
   h('select',{'aria-label':ui('sortBy'),onchange:e=>{st.sort=e.target.value;draw()}},[['featured','featured'],['new','newest'],['old','oldest'],['title','title']].map(([v,k])=>h('option',{value:v},ui(k)))));
  draw();return[head(ui('certifications')),CG?.intro?sec(null,h('p',{class:'lead'},t(CG.intro))):null,sec(null,h('div',{},all.length?bar:null,n)),...boxes.map(b=>b.s),msg,CG?.outro?sec(null,h('p',{class:'mut small'},t(CG.outro))):null,dlg]}
 
+
+const L=(v,l)=>v&&typeof v==='object'?(v[l]??v.en??''):(v??'');
+const artPick=a=>a.langs[lang]||a.langs[a.primary]||a.langs.en||a.langs.ar||{};
+const artCard=a=>{const x=artPick(a);return h('a',{class:'art-card',href:`${R}articles/${a.slug}/`},
+ h('p',{class:'art-meta'},h('time',{datetime:a.date},fmtDate(a.date)),h('span',{class:'dot'},'·'),h('span',{},`${x.minutes} ${ui('minRead')}`),a.draft?h('span',{class:'badge'},ui('draftNote')):null),
+ h('h3',{dir:'auto'},x.title),h('p',{class:'mut',dir:'auto'},x.summary),(x.tags||a.tags)?.length?chips(x.tags||a.tags):null)};
+const artUrl=a=>((site?.siteUrl)||location.origin+'/').replace(/\/$/,'')+`/articles/${a.slug}/`;
+const shareRow=(a,v)=>{const u=artUrl(a),tx=v.title,
+ links=[['whatsapp','WhatsApp',`https://wa.me/?text=${encodeURIComponent(tx+' '+u)}`],
+  ['facebook','Facebook',`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`],
+  ['x','X',`https://x.com/intent/tweet?url=${encodeURIComponent(u)}&text=${encodeURIComponent(tx)}`],
+  ['linkedin','LinkedIn',`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`],
+  ['telegram','Telegram',`https://t.me/share/url?url=${encodeURIComponent(u)}&text=${encodeURIComponent(tx)}`]];
+ return h('div',{class:'share'},h('span',{class:'share-lab'},ui('share')),
+  links.map(([k,label,url])=>ext(url,'btn sm',label)),copy(u,ui('copyLink'),ui('copyLink')));};
+const byline=(a,v)=>h('div',{class:'byline'},
+ img('assets/profile/4-about-800.webp',L(P.professionalName,v.lang),{class:'avatar',loading:'eager'}),
+ h('div',{class:'byline-txt'},h('a',{class:'byline-name',href:path('information')},L(P.professionalName,v.lang)),
+  h('p',{class:'small mut'},v.byline||L(P.bio.short,v.lang)),
+  h('p',{class:'art-meta'},h('time',{datetime:a.date},fmtDate(a.date,v.lang)),h('span',{class:'dot'},'·'),h('span',{},`${v.minutes} ${uiL('minRead',v.lang)}`),a.draft?h('span',{class:'badge'},uiL('draftNote',v.lang)):null)));
+const authorCard=v=>h('aside',{class:'card author'},
+ img('assets/profile/4-about-800.webp',L(P.professionalName,v.lang),{class:'avatar lg'}),
+ h('div',{},h('p',{class:'gold small'},ui('writtenBy')),h('h3',{},L(P.professionalName,v.lang)),
+  h('p',{class:'mut small'},L(P.bio.official,v.lang)),
+  h('div',{class:'cta'},btn(path('information'),ui('about')),btn(path('contact'),ui('contactCta'),1)),
+  socials()));
+
+async function articles(){
+ const all=(await get('articles'))||[];
+ return[head(ui('articles')),sec(null,h('div',{},h('p',{class:'lead'},ui('articlesIntro')),all.length?h('div',{class:'art-list'},all.map(artCard)):empty(ui('noArticles'))))]}
+
+async function article(){
+ const all=(await get('articles'))||[],forced=new URLSearchParams(location.search).get('lang'),
+  slug=decodeURIComponent(location.pathname.replace(/\/+$/,'').split('/').pop()),a=all.find(x=>x.slug===slug);
+ if(!a)return[head(ui('notFound')),sec(null,h('div',{},empty(ui('notFound')),h('p',{class:'mt'},btn(path('articles'),ui('allArticles')))))];
+ const v=a.langs[forced]||a.langs[lang]||a.langs[a.primary]||a.langs.en||a.langs.ar,other=Object.keys(a.langs).find(k=>k!==v.lang),
+  raw=await fetch(R+v.file).then(r=>r.ok?r.text():'').catch(()=>''),
+  body=h('div',{class:'prose',lang:v.lang,dir:v.lang==='ar'?'rtl':'ltr'});
+ body.innerHTML=mdToHtml(stripFm(raw));
+ const rel=all.filter(x=>x.slug!==a.slug).slice(0,3);
+ const wrap=h('div',{class:'art-head',lang:v.lang,dir:v.lang==='ar'?'rtl':'ltr'},
+  byline(a,v),
+  h('p',{class:'lead'},v.summary),
+  shareRow(a,v),body,
+  a.platforms?.length?h('p',{class:'small mut mt'},ui('alsoOn')+': '+a.platforms.map(p=>p.label).join(' · ')):null,
+  authorCard(v),
+  h('div',{class:'art-lang'},
+   other?h('a',{class:'btn sm',href:`${R}articles/${a.slug}/?lang=${other}`},ui(other==='ar'?'readInAr':'readInEn')):null,
+   h('a',{class:'btn',href:path('articles')},ui('allArticles'))));
+ return[head(v.title),sec(null,wrap),rel.length?sec(ui('moreArticles'),h('div',{class:'art-list'},rel.map(artCard))):null]}
+
 async function social(){
  const order=['Professional','Personal','Technical','Content','Communication'],g={};S.forEach(s=>(g[s.type==='personal'?'Personal':s.category]??=[]).push(s));
  return[head(ui('social')),...[...order,...Object.keys(g).filter(k=>!order.includes(k))].filter(k=>g[k]).map(k=>sec(ui(k.toLowerCase()),grid(g[k].map(s=>ext(s.url,'card soc-card',h('span',{class:'mono','aria-hidden':'true'},s.icon),h('strong',{},s.platform),h('span',{class:'mut',dir:'ltr'},s.username),s.description?h('span',{class:'small'},t(s.description)):null))),k==='Personal'?'paper':''))]}
@@ -121,7 +175,7 @@ async function services(){
  const tBlk=g=>tm&&tm[g]?h('div',{class:'card'},h('h3',{},ui(g==='foundation'?'pkFndTitle':'pkOpsTitle')),h('ul',{class:'feat'},(tm[g][lang]||tm[g].en||[]).map(x=>h('li',{},x)))):null;
  return[head(ui('services')),sec(null,svGrid(sv||[])),sec(ui('packages'),h('div',{},grp('foundation','pkFndTitle','pkFndIntro','pkFndNote'),grp('operations','pkOpsTitle','pkOpsIntro','pkOpsNote'),h('p',{class:'small mut mt'},ui('estNote')))),tm?sec(ui('termsTitle'),h('div',{class:'two'},tBlk('foundation'),tBlk('operations'))):null]}
 
-const pages={home,services,information,portfolio,certifications,social,contact};
+const pages={home,services,information,portfolio,articles,article,certifications,social,contact};
 async function render(){
  H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';const $=i=>D.getElementById(i);
  $('hdr').replaceChildren(header());
