@@ -1,6 +1,7 @@
 [
   {
     "id": "nti-blue-team-bootcamp",
+    "group": "cybersecurity",
     "title": {
       "en": "Blue Team Cyber Security Boot Camp",
       "ar": "معسكر الأمن السيبراني للفريق الأزرق (Blue Team)"
@@ -26,7 +27,54 @@
     "image": "assets/certificates/cybersecurity/nti-blue-team-bootcamp.webp"
   },
   {
+    "id": "rowad-business-model",
+    "group": "rowad",
+    "title": {
+      "en": "Building a Business Model",
+      "ar": "بناء نموذج العمل"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "The nine building blocks of any business, drawing the idea on a Business Model Canvas, analysing existing models, communicating the idea, and bringing partners, customers and stakeholders into a model that works.",
+      "ar": "ما معنى نموذج العمل ولماذا هو أساس أي مشروع، واللبنات التسع التي يقوم عليها أي عمل تجاري، وكيف تُرسم فكرة المشروع على لوحة نموذج العمل، وتحليل النماذج القائمة، وتوصيل الفكرة بفعالية، وإشراك الشركاء والعملاء وأصحاب المصلحة في بناء نموذج ناجح."
+    }
+  },
+  {
+    "id": "rowad-idea-to-project",
+    "group": "rowad",
+    "title": {
+      "en": "From Idea to Project in 30 Days",
+      "ar": "من فكرة إلى مشروع"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Takes a founder from idea to a project in 30 days. The ministry publishes this description together with Business Development in Startups: the development mindset, reading the financial position, strategy and the first-deal tactic, stakeholder mapping, the first meeting and the pitch, objections and negotiation through to closing.",
+      "ar": "البرنامج الذي ينقل الفكرة إلى مشروع في 30 يومًا. تنشر الوزارة وصفه مع «تطوير الأعمال في الشركات الناشئة» في فقرة واحدة، ويشمل ما تنشره: بناء عقلية العمل على التطوير، وقراءة الوضع المالي، واختيار الاستراتيجية وتكتيك الصفقة الأولى، والتواصل مع أصحاب المصلحة، والاجتماعات الأولى والعرض التقديمي، وإدارة الاعتراضات والتفاوض حتى الإغلاق."
+    }
+  },
+  {
     "id": "riyada-2030-startup-finance",
+    "group": "rowad",
     "title": {
       "en": "Financial Management in Startups",
       "ar": "الإدارة المالية في الشركات الناشئة"
@@ -52,7 +100,284 @@
     "image": "assets/certificates/other/riyada-2030-startup-finance.webp"
   },
   {
+    "id": "rowad-effective-leadership",
+    "group": "rowad",
+    "title": {
+      "en": "Effective Leadership Skills",
+      "ar": "مهارات القيادة الفعالة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Running an effective team, delegation that enables the team, a healthy work-life balance, the academic theory behind leadership styles and techniques, a broad set of practical tools, and choosing the right delegation style for each situation.",
+      "ar": "إدارة فريق عمل بفعالية، والتفويض الذي يمكّن الفريق، والتوازن الصحي بين العمل والحياة، والنظريات الأكاديمية وراء أساليب القيادة وتقنياتها، وبناء مجموعة واسعة من الأدوات العملية، والفرق بين أنماط التفويض واختيار النمط المناسب لكل موقف."
+    }
+  },
+  {
+    "id": "rowad-idea-validation",
+    "group": "rowad",
+    "title": {
+      "en": "Startup Idea Validation",
+      "ar": "اختبار الفكرة للشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Identifying the target customer professionally before the company is built: who it is for, and which idea deserves to be built on. The ministry publishes this description together with Building a Startup Brand.",
+      "ar": "تحديد العميل المستهدف باحتراف قبل بناء الشركة: لمن تُبنى، وأي فكرة تستحق أن يُبنى عليها مشروع. وتنشر الوزارة وصف هذا البرنامج مع «بناء العلامة التجارية للشركات الناشئة» في فقرة واحدة."
+    }
+  },
+  {
+    "id": "rowad-business-development",
+    "group": "rowad",
+    "title": {
+      "en": "Business Development in Startups",
+      "ar": "تطوير الأعمال في الشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Published together with From Idea to Project in 30 Days. Covers the development mindset, strategy and the first-deal tactic, isolating key stakeholders, cold email and calls, turning referrals into meetings, first meetings and positioning, building and delivering the pitch, pre-sales, objections and relationships, deal terms and negotiation through closing, then execution and expanding signed deals.",
+      "ar": "تنشر الوزارة وصفه مع «من فكرة إلى مشروع» في فقرة واحدة، ويغطي: عقلية العمل على التطوير، والاستراتيجية وتكتيك الصفقة الأولى، وعزل أصحاب المصلحة الرئيسيين، والبريد والمكالمات الباردة، وتحويل التوصيات إلى اجتماعات، والاجتماعات الأولى وتحديد المواقع وبناء العرض وتنفيذه، وأساليب ما قبل البيع، وإدارة الاعتراضات والعلاقات وشروط الصفقة والتفاوض والإغلاق، ثم التنفيذ وتوسيع الصفقات الموقعة."
+    }
+  },
+  {
+    "id": "rowad-startup-brand",
+    "group": "rowad",
+    "title": {
+      "en": "Building a Startup Brand",
+      "ar": "بناء العلامة التجارية للشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Techniques for a brand name that sticks, the basics of colour and typography, using images to raise value while keeping one consistent experience, designing a good logo on a budget, and building a mood board the way professionals do.",
+      "ar": "أفضل تقنيات اختيار اسم علامة يعلق في الذاكرة، وأساسيات الألوان والطباعة لاختيار التركيبة المناسبة، واستخدام الصور لرفع القيمة مع الحفاظ على تجربة متسقة، وتصميم شعار جيد في حدود الميزانية، وبناء لوحة مزاج كما يفعل المحترفون."
+    }
+  },
+  {
+    "id": "rowad-investment-readiness",
+    "group": "rowad",
+    "title": {
+      "en": "Investment Readiness",
+      "ar": "جاهزية الشركة للحصول على استثمار"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Whether investment suits you, its effect on your startup, the minimum five requirements for raising, the different types of investor, and how to find the right one.",
+      "ar": "هل الاستثمار مناسب لك، وما أثره على شركتك الناشئة، والحد الأدنى من المتطلبات الخمسة للحصول على استثمار، وأنواع المستثمرين المختلفة، وكيف تجد المستثمر المناسب."
+    }
+  },
+  {
+    "id": "rowad-effective-teams",
+    "group": "rowad",
+    "title": {
+      "en": "Building Effective Work Teams",
+      "ar": "بناء فرق عمل فعالة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Entrepreneurship & Finance",
+    "featured": false,
+    "description": {
+      "en": "Building and developing the team inside a startup. The ministry lists it among the second-phase topics as building and developing startup teams.",
+      "ar": "برنامج من الحملة حول بناء فريق العمل داخل الشركة الناشئة وتطويره. تدرجه الوزارة في موضوعات المرحلة الثانية باسم «بناء وتطوير فرق العمل في الشركات الناشئة»."
+    }
+  },
+  {
+    "id": "hp-life-selling-online",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Selling Online",
+      "ar": "البيع عبر الإنترنت"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
+      "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
+    }
+  },
+  {
+    "id": "hp-life-business-communications",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Business Communications",
+      "ar": "عمليات التواصل في العمل"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
+      "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
+    }
+  },
+  {
+    "id": "hp-life-unique-value-proposition",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Unique Value Proposition",
+      "ar": "مقترح القيمة الفريدة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
+      "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
+    }
+  },
+  {
+    "id": "hp-life-crm",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Customer Relationship Management",
+      "ar": "علاقات العملاء"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
+      "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
+    }
+  },
+  {
+    "id": "hp-life-pricing",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Pricing",
+      "ar": "تحديد الأسعار"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
+      "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
+    }
+  },
+  {
+    "id": "hp-life-social-entrepreneurship",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Social Entrepreneurship",
+      "ar": "ريادة الأعمال الاجتماعية"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
+      "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
+    }
+  },
+  {
     "id": "hp-life-social-media-marketing",
+    "group": "digital-marketing",
     "title": {
       "en": "Social Media Marketing",
       "ar": "التسويق عبر شبكات التواصل الاجتماعي"
@@ -77,5 +402,97 @@
       "Facebook advertising"
     ],
     "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp"
+  },
+  {
+    "id": "hp-life-art-of-sales",
+    "group": "digital-marketing",
+    "title": {
+      "en": "The Art of Sales: Fundamentals of Selling",
+      "ar": "أساسيات فن البيع"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
+      "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
+    }
+  },
+  {
+    "id": "hp-life-success-mindset",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Success Mindset",
+      "ar": "العقلية الناجحة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
+      "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
+    }
+  },
+  {
+    "id": "hp-life-effective-leadership",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Effective Leadership",
+      "ar": "القيادة الفعّالة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
+      "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
+    }
+  },
+  {
+    "id": "hp-life-target-audience",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Getting Started: Who Is Your Target Audience?",
+      "ar": "البداية: ما جمهورك المستهدف؟"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
+      "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
+    }
   }
 ]
