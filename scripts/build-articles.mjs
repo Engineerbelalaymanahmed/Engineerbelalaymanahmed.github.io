@@ -46,6 +46,7 @@ for (const file of readdirSync(DIR).sort()) {
   a.date = a.date || meta.date;
   if (meta.tags?.length) a.tags = meta.tags;
   if (meta.cover) a.cover = meta.cover;
+  if (meta.og) a.og = meta.og;
   if (meta.platforms?.length) a.platforms = meta.platforms.map(p => { const [label, url] = String(p).split('|'); return {label: label.trim(), url: (url || '').trim()}; }).filter(p => p.url);
   if (meta.draft === true) a.draft = true;
   a.langs[lang] = {
@@ -76,7 +77,8 @@ const shell = (dir, root, page, title, desc, path) => {
 shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and research on digital marketing, brands and cybersecurity.', 'articles/');
 const OG = (a) => {
   const v = a.langs.en || a.langs.ar, base = SITE.replace(/\/$/, ''), url = `${base}/articles/${a.slug}/`;
-  const img = a.cover ? `${base}/${a.cover.replace(/^\//, '')}` : `${base}/assets/branding/og.jpg`;
+  const ogPath = a.og || a.cover;
+  const img = ogPath ? `${base}/${ogPath.replace(/^\//, '')}` : `${base}/assets/branding/og.jpg`;
   const ld = {
     '@context': 'https://schema.org', '@type': 'Article', headline: v.title, description: v.summary || v.title,
     datePublished: a.date, inLanguage: v.lang, image: [img],
@@ -101,7 +103,8 @@ for (const a of live) {
   const f = `articles/${a.slug}/index.html`;
   let html = readFileSync(f, 'utf8');
   html = html.replace('<meta property="og:type" content="website">', OG(a));
-  if (a.cover) html = html.replace(`${SITE}assets/branding/og.jpg`, `${SITE.replace(/\/$/, '')}/${a.cover.replace(/^\//, '')}`);
+  const ogPath2 = a.og || a.cover;
+  if (ogPath2) html = html.replaceAll(`${SITE}assets/branding/og.jpg`, `${SITE.replace(/\/$/, '')}/${ogPath2.replace(/^\//, '')}`);
   writeFileSync(f, html);
 }
 
