@@ -87,11 +87,11 @@ const [all,CG]=await Promise.all([get('certificates'),get('certificate-groups')]
  const d=(x,y)=>String(y.date||'').localeCompare(String(x.date||'')),srt={featured:(x,y)=>(!!y.featured-!!x.featured)||d(x,y),new:d,old:(x,y)=>d(y,x),title:(x,y)=>t(x.title).localeCompare(t(y.title))};
  const n=h('p',{class:'mut small','aria-live':'polite'}),dlg=h('dialog',{'aria-label':ui('certifications')});
  dlg.addEventListener('click',e=>e.target===dlg&&dlg.close());
- const open=c=>{dlg.replaceChildren(h('button',{class:'btn sm',onclick:()=>dlg.close()},ui('close')),...(c.image?[img(c.image,t(c.title),{loading:'eager'})]:[]),h('h2',{},t(c.title)),
+ const open=c=>{dlg.replaceChildren(h('button',{class:'btn sm',onclick:()=>dlg.close()},ui('close')),...(c.image?[img(c.image,t(c.title)+', '+t(c.issuer),{loading:'eager'})]:[]),h('h2',{},t(c.title)),
   h('dl',{},[['issuer',t(c.issuer)],['organizer',t(c.organizer)],['date',c.date],['category',c.category],['credentialId',c.credentialId]].filter(x=>x[1]).flatMap(([k,v])=>[h('dt',{},ui(k)),h('dd',{},v)])),
   c.description?h('p',{},t(c.description)):null,c.skills?.length?chips(c.skills):null,
   h('div',{class:'cta mt'},c.credentialUrl?ext(c.credentialUrl,'btn p',ui('verify')):null,c.image?ext(asset(c.image),'btn',ui('fullView')):null));dlg.showModal()};
- const card=c=>h('button',{class:'card',onclick:()=>open(c)},...(c.image?[img(c.image,t(c.title))]:[]),c.featured?h('span',{class:'badge'},ui('featured')):null,h('h3',{},t(c.title)),h('p',{class:'mut small'},[t(c.issuer),c.date].filter(Boolean).join(' · ')),c.description?h('p',{class:'mut small clamp3'},t(c.description)):null);
+ const card=c=>h('button',{class:'card',onclick:()=>open(c)},...(c.image?[img(c.image,t(c.title)+', '+t(c.issuer))]:[]),c.featured?h('span',{class:'badge'},ui('featured')):null,h('h3',{},t(c.title)),h('p',{class:'mut small'},[t(c.issuer),c.date].filter(Boolean).join(' · ')),c.description?h('p',{class:'mut small clamp3'},t(c.description)):null);
  const groups=(CG?.groups)||[],boxes=groups.map(gr=>{const g=grid([]),s=rv(h('section',{class:'sec'},h('div',{class:'wrap'},h('h2',{},t(gr.title)),gr.level?h('p',{class:'gold small'},t(gr.level)):null,gr.intro?introEl(t(gr.intro)):null,g)));s.classList.add('in');return{id:gr.id,g,s}});
  const msg=h('div',{});
  const draw=()=>{const q=st.q.toLowerCase(),a=all.filter(c=>(!st.cat||c.category===st.cat)&&(!q||[t(c.title),t(c.issuer),t(c.organizer),c.category,c.credentialId,...(c.skills||[])].map(t).join(' ').toLowerCase().includes(q))).sort(srt[st.sort]);
