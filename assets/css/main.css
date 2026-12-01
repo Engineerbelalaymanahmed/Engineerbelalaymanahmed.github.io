@@ -78,8 +78,13 @@ html[lang=ar] .lead,html[lang=ar] .big{line-height:1.9}
 
 /* Articles */
 .art-list{display:grid;gap:16px}
-.art-card{display:grid;gap:8px;border:1px solid var(--line);border-inline-start:2px solid var(--gold);border-radius:var(--r);padding:22px 24px;background:var(--bg2);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+.art-card{display:grid;gap:8px;border:1px solid var(--line);border-inline-start:2px solid var(--gold);border-radius:var(--r);overflow:hidden;padding:22px 24px;background:var(--bg2);text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
 .art-card:hover{border-color:var(--gold);transform:translateY(-2px)}
+.art-card.has-cover{grid-template-columns:minmax(0,272px) minmax(0,1fr);align-items:center;gap:26px}
+.art-card .art-body{display:grid;gap:8px;min-width:0}
+.art-card .art-thumb{display:block;border-radius:8px;overflow:hidden;background:#0a0a0a;border:1px solid var(--line)}
+.art-card .art-thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:620px){.art-card.has-cover{grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}}
 .art-card h3{font-size:clamp(1.15rem,2.2vw,1.5rem);margin:0;line-height:1.35}
 .art-card p{margin:0}
 .art-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:.82rem;letter-spacing:.02em;margin:0 0 4px}
