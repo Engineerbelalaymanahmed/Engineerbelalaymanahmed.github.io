@@ -69,7 +69,21 @@ async function portfolio(){
  return[head(ui('portfolio')),sec(null,all.length?h('div',{},cats.length>1?h('div',{class:'tools'},sel):null,g):empty(ui('soon')))]}
 
 async function certifications(){
- const [all,CG]=await Promise.all([get('certificates'),get('certificate-groups')]),st={q:'',cat:'',sort:'featured'};
+ 
+const escH=x=>String(x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const mdIntroHtml=s=>{const re=/\*\*(.+?)\*\*/g,items=[];let lead='',last=0,m;
+while((m=re.exec(s))){const chunk=s.slice(last,m.index),num=/(\d+)\.\s*$/.exec(chunk);
+if(!items.length)lead=num?chunk.replace(/\s*\d+\.\s*$/,''):chunk;else items[items.length-1].body+=num?chunk.replace(/\s*\d+\.\s*$/,''):chunk;
+items.push({name:m[1],body:'',num:num?Number(num[1]):null});last=re.lastIndex;}
+if(!items.length)return `<p class="mut">${escH(s.trim())}</p>`;
+items[items.length-1].body+=s.slice(last);
+const clean=x=>x.replace(/\s*[-–]\s*$/,'').trim();lead=clean(lead);
+const lis=items.map(it=>`<li><strong>${escH(it.name)}</strong>${escH(clean(it.body))}</li>`);
+if(items.length===1)return `<p class="mut">${lead?escH(lead)+' ':''}<strong>${escH(items[0].name)}</strong>${escH(clean(items[0].body))}</p>`;
+const tag=items.every(it=>it.num!==null)?'ol':'ul';
+return `${lead?`<p class="mut">${escH(lead)}</p>`:''}<${tag} class="fld mut">${lis.join('')}</${tag}>`;};
+const introEl=s=>{const d=document.createElement('div');d.className='cert-intro';d.innerHTML=mdIntroHtml(s);return d;};
+const [all,CG]=await Promise.all([get('certificates'),get('certificate-groups')]),st={q:'',cat:'',sort:'featured'};
  const d=(x,y)=>String(y.date||'').localeCompare(String(x.date||'')),srt={featured:(x,y)=>(!!y.featured-!!x.featured)||d(x,y),new:d,old:(x,y)=>d(y,x),title:(x,y)=>t(x.title).localeCompare(t(y.title))};
  const n=h('p',{class:'mut small','aria-live':'polite'}),dlg=h('dialog',{'aria-label':ui('certifications')});
  dlg.addEventListener('click',e=>e.target===dlg&&dlg.close());
@@ -78,7 +92,7 @@ async function certifications(){
   c.description?h('p',{},t(c.description)):null,c.skills?.length?chips(c.skills):null,
   h('div',{class:'cta mt'},c.credentialUrl?ext(c.credentialUrl,'btn p',ui('verify')):null,c.image?ext(asset(c.image),'btn',ui('fullView')):null));dlg.showModal()};
  const card=c=>h('button',{class:'card',onclick:()=>open(c)},...(c.image?[img(c.image,t(c.title))]:[]),c.featured?h('span',{class:'badge'},ui('featured')):null,h('h3',{},t(c.title)),h('p',{class:'mut small'},[t(c.issuer),c.date].filter(Boolean).join(' · ')),c.description?h('p',{class:'mut small clamp3'},t(c.description)):null);
- const groups=(CG?.groups)||[],boxes=groups.map(gr=>{const g=grid([]),s=rv(h('section',{class:'sec'},h('div',{class:'wrap'},h('h2',{},t(gr.title)),gr.level?h('p',{class:'gold small'},t(gr.level)):null,gr.intro?h('p',{class:'mut'},t(gr.intro)):null,g)));s.classList.add('in');return{id:gr.id,g,s}});
+ const groups=(CG?.groups)||[],boxes=groups.map(gr=>{const g=grid([]),s=rv(h('section',{class:'sec'},h('div',{class:'wrap'},h('h2',{},t(gr.title)),gr.level?h('p',{class:'gold small'},t(gr.level)):null,gr.intro?introEl(t(gr.intro)):null,g)));s.classList.add('in');return{id:gr.id,g,s}});
  const msg=h('div',{});
  const draw=()=>{const q=st.q.toLowerCase(),a=all.filter(c=>(!st.cat||c.category===st.cat)&&(!q||[t(c.title),t(c.issuer),t(c.organizer),c.category,c.credentialId,...(c.skills||[])].map(t).join(' ').toLowerCase().includes(q))).sort(srt[st.sort]);
   n.textContent=all.length?`${a.length} / ${all.length}`:'';
