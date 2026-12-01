@@ -12,6 +12,26 @@ const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i
 const SITE = J('data/site.json').siteUrl;
 const lang = 'en', ui = k => I[lang][k] ?? I.en[k] ?? k, t = v => v && typeof v === 'object' ? v[lang] ?? v.en ?? '' : v ?? '';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Render a group intro: lead paragraph, then the "**Name** — description" entries as a list.
+const mdIntro = s => {
+  const re = /\*\*(.+?)\*\*/g, items = [];
+  let lead = '', last = 0, m;
+  while ((m = re.exec(s))) {
+    const chunk = s.slice(last, m.index), num = /(\d+)\.\s*$/.exec(chunk);
+    if (!items.length) lead = num ? chunk.replace(/\s*\d+\.\s*$/, '') : chunk;
+    else items[items.length - 1].body += num ? chunk.replace(/\s*\d+\.\s*$/, '') : chunk;
+    items.push({ name: m[1], body: '', num: num ? Number(num[1]) : null });
+    last = re.lastIndex;
+  }
+  if (!items.length) return `<p class="mut">${esc(s.trim())}</p>`;
+  items[items.length - 1].body += s.slice(last);
+  const clean = x => x.replace(/\s*[-–]\s*$/, '').trim();
+  lead = clean(lead);
+  const lis = items.map(it => `<li><strong>${esc(it.name)}</strong>${esc(clean(it.body))}</li>`);
+  if (items.length === 1) return `<p class="mut">${lead ? esc(lead) + ' ' : ''}<strong>${esc(items[0].name)}</strong>${esc(clean(items[0].body))}</p>`;
+  const tag = items.every(it => it.num !== null) ? 'ol' : 'ul';
+  return `${lead ? `<p class="mut">${esc(lead)}</p>` : ''}<${tag} class="fld mut">${lis.join('')}</${tag}>`;
+};
 const num = n => Number(n).toLocaleString('en-US');
 const NAV = ['home', 'services', 'information', 'portfolio', 'certifications', 'social', 'contact'];
 
@@ -64,11 +84,12 @@ const pages = {
     head(ui('portfolio')),
     sec(null, PR.length ? `<div class="grid">${PR.map(p => `<a class="card" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(p.title))}</h3><p class="mut">${esc(t(p.shortDescription))}</p></a>`).join('')}</div>` : `<p class="empty">${esc(ui('soon'))}</p>`)
   ],
+
   certifications: () => {
     const card = c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}${c.featured ? `<span class="badge">${esc(ui('featured'))}</span>` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p>${c.description ? `<p class="mut small clamp3">${esc(t(c.description))}</p>` : ''}</article>`;
     const group = gr => {
       const items = CF.filter(c => c.group === gr.id),
-            body = `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${gr.intro ? `<p class="mut">${esc(t(gr.intro))}</p>` : ''}${items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''}`;
+            body = `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${gr.intro ? mdIntro(t(gr.intro)) : ''}${items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''}`;
       return sec(t(gr.title), body);
     };
     return [head(ui('certifications')), CG.intro ? sec(null, `<p class="lead">${esc(t(CG.intro))}</p>`) : '', ...CG.groups.map(group), CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
