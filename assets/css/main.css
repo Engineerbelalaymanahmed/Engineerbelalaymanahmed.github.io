@@ -85,6 +85,9 @@ html[lang=ar] .lead,html[lang=ar] .big{line-height:1.9}
 .art-meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:.82rem;letter-spacing:.02em;margin:0 0 4px}
 .art-meta .dot{opacity:.5}
 html[data-page=article] .phead .wrap{max-width:76ch;margin-inline:auto}
+html[data-page=article] .phead{padding:clamp(26px,4vw,52px) 0 0}
+html[data-page=article] .phead h1{font-size:clamp(1.45rem,3vw,2.25rem);line-height:1.35;letter-spacing:0;overflow-wrap:anywhere;text-wrap:balance;max-width:100%}
+@media(max-width:560px){html[data-page=article] .phead h1{font-size:clamp(1.25rem,5.4vw,1.6rem);line-height:1.5}}
 .art-head{max-width:76ch;margin-inline:auto}
 .art-head .lead{margin-bottom:28px}
 .art-cover{border-radius:var(--r);overflow:hidden;margin:0 0 28px;border:1px solid var(--line)}
