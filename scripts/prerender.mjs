@@ -86,7 +86,7 @@ const pages = {
   ],
 
   certifications: () => {
-    const card = c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}${c.featured ? `<span class="badge">${esc(ui('featured'))}</span>` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p>${c.description ? `<p class="mut small clamp3">${esc(t(c.description))}</p>` : ''}</article>`;
+    const card = c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}, ${esc(t(c.issuer))}" loading="lazy" decoding="async">` : ''}${c.featured ? `<span class="badge">${esc(ui('featured'))}</span>` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p>${c.description ? `<p class="mut small clamp3">${esc(t(c.description))}</p>` : ''}</article>`;
     const group = gr => {
       const items = CF.filter(c => c.group === gr.id),
             body = `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${gr.intro ? mdIntro(t(gr.intro)) : ''}${items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''}`;
