@@ -79,7 +79,21 @@
     "termsTitle": "Shared notes and terms",
     "paymentMethods": "Payment methods",
     "vodafoneCash": "Vodafone Cash",
-    "instapay": "InstaPay"
+    "instapay": "InstaPay",
+    "articles": "Articles",
+    "articlesIntro": "Articles and research on digital marketing, brands and cybersecurity, published here as I write them.",
+    "minRead": "min read",
+    "allArticles": "All articles",
+    "alsoOn": "Also published on",
+    "noArticles": "No articles yet.",
+    "readInAr": "Read in Arabic",
+    "readInEn": "Read in English",
+    "topics": "Topics",
+    "draftNote": "Draft",
+    "share": "Share",
+    "copyLink": "Copy link",
+    "writtenBy": "Written by",
+    "moreArticles": "More articles"
   },
   "ar": {
     "home": "الرئيسية",
@@ -161,6 +175,20 @@
     "termsTitle": "ملاحظات وشروط مشتركة",
     "paymentMethods": "طرق استقبال الدفع",
     "vodafoneCash": "فودافون كاش",
-    "instapay": "انستاباي"
+    "instapay": "انستاباي",
+    "articles": "المقالات",
+    "articlesIntro": "مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني، بتنشر هنا أول ما أكتبها.",
+    "minRead": "دقيقة قراءة",
+    "allArticles": "كل المقالات",
+    "alsoOn": "نُشر أيضًا على",
+    "noArticles": "لا توجد مقالات بعد.",
+    "readInAr": "اقرأ بالعربية",
+    "readInEn": "اقرأ بالإنجليزية",
+    "topics": "الموضوعات",
+    "draftNote": "مسودة",
+    "share": "شارك",
+    "copyLink": "انسخ الرابط",
+    "writtenBy": "بقلم",
+    "moreArticles": "مقالات أخرى"
   }
 }
