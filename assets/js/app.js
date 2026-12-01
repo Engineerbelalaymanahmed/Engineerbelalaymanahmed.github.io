@@ -46,7 +46,6 @@ async function home(){
   h('div',{class:'portrait'},img('assets/profile/profile-800.webp',t(P.professionalName),{loading:'eager',fetchpriority:'high',width:800,height:800}),chips(['p1','p2','p3'].map(ui))))),
  sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo())),
  sec(ui('do'),svGrid(sv||[]),'paper'),
- sec(ui('build'),feat.length?grid(feat.map(pcard)):empty(ui('soon'))),
  sec(ui('learn'),skGrid(sk||[]),'paper'),
  sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(path('social'),ui('social')))))]}
 
