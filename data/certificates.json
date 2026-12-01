@@ -1,527 +1,1502 @@
 [
-  {
-    "id": "nti-blue-team-bootcamp",
-    "group": "cybersecurity",
-    "title": {
-      "en": "Blue Team Cyber Security Boot Camp",
-      "ar": "معسكر الأمن السيبراني للفريق الأزرق (Blue Team)"
-    },
-    "issuer": {
-      "en": "National Telecommunication Institute (NTI)",
-      "ar": "المعهد القومي للاتصالات (NTI)"
-    },
-    "organizer": {
-      "en": "Digital Egypt Youth (DEY) HireReady initiative, Ministry of Communications and Information Technology (MCIT)",
-      "ar": "مبادرة شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، وزارة الاتصالات وتكنولوجيا المعلومات"
-    },
-    "date": "2026-04-01",
-    "category": "Cybersecurity",
-    "featured": true,
-    "description": {
-      "en": "A 4-month Cybersecurity track of the Digital Egypt Youth HireReady program, delivered by NTI. Training period 5 Jan to 1 Apr 2026, 540 hours, final score 91%. NTI describes its HireReady tracks as a technical program plus a soft skills program with on-job training at an industry partner.",
-      "ar": "مسار الأمن السيبراني مدته 4 شهور ضمن برنامج شباب مصر الرقمية - الجاهز للتوظيف، ينفذه المعهد القومي للاتصالات. فترة التدريب من 5 يناير إلى 1 أبريل 2026، 540 ساعة، والدرجة النهائية 91%. يصف المعهد مساراته بأنها برنامج فني وبرنامج مهارات شخصية مع تدريب عملي لدى شريك صناعي."
-    },
-    "skills": [
-      "Blue Team Cyber Security"
-    ],
-    "image": "assets/certificates/cybersecurity/nti-blue-team-bootcamp.webp"
+ {
+  "id": "nti-blue-team-bootcamp",
+  "group": "cybersecurity",
+  "title": {
+   "en": "Blue Team Cyber Security Boot Camp",
+   "ar": "معسكر الأمن السيبراني للفريق الأزرق (Blue Team)"
   },
-  {
-    "id": "rowad-business-model",
-    "group": "rowad",
-    "title": {
-      "en": "Building a Business Model",
-      "ar": "بناء نموذج العمل"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "The nine building blocks of any business, drawing the idea on a Business Model Canvas, analysing existing models, communicating the idea, and bringing partners, customers and stakeholders into a model that works.",
-      "ar": "ما معنى نموذج العمل ولماذا هو أساس أي مشروع، واللبنات التسع التي يقوم عليها أي عمل تجاري، وكيف تُرسم فكرة المشروع على لوحة نموذج العمل، وتحليل النماذج القائمة، وتوصيل الفكرة بفعالية، وإشراك الشركاء والعملاء وأصحاب المصلحة في بناء نموذج ناجح."
-    },
-    "image": "assets/certificates/other/rowad-business-model.webp"
+  "issuer": {
+   "en": "National Telecommunication Institute (NTI)",
+   "ar": "المعهد القومي للاتصالات (NTI)"
   },
-  {
-    "id": "rowad-idea-to-project",
-    "group": "rowad",
-    "title": {
-      "en": "From Idea to Project in 30 Days",
-      "ar": "من فكرة إلى مشروع"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Takes a founder from idea to a project in 30 days. The ministry publishes this description together with Business Development in Startups: the development mindset, reading the financial position, strategy and the first-deal tactic, stakeholder mapping, the first meeting and the pitch, objections and negotiation through to closing.",
-      "ar": "البرنامج الذي ينقل الفكرة إلى مشروع في 30 يومًا. تنشر الوزارة وصفه مع «تطوير الأعمال في الشركات الناشئة» في فقرة واحدة، ويشمل ما تنشره: بناء عقلية العمل على التطوير، وقراءة الوضع المالي، واختيار الاستراتيجية وتكتيك الصفقة الأولى، والتواصل مع أصحاب المصلحة، والاجتماعات الأولى والعرض التقديمي، وإدارة الاعتراضات والتفاوض حتى الإغلاق."
-    },
-    "image": "assets/certificates/other/rowad-idea-to-project.webp"
+  "organizer": {
+   "en": "Digital Egypt Youth (DEY) HireReady initiative, Ministry of Communications and Information Technology (MCIT)",
+   "ar": "مبادرة شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، وزارة الاتصالات وتكنولوجيا المعلومات"
   },
-  {
-    "id": "riyada-2030-startup-finance",
-    "group": "rowad",
-    "title": {
-      "en": "Financial Management in Startups",
-      "ar": "الإدارة المالية في الشركات الناشئة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Online training program in the Ministry's \"One Million Entrepreneurs\" campaign, which aims to qualify one million entrepreneurs by 2030. The program teaches the basic financial knowledge needed to start and run a startup: reading balance sheets, income statements and cash flow statements, simple startup financial planning, valuing a company concept, and how startups raise funding.",
-      "ar": "برنامج تدريبي عبر الإنترنت ضمن حملة \"المليون ريادي\" التي أطلقتها الوزارة بهدف تأهيل مليون رائد أعمال بحلول 2030. يتناول المعرفة المالية الأساسية اللازمة لبدء الشركات الناشئة وتشغيلها: قراءة الميزانيات العمومية وقوائم الدخل والتدفقات النقدية، والتخطيط المالي البسيط، وتقييم فكرة الشركة، وكيفية حصول الشركات الناشئة على التمويل."
-    },
-    "skills": [
-      "Startup financial management"
-    ],
-    "image": "assets/certificates/other/riyada-2030-startup-finance.webp"
+  "date": "2026-04-01",
+  "category": "Cybersecurity",
+  "featured": true,
+  "description": {
+   "en": "A 4-month Cybersecurity track of the Digital Egypt Youth HireReady program, delivered by NTI. Training period 5 Jan to 1 Apr 2026, 540 hours, final score 91%. NTI describes its HireReady tracks as a technical program plus a soft skills program with on-job training at an industry partner.",
+   "ar": "مسار الأمن السيبراني مدته 4 شهور ضمن برنامج شباب مصر الرقمية - الجاهز للتوظيف، ينفذه المعهد القومي للاتصالات. فترة التدريب من 5 يناير إلى 1 أبريل 2026، 540 ساعة، والدرجة النهائية 91%. يصف المعهد مساراته بأنها برنامج فني وبرنامج مهارات شخصية مع تدريب عملي لدى شريك صناعي."
   },
-  {
-    "id": "rowad-effective-leadership",
-    "group": "rowad",
-    "title": {
-      "en": "Effective Leadership Skills",
-      "ar": "مهارات القيادة الفعالة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Running an effective team, delegation that enables the team, a healthy work-life balance, the academic theory behind leadership styles and techniques, a broad set of practical tools, and choosing the right delegation style for each situation.",
-      "ar": "إدارة فريق عمل بفعالية، والتفويض الذي يمكّن الفريق، والتوازن الصحي بين العمل والحياة، والنظريات الأكاديمية وراء أساليب القيادة وتقنياتها، وبناء مجموعة واسعة من الأدوات العملية، والفرق بين أنماط التفويض واختيار النمط المناسب لكل موقف."
-    },
-    "image": "assets/certificates/other/rowad-effective-leadership.webp"
+  "skills": [
+   "Blue Team Cyber Security"
+  ],
+  "image": "assets/certificates/cybersecurity/nti-blue-team-bootcamp.webp"
+ },
+ {
+  "id": "rowad-business-model",
+  "group": "rowad",
+  "title": {
+   "en": "Building a Business Model",
+   "ar": "بناء نموذج العمل"
   },
-  {
-    "id": "rowad-idea-validation",
-    "group": "rowad",
-    "title": {
-      "en": "Startup Idea Validation",
-      "ar": "اختبار الفكرة للشركات الناشئة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Identifying the target customer professionally before the company is built: who it is for, and which idea deserves to be built on. The ministry publishes this description together with Building a Startup Brand.",
-      "ar": "تحديد العميل المستهدف باحتراف قبل بناء الشركة: لمن تُبنى، وأي فكرة تستحق أن يُبنى عليها مشروع. وتنشر الوزارة وصف هذا البرنامج مع «بناء العلامة التجارية للشركات الناشئة» في فقرة واحدة."
-    },
-    "image": "assets/certificates/other/rowad-idea-validation.webp"
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
   },
-  {
-    "id": "rowad-business-development",
-    "group": "rowad",
-    "title": {
-      "en": "Business Development in Startups",
-      "ar": "تطوير الأعمال في الشركات الناشئة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Published together with From Idea to Project in 30 Days. Covers the development mindset, strategy and the first-deal tactic, isolating key stakeholders, cold email and calls, turning referrals into meetings, first meetings and positioning, building and delivering the pitch, pre-sales, objections and relationships, deal terms and negotiation through closing, then execution and expanding signed deals.",
-      "ar": "تنشر الوزارة وصفه مع «من فكرة إلى مشروع» في فقرة واحدة، ويغطي: عقلية العمل على التطوير، والاستراتيجية وتكتيك الصفقة الأولى، وعزل أصحاب المصلحة الرئيسيين، والبريد والمكالمات الباردة، وتحويل التوصيات إلى اجتماعات، والاجتماعات الأولى وتحديد المواقع وبناء العرض وتنفيذه، وأساليب ما قبل البيع، وإدارة الاعتراضات والعلاقات وشروط الصفقة والتفاوض والإغلاق، ثم التنفيذ وتوسيع الصفقات الموقعة."
-    },
-    "image": "assets/certificates/other/rowad-business-development.webp"
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
   },
-  {
-    "id": "rowad-startup-brand",
-    "group": "rowad",
-    "title": {
-      "en": "Building a Startup Brand",
-      "ar": "بناء العلامة التجارية للشركات الناشئة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Techniques for a brand name that sticks, the basics of colour and typography, using images to raise value while keeping one consistent experience, designing a good logo on a budget, and building a mood board the way professionals do.",
-      "ar": "أفضل تقنيات اختيار اسم علامة يعلق في الذاكرة، وأساسيات الألوان والطباعة لاختيار التركيبة المناسبة، واستخدام الصور لرفع القيمة مع الحفاظ على تجربة متسقة، وتصميم شعار جيد في حدود الميزانية، وبناء لوحة مزاج كما يفعل المحترفون."
-    },
-    "image": "assets/certificates/other/rowad-startup-brand.webp"
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "The nine building blocks of any business, drawing the idea on a Business Model Canvas, analysing existing models, communicating the idea, and bringing partners, customers and stakeholders into a model that works.",
+   "ar": "ما معنى نموذج العمل ولماذا هو أساس أي مشروع، واللبنات التسع التي يقوم عليها أي عمل تجاري، وكيف تُرسم فكرة المشروع على لوحة نموذج العمل، وتحليل النماذج القائمة، وتوصيل الفكرة بفعالية، وإشراك الشركاء والعملاء وأصحاب المصلحة في بناء نموذج ناجح."
   },
-  {
-    "id": "rowad-investment-readiness",
-    "group": "rowad",
-    "title": {
-      "en": "Investment Readiness",
-      "ar": "جاهزية الشركة للحصول على استثمار"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Whether investment suits you, its effect on your startup, the minimum five requirements for raising, the different types of investor, and how to find the right one.",
-      "ar": "هل الاستثمار مناسب لك، وما أثره على شركتك الناشئة، والحد الأدنى من المتطلبات الخمسة للحصول على استثمار، وأنواع المستثمرين المختلفة، وكيف تجد المستثمر المناسب."
-    },
-    "image": "assets/certificates/other/rowad-investment-readiness.webp"
+  "image": "assets/certificates/other/rowad-business-model.webp"
+ },
+ {
+  "id": "rowad-idea-to-project",
+  "group": "rowad",
+  "title": {
+   "en": "From Idea to Project in 30 Days",
+   "ar": "من فكرة إلى مشروع"
   },
-  {
-    "id": "rowad-effective-teams",
-    "group": "rowad",
-    "title": {
-      "en": "Building Effective Work Teams",
-      "ar": "بناء فرق عمل فعالة"
-    },
-    "issuer": {
-      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-    },
-    "organizer": {
-      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-    },
-    "date": "",
-    "category": "Entrepreneurship & Finance",
-    "featured": false,
-    "description": {
-      "en": "Building and developing the team inside a startup. The ministry lists it among the second-phase topics as building and developing startup teams.",
-      "ar": "برنامج من الحملة حول بناء فريق العمل داخل الشركة الناشئة وتطويره. تدرجه الوزارة في موضوعات المرحلة الثانية باسم «بناء وتطوير فرق العمل في الشركات الناشئة»."
-    },
-    "image": "assets/certificates/other/rowad-effective-teams.webp"
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
   },
-  {
-    "id": "hp-life-selling-online",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Selling Online",
-      "ar": "البيع عبر الإنترنت"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-31",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
-      "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60"
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
   },
-  {
-    "id": "hp-life-business-communications",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Business Communications",
-      "ar": "عمليات التواصل في العمل"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
-      "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1"
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Takes a founder from idea to a project in 30 days. The ministry publishes this description together with Business Development in Startups: the development mindset, reading the financial position, strategy and the first-deal tactic, stakeholder mapping, the first meeting and the pitch, objections and negotiation through to closing.",
+   "ar": "البرنامج الذي ينقل الفكرة إلى مشروع في 30 يومًا. تنشر الوزارة وصفه مع «تطوير الأعمال في الشركات الناشئة» في فقرة واحدة، ويشمل ما تنشره: بناء عقلية العمل على التطوير، وقراءة الوضع المالي، واختيار الاستراتيجية وتكتيك الصفقة الأولى، والتواصل مع أصحاب المصلحة، والاجتماعات الأولى والعرض التقديمي، وإدارة الاعتراضات والتفاوض حتى الإغلاق."
   },
-  {
-    "id": "hp-life-unique-value-proposition",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Unique Value Proposition",
-      "ar": "مقترح القيمة الفريدة"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-31",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
-      "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c"
+  "image": "assets/certificates/other/rowad-idea-to-project.webp"
+ },
+ {
+  "id": "riyada-2030-startup-finance",
+  "group": "rowad",
+  "title": {
+   "en": "Financial Management in Startups",
+   "ar": "الإدارة المالية في الشركات الناشئة"
   },
-  {
-    "id": "hp-life-crm",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Customer Relationship Management",
-      "ar": "علاقات العملاء"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
-      "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-crm.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3"
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
   },
-  {
-    "id": "hp-life-pricing",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Pricing",
-      "ar": "تحديد الأسعار"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-31",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
-      "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-pricing.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1"
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
   },
-  {
-    "id": "hp-life-social-entrepreneurship",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Social Entrepreneurship",
-      "ar": "ريادة الأعمال الاجتماعية"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
-      "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae"
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Online training program in the Ministry's \"One Million Entrepreneurs\" campaign, which aims to qualify one million entrepreneurs by 2030. The program teaches the basic financial knowledge needed to start and run a startup: reading balance sheets, income statements and cash flow statements, simple startup financial planning, valuing a company concept, and how startups raise funding.",
+   "ar": "برنامج تدريبي عبر الإنترنت ضمن حملة \"المليون ريادي\" التي أطلقتها الوزارة بهدف تأهيل مليون رائد أعمال بحلول 2030. يتناول المعرفة المالية الأساسية اللازمة لبدء الشركات الناشئة وتشغيلها: قراءة الميزانيات العمومية وقوائم الدخل والتدفقات النقدية، والتخطيط المالي البسيط، وتقييم فكرة الشركة، وكيفية حصول الشركات الناشئة على التمويل."
   },
-  {
-    "id": "hp-life-social-media-marketing",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Social Media Marketing",
-      "ar": "التسويق عبر شبكات التواصل الاجتماعي"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Free self-paced online course (up to 60 minutes) from HP LIFE. Covers using different social media platforms to promote a business and creating a Facebook advertisement targeted to customers.",
-      "ar": "دورة مجانية عبر الإنترنت ذاتية الوتيرة (حتى 60 دقيقة) من HP LIFE. تشرح كيفية استخدام منصات التواصل الاجتماعي المختلفة للترويج للأعمال وإنشاء إعلان على فيسبوك موجه للعملاء."
-    },
-    "skills": [
-      "Social media marketing",
-      "Facebook advertising"
-    ],
-    "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf"
+  "skills": [
+   "Startup financial management"
+  ],
+  "image": "assets/certificates/other/riyada-2030-startup-finance.webp"
+ },
+ {
+  "id": "rowad-effective-leadership",
+  "group": "rowad",
+  "title": {
+   "en": "Effective Leadership Skills",
+   "ar": "مهارات القيادة الفعالة"
   },
-  {
-    "id": "hp-life-art-of-sales",
-    "group": "digital-marketing",
-    "title": {
-      "en": "The Art of Sales: Fundamentals of Selling",
-      "ar": "أساسيات فن البيع"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
-      "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6"
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
   },
-  {
-    "id": "hp-life-success-mindset",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Success Mindset",
-      "ar": "العقلية الناجحة"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
-      "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f"
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
   },
-  {
-    "id": "hp-life-effective-leadership",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Effective Leadership",
-      "ar": "القيادة الفعّالة"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
-      "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6"
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Running an effective team, delegation that enables the team, a healthy work-life balance, the academic theory behind leadership styles and techniques, a broad set of practical tools, and choosing the right delegation style for each situation.",
+   "ar": "إدارة فريق عمل بفعالية، والتفويض الذي يمكّن الفريق، والتوازن الصحي بين العمل والحياة، والنظريات الأكاديمية وراء أساليب القيادة وتقنياتها، وبناء مجموعة واسعة من الأدوات العملية، والفرق بين أنماط التفويض واختيار النمط المناسب لكل موقف."
   },
-  {
-    "id": "hp-life-target-audience",
-    "group": "digital-marketing",
-    "title": {
-      "en": "Getting Started: Who Is Your Target Audience?",
-      "ar": "البداية: ما جمهورك المستهدف؟"
-    },
-    "issuer": {
-      "en": "HP LIFE (HP Foundation)",
-      "ar": "HP LIFE (مؤسسة HP)"
-    },
-    "organizer": {
-      "en": "HP Foundation",
-      "ar": "مؤسسة HP"
-    },
-    "date": "2021-10-30",
-    "category": "Digital Marketing",
-    "featured": false,
-    "description": {
-      "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
-      "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
-    },
-    "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp",
-    "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf"
-  }
+  "image": "assets/certificates/other/rowad-effective-leadership.webp"
+ },
+ {
+  "id": "rowad-idea-validation",
+  "group": "rowad",
+  "title": {
+   "en": "Startup Idea Validation",
+   "ar": "اختبار الفكرة للشركات الناشئة"
+  },
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+  },
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+  },
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Identifying the target customer professionally before the company is built: who it is for, and which idea deserves to be built on. The ministry publishes this description together with Building a Startup Brand.",
+   "ar": "تحديد العميل المستهدف باحتراف قبل بناء الشركة: لمن تُبنى، وأي فكرة تستحق أن يُبنى عليها مشروع. وتنشر الوزارة وصف هذا البرنامج مع «بناء العلامة التجارية للشركات الناشئة» في فقرة واحدة."
+  },
+  "image": "assets/certificates/other/rowad-idea-validation.webp"
+ },
+ {
+  "id": "rowad-business-development",
+  "group": "rowad",
+  "title": {
+   "en": "Business Development in Startups",
+   "ar": "تطوير الأعمال في الشركات الناشئة"
+  },
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+  },
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+  },
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Published together with From Idea to Project in 30 Days. Covers the development mindset, strategy and the first-deal tactic, isolating key stakeholders, cold email and calls, turning referrals into meetings, first meetings and positioning, building and delivering the pitch, pre-sales, objections and relationships, deal terms and negotiation through closing, then execution and expanding signed deals.",
+   "ar": "تنشر الوزارة وصفه مع «من فكرة إلى مشروع» في فقرة واحدة، ويغطي: عقلية العمل على التطوير، والاستراتيجية وتكتيك الصفقة الأولى، وعزل أصحاب المصلحة الرئيسيين، والبريد والمكالمات الباردة، وتحويل التوصيات إلى اجتماعات، والاجتماعات الأولى وتحديد المواقع وبناء العرض وتنفيذه، وأساليب ما قبل البيع، وإدارة الاعتراضات والعلاقات وشروط الصفقة والتفاوض والإغلاق، ثم التنفيذ وتوسيع الصفقات الموقعة."
+  },
+  "image": "assets/certificates/other/rowad-business-development.webp"
+ },
+ {
+  "id": "rowad-startup-brand",
+  "group": "rowad",
+  "title": {
+   "en": "Building a Startup Brand",
+   "ar": "بناء العلامة التجارية للشركات الناشئة"
+  },
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+  },
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+  },
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Techniques for a brand name that sticks, the basics of colour and typography, using images to raise value while keeping one consistent experience, designing a good logo on a budget, and building a mood board the way professionals do.",
+   "ar": "أفضل تقنيات اختيار اسم علامة يعلق في الذاكرة، وأساسيات الألوان والطباعة لاختيار التركيبة المناسبة، واستخدام الصور لرفع القيمة مع الحفاظ على تجربة متسقة، وتصميم شعار جيد في حدود الميزانية، وبناء لوحة مزاج كما يفعل المحترفون."
+  },
+  "image": "assets/certificates/other/rowad-startup-brand.webp"
+ },
+ {
+  "id": "rowad-investment-readiness",
+  "group": "rowad",
+  "title": {
+   "en": "Investment Readiness",
+   "ar": "جاهزية الشركة للحصول على استثمار"
+  },
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+  },
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+  },
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Whether investment suits you, its effect on your startup, the minimum five requirements for raising, the different types of investor, and how to find the right one.",
+   "ar": "هل الاستثمار مناسب لك، وما أثره على شركتك الناشئة، والحد الأدنى من المتطلبات الخمسة للحصول على استثمار، وأنواع المستثمرين المختلفة، وكيف تجد المستثمر المناسب."
+  },
+  "image": "assets/certificates/other/rowad-investment-readiness.webp"
+ },
+ {
+  "id": "rowad-effective-teams",
+  "group": "rowad",
+  "title": {
+   "en": "Building Effective Work Teams",
+   "ar": "بناء فرق عمل فعالة"
+  },
+  "issuer": {
+   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+  },
+  "organizer": {
+   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+  },
+  "date": "",
+  "category": "Entrepreneurship & Finance",
+  "featured": false,
+  "description": {
+   "en": "Building and developing the team inside a startup. The ministry lists it among the second-phase topics as building and developing startup teams.",
+   "ar": "برنامج من الحملة حول بناء فريق العمل داخل الشركة الناشئة وتطويره. تدرجه الوزارة في موضوعات المرحلة الثانية باسم «بناء وتطوير فرق العمل في الشركات الناشئة»."
+  },
+  "image": "assets/certificates/other/rowad-effective-teams.webp"
+ },
+ {
+  "id": "hp-life-selling-online",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Selling Online",
+   "ar": "البيع عبر الإنترنت"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-31",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
+   "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60"
+ },
+ {
+  "id": "hp-life-business-communications",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Business Communications",
+   "ar": "عمليات التواصل في العمل"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
+   "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1"
+ },
+ {
+  "id": "hp-life-unique-value-proposition",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Unique Value Proposition",
+   "ar": "مقترح القيمة الفريدة"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-31",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
+   "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c"
+ },
+ {
+  "id": "hp-life-crm",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Customer Relationship Management",
+   "ar": "علاقات العملاء"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
+   "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-crm.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3"
+ },
+ {
+  "id": "hp-life-pricing",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Pricing",
+   "ar": "تحديد الأسعار"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-31",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
+   "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-pricing.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1"
+ },
+ {
+  "id": "hp-life-social-entrepreneurship",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Social Entrepreneurship",
+   "ar": "ريادة الأعمال الاجتماعية"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
+   "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae"
+ },
+ {
+  "id": "hp-life-social-media-marketing",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Social Media Marketing",
+   "ar": "التسويق عبر شبكات التواصل الاجتماعي"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Free self-paced online course (up to 60 minutes) from HP LIFE. Covers using different social media platforms to promote a business and creating a Facebook advertisement targeted to customers.",
+   "ar": "دورة مجانية عبر الإنترنت ذاتية الوتيرة (حتى 60 دقيقة) من HP LIFE. تشرح كيفية استخدام منصات التواصل الاجتماعي المختلفة للترويج للأعمال وإنشاء إعلان على فيسبوك موجه للعملاء."
+  },
+  "skills": [
+   "Social media marketing",
+   "Facebook advertising"
+  ],
+  "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf"
+ },
+ {
+  "id": "hp-life-art-of-sales",
+  "group": "digital-marketing",
+  "title": {
+   "en": "The Art of Sales: Fundamentals of Selling",
+   "ar": "أساسيات فن البيع"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
+   "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6"
+ },
+ {
+  "id": "hp-life-success-mindset",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Success Mindset",
+   "ar": "العقلية الناجحة"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
+   "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f"
+ },
+ {
+  "id": "hp-life-effective-leadership",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Effective Leadership",
+   "ar": "القيادة الفعّالة"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
+   "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6"
+ },
+ {
+  "id": "hp-life-target-audience",
+  "group": "digital-marketing",
+  "title": {
+   "en": "Getting Started: Who Is Your Target Audience?",
+   "ar": "البداية: ما جمهورك المستهدف؟"
+  },
+  "issuer": {
+   "en": "HP LIFE (HP Foundation)",
+   "ar": "HP LIFE (مؤسسة HP)"
+  },
+  "organizer": {
+   "en": "HP Foundation",
+   "ar": "مؤسسة HP"
+  },
+  "date": "2021-10-30",
+  "category": "Digital Marketing",
+  "featured": false,
+  "description": {
+   "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
+   "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
+  },
+  "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp",
+  "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf"
+ },
+ {
+  "id": "edraak-01",
+  "group": "edraak",
+  "title": {
+   "en": "أساسيات المهارات التقنية",
+   "ar": "أساسيات المهارات التقنية"
+  },
+  "issuer": {
+   "en": "Microsoft",
+   "ar": "Microsoft"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-08",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/db76d3979a2747c893fa404b0d5880e9",
+  "image": "assets/certificates/edraak/edraak-01.svg"
+ },
+ {
+  "id": "edraak-02",
+  "group": "edraak",
+  "title": {
+   "en": "عالم الخلية السرطانية",
+   "ar": "عالم الخلية السرطانية"
+  },
+  "issuer": {
+   "en": "الباحثون السوريّون",
+   "ar": "الباحثون السوريّون"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-03",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/9eaaa25f0cde428c9f1c4340483b2640",
+  "image": "assets/certificates/edraak/edraak-02.svg"
+ },
+ {
+  "id": "edraak-03",
+  "group": "edraak",
+  "title": {
+   "en": "إعادة تصور المدينة",
+   "ar": "إعادة تصور المدينة"
+  },
+  "issuer": {
+   "en": "delftx",
+   "ar": "delftx"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-08",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/917875cf2c154007b726c1fd4c9a6e58",
+  "image": "assets/certificates/edraak/edraak-03.svg"
+ },
+ {
+  "id": "edraak-04",
+  "group": "edraak",
+  "title": {
+   "en": "الصحة النفسية للاجئين",
+   "ar": "الصحة النفسية للاجئين"
+  },
+  "issuer": {
+   "en": "Jordan University of Science and Technology",
+   "ar": "Jordan University of Science and Technology"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/85bb41f6896c447cb58afbfc5656d43b",
+  "image": "assets/certificates/edraak/edraak-04.svg"
+ },
+ {
+  "id": "edraak-05",
+  "group": "edraak",
+  "title": {
+   "en": "تقنيات الهجوم والإختراق السيبراني",
+   "ar": "تقنيات الهجوم والإختراق السيبراني"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/da586bd2f37d439081aa12f54a66d360",
+  "image": "assets/certificates/edraak/edraak-05.svg"
+ },
+ {
+  "id": "edraak-06",
+  "group": "edraak",
+  "title": {
+   "en": "مهارات مقابلة العمل",
+   "ar": "مهارات مقابلة العمل"
+  },
+  "issuer": {
+   "en": "Bayt.com",
+   "ar": "Bayt.com"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/4926cf2209d9482798fa03b250fb4537",
+  "image": "assets/certificates/edraak/edraak-06.svg"
+ },
+ {
+  "id": "edraak-07",
+  "group": "edraak",
+  "title": {
+   "en": "مبادئ البحث العلمي",
+   "ar": "مبادئ البحث العلمي"
+  },
+  "issuer": {
+   "en": "Amman Arab University",
+   "ar": "Amman Arab University"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/6e0ce855fd5249a1b7f7eb1cba7d188f",
+  "image": "assets/certificates/edraak/edraak-07.svg"
+ },
+ {
+  "id": "edraak-08",
+  "group": "edraak",
+  "title": {
+   "en": "حماية الأنظمة من الاختراقات",
+   "ar": "حماية الأنظمة من الاختراقات"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/5159759850d54516852dc5d831346f0b",
+  "image": "assets/certificates/edraak/edraak-08.svg"
+ },
+ {
+  "id": "edraak-09",
+  "group": "edraak",
+  "title": {
+   "en": "مقدمة في الأمن السيبراني",
+   "ar": "مقدمة في الأمن السيبراني"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/14e1955f0b84453cb0072b3ce3480855",
+  "image": "assets/certificates/edraak/edraak-09.svg"
+ },
+ {
+  "id": "edraak-10",
+  "group": "edraak",
+  "title": {
+   "en": "مجالات العمل والمسار الوظيفي في الأمن السيبراني",
+   "ar": "مجالات العمل والمسار الوظيفي في الأمن السيبراني"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/2f02242c7f6b4c498e9ee747de5202bc",
+  "image": "assets/certificates/edraak/edraak-10.svg"
+ },
+ {
+  "id": "edraak-11",
+  "group": "edraak",
+  "title": {
+   "en": "الابتكار في العمل الحكومي",
+   "ar": "الابتكار في العمل الحكومي"
+  },
+  "issuer": {
+   "en": "The Mohammed Bin Rashid Centre for Government Innovation",
+   "ar": "The Mohammed Bin Rashid Centre for Government Innovation"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-30",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/f8aebcfb88f24a668516de2e102e7d66",
+  "image": "assets/certificates/edraak/edraak-11.svg"
+ },
+ {
+  "id": "edraak-12",
+  "group": "edraak",
+  "title": {
+   "en": "خدمة العملاء",
+   "ar": "خدمة العملاء"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/1396d598e68e4fe9b164b10f26f013d2",
+  "image": "assets/certificates/edraak/edraak-12.svg"
+ },
+ {
+  "id": "edraak-13",
+  "group": "edraak",
+  "title": {
+   "en": "المهارات الاساسية للاسعافات الأولية",
+   "ar": "المهارات الاساسية للاسعافات الأولية"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/a543b769e03140d19b71b6f50bbe56a9",
+  "image": "assets/certificates/edraak/edraak-13.svg"
+ },
+ {
+  "id": "edraak-14",
+  "group": "edraak",
+  "title": {
+   "en": "نماذج وتطبيقات تكنولوجيا التعليم",
+   "ar": "نماذج وتطبيقات تكنولوجيا التعليم"
+  },
+  "issuer": {
+   "en": "َQueen Rania Teacher Academy",
+   "ar": "َQueen Rania Teacher Academy"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/58cdf5eb70674d0eb0e673b77a4f4146",
+  "image": "assets/certificates/edraak/edraak-14.svg"
+ },
+ {
+  "id": "edraak-15",
+  "group": "edraak",
+  "title": {
+   "en": "بحوث الاعلام التفاعلي",
+   "ar": "بحوث الاعلام التفاعلي"
+  },
+  "issuer": {
+   "en": "Ajman University",
+   "ar": "Ajman University"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/dcd64a4f2513426e930cfc9b93527917",
+  "image": "assets/certificates/edraak/edraak-15.svg"
+ },
+ {
+  "id": "edraak-16",
+  "group": "edraak",
+  "title": {
+   "en": "مبادئ تكنولوجية ووسائل تواصل مهنية",
+   "ar": "مبادئ تكنولوجية ووسائل تواصل مهنية"
+  },
+  "issuer": {
+   "en": "َQueen Rania Teacher Academy",
+   "ar": "َQueen Rania Teacher Academy"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/d9d6ec394742494cb6961ac9eaef1bc4",
+  "image": "assets/certificates/edraak/edraak-16.svg"
+ },
+ {
+  "id": "edraak-17",
+  "group": "edraak",
+  "title": {
+   "en": "الإتيكيت المهني",
+   "ar": "الإتيكيت المهني"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/3cb233d190cc4c3a996144d9e4d96259",
+  "image": "assets/certificates/edraak/edraak-17.svg"
+ },
+ {
+  "id": "edraak-18",
+  "group": "edraak",
+  "title": {
+   "en": "التحليل الرقمي",
+   "ar": "التحليل الرقمي"
+  },
+  "issuer": {
+   "en": "مهارات من جوجل",
+   "ar": "مهارات من جوجل"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/9be3d419809e402ebf7cd09c2deaa29d",
+  "image": "assets/certificates/edraak/edraak-18.svg"
+ },
+ {
+  "id": "edraak-19",
+  "group": "edraak",
+  "title": {
+   "en": "تحسين محركات البحث",
+   "ar": "تحسين محركات البحث"
+  },
+  "issuer": {
+   "en": "مهارات من جوجل",
+   "ar": "مهارات من جوجل"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/c9170d0b85a64528be64758d59e9a91e",
+  "image": "assets/certificates/edraak/edraak-19.svg"
+ },
+ {
+  "id": "edraak-20",
+  "group": "edraak",
+  "title": {
+   "en": "Training of Trainers (TOT) - Introductory Crash Course",
+   "ar": "Training of Trainers (TOT) - Introductory Crash Course"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/555e83d889f342f9b0e5515bb7109ad5",
+  "image": "assets/certificates/edraak/edraak-20.svg"
+ },
+ {
+  "id": "edraak-21",
+  "group": "edraak",
+  "title": {
+   "en": "التدريس عبر الإنترنت: كن جاهزًا الآن!",
+   "ar": "التدريس عبر الإنترنت: كن جاهزًا الآن!"
+  },
+  "issuer": {
+   "en": "UCL_LU",
+   "ar": "UCL_LU"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/57b17c08344a4db28a570bfeb96d9c22",
+  "image": "assets/certificates/edraak/edraak-21.svg"
+ },
+ {
+  "id": "edraak-22",
+  "group": "edraak",
+  "title": {
+   "en": "إدارة القلق والصدمات النفسية",
+   "ar": "إدارة القلق والصدمات النفسية"
+  },
+  "issuer": {
+   "en": "Arab Reporters for Investigative Journalism",
+   "ar": "Arab Reporters for Investigative Journalism"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-08",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/17cd6c36b59b4fe7bd8d626cb4b3f002",
+  "image": "assets/certificates/edraak/edraak-22.svg"
+ },
+ {
+  "id": "edraak-23",
+  "group": "edraak",
+  "title": {
+   "en": "أساسيات الحاسوب",
+   "ar": "أساسيات الحاسوب"
+  },
+  "issuer": {
+   "en": "Specto",
+   "ar": "Specto"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/6b5a1548e038427c95100a531d4a0255",
+  "image": "assets/certificates/edraak/edraak-23.svg"
+ },
+ {
+  "id": "edraak-24",
+  "group": "edraak",
+  "title": {
+   "en": "أساسيات الانترنت والمراسلات",
+   "ar": "أساسيات الانترنت والمراسلات"
+  },
+  "issuer": {
+   "en": "Specto",
+   "ar": "Specto"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/5c571d6f738140179a40d5fb815eec40",
+  "image": "assets/certificates/edraak/edraak-24.svg"
+ },
+ {
+  "id": "edraak-25",
+  "group": "edraak",
+  "title": {
+   "en": "أساسيات ممارسة الرياضة: في المنزل والنادي",
+   "ar": "أساسيات ممارسة الرياضة: في المنزل والنادي"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-08",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/5def190c801f421e8c6f41ac21618419",
+  "image": "assets/certificates/edraak/edraak-25.svg"
+ },
+ {
+  "id": "edraak-26",
+  "group": "edraak",
+  "title": {
+   "en": "معالج النصوص",
+   "ar": "معالج النصوص"
+  },
+  "issuer": {
+   "en": "Specto",
+   "ar": "Specto"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/4b74459aacad427f98760bc0260eae36",
+  "image": "assets/certificates/edraak/edraak-26.svg"
+ },
+ {
+  "id": "edraak-27",
+  "group": "edraak",
+  "title": {
+   "en": "المكافحة والتوعية بمرض السرطان",
+   "ar": "المكافحة والتوعية بمرض السرطان"
+  },
+  "issuer": {
+   "en": "King Hussein Cancer Foundation &amp; Center",
+   "ar": "King Hussein Cancer Foundation &amp; Center"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-03",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/b1d5e67ee18f48e4ae93f2ecdc8894f9",
+  "image": "assets/certificates/edraak/edraak-27.svg"
+ },
+ {
+  "id": "edraak-28",
+  "group": "edraak",
+  "title": {
+   "en": "حل المشكلات واتخاذ القرارات",
+   "ar": "حل المشكلات واتخاذ القرارات"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/19fab9d487214e6bbc013ad8a4de589d",
+  "image": "assets/certificates/edraak/edraak-28.svg"
+ },
+ {
+  "id": "edraak-29",
+  "group": "edraak",
+  "title": {
+   "en": "التفكير الإبداعي والابتكار والتجديد",
+   "ar": "التفكير الإبداعي والابتكار والتجديد"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/f30853a2cff14b0d961a556354c0a2d6",
+  "image": "assets/certificates/edraak/edraak-29.svg"
+ },
+ {
+  "id": "edraak-30",
+  "group": "edraak",
+  "title": {
+   "en": "التعلم والتقييم والتفاعل الرقمي",
+   "ar": "التعلم والتقييم والتفاعل الرقمي"
+  },
+  "issuer": {
+   "en": "َQueen Rania Teacher Academy",
+   "ar": "َQueen Rania Teacher Academy"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
+  "image": "assets/certificates/edraak/edraak-30.svg"
+ },
+ {
+  "id": "edraak-31",
+  "group": "edraak",
+  "title": {
+   "en": "التواجد الرقمي الصحيح",
+   "ar": "التواجد الرقمي الصحيح"
+  },
+  "issuer": {
+   "en": "مهارات من جوجل",
+   "ar": "مهارات من جوجل"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/f3b1d6402d9a47868522ff1dba0bd614",
+  "image": "assets/certificates/edraak/edraak-31.svg"
+ },
+ {
+  "id": "edraak-32",
+  "group": "edraak",
+  "title": {
+   "en": "الذكاء العاطفي",
+   "ar": "الذكاء العاطفي"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/a5272671c88b4110b67ae5a389b5dbc2",
+  "image": "assets/certificates/edraak/edraak-32.svg"
+ },
+ {
+  "id": "edraak-33",
+  "group": "edraak",
+  "title": {
+   "en": "على درب الحقيقة: الصحافة الاستقصائية",
+   "ar": "على درب الحقيقة: الصحافة الاستقصائية"
+  },
+  "issuer": {
+   "en": "Arab Reporters for Investigative Journalism",
+   "ar": "Arab Reporters for Investigative Journalism"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-30",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/f2453ecda6954ee3adcce90b404a39b8",
+  "image": "assets/certificates/edraak/edraak-33.svg"
+ },
+ {
+  "id": "edraak-34",
+  "group": "edraak",
+  "title": {
+   "en": "التفكير الناقد",
+   "ar": "التفكير الناقد"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/09bbe40f2d9f42ec926591c5647f8d9a",
+  "image": "assets/certificates/edraak/edraak-34.svg"
+ },
+ {
+  "id": "edraak-35",
+  "group": "edraak",
+  "title": {
+   "en": "أساسيات في الأمن السيبراني",
+   "ar": "أساسيات في الأمن السيبراني"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-28",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/005f1f7f4921424e9babb33bbd2fd6f7",
+  "image": "assets/certificates/edraak/edraak-35.svg"
+ },
+ {
+  "id": "edraak-36",
+  "group": "edraak",
+  "title": {
+   "en": "مهارات متقدمة في تكنولوجيا التعليم",
+   "ar": "مهارات متقدمة في تكنولوجيا التعليم"
+  },
+  "issuer": {
+   "en": "َQueen Rania Teacher Academy",
+   "ar": "َQueen Rania Teacher Academy"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/c55f6cf2e3164d74a1d23af5990ff2d9",
+  "image": "assets/certificates/edraak/edraak-36.svg"
+ },
+ {
+  "id": "edraak-37",
+  "group": "edraak",
+  "title": {
+   "en": "إنترنت الأشياء",
+   "ar": "إنترنت الأشياء"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-08",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/134d76c9f70c495d89e0792b24af0a68",
+  "image": "assets/certificates/edraak/edraak-37.svg"
+ },
+ {
+  "id": "edraak-38",
+  "group": "edraak",
+  "title": {
+   "en": "الجداول الالكترونية",
+   "ar": "الجداول الالكترونية"
+  },
+  "issuer": {
+   "en": "Specto",
+   "ar": "Specto"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/6c7bfc5cada64c9b8ae8e4a795e91747",
+  "image": "assets/certificates/edraak/edraak-38.svg"
+ },
+ {
+  "id": "edraak-39",
+  "group": "edraak",
+  "title": {
+   "en": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة",
+   "ar": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة"
+  },
+  "issuer": {
+   "en": "",
+   "ar": ""
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "en": "Course-completion certificate issued through Edraak.",
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+  },
+  "credentialUrl": "https://courses.edraak.org/certificates/fa3b728adfa8439caa5a6004064e5cf5",
+  "image": "assets/certificates/edraak/edraak-39.svg"
+ }
 ]
