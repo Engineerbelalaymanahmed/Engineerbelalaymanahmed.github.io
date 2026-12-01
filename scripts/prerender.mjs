@@ -44,7 +44,6 @@ const pages = {
     `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
     sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml()}</div>`),
     sec(ui('do'), svGrid(), 'paper'),
-    sec(ui('build'), PR.filter(p => p.featured).length ? `<div class="grid">${PR.filter(p => p.featured).map(p => `<a class="card" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(p.title))}</h3><p class="mut">${esc(t(p.shortDescription))}</p></a>`).join('')}</div>` : `<p class="empty">${esc(ui('soon'))}</p>`),
     sec(ui('learn'), skGrid(), 'paper'),
     sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
   ],
@@ -66,7 +65,7 @@ const pages = {
   ],
   certifications: () => [
     head(ui('certifications')),
-    sec(null, CF.length ? `<div class="grid">${CF.map(c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[c.issuer, c.date].filter(Boolean).map(esc).join(' · ')}</p></article>`).join('')}</div>` : `<p class="empty">${esc(ui('emptyCerts'))}</p>`)
+    sec(null, CF.length ? `<div class="grid">${CF.map(c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p></article>`).join('')}</div>` : `<p class="empty">${esc(ui('emptyCerts'))}</p>`)
   ],
   social: () => {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
