@@ -5,7 +5,8 @@ const sets=[['certificates',['id','title']],['projects',['id','title','slug']],[
 for(const[n,req]of sets){const a=J(`data/${n}.json`),ids=new Set();
  a.forEach((x,i)=>{req.forEach(k=>ck(x[k],`${n}[${i}] missing ${k}`));ck(!ids.has(x.id),`${n}: duplicate id ${x.id}`);ids.add(x.id);
   for(const k of['image','thumbnail'])if(x[k]&&!/^https:/.test(x[k]))ck(existsSync(x[k]),`${n}[${i}] ${k} not found: ${x[k]}`);
-  if(x.url)ck(/^https:\/\//.test(x.url),`${n}[${i}] url must be https`)});
+  if(x.url)ck(/^https:\/\//.test(x.url),`${n}[${i}] url must be https`);
+  if(x.credentialUrl)ck(/^https:\/\//.test(x.credentialUrl),`${n}[${i}] credentialUrl must be https`)});
  if(n==='projects')ck(new Set(a.map(p=>p.slug)).size===a.length,'projects: duplicate slug')}
 const AD='content/articles';
 if(existsSync(AD))for(const f of readdirSync(AD)){if(!/\.(ar|en)\.md$/.test(f))continue;const s2=readFileSync(join(AD,f),'utf8');
