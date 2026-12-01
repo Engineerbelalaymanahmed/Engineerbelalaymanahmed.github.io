@@ -153,6 +153,7 @@ async function article(){
  body.innerHTML=mdToHtml(stripFm(raw));
  const rel=all.filter(x=>x.slug!==a.slug).slice(0,3);
  const wrap=h('div',{class:'art-head',lang:v.lang,dir:v.lang==='ar'?'rtl':'ltr'},
+  a.cover?h('figure',{class:'art-cover'},img(R+a.cover,v.title,{width:1600,height:900,loading:'eager'})):null,
   byline(a,v),
   h('p',{class:'lead'},v.summary),
   shareRow(a,v),body,
