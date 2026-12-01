@@ -1,0 +1,30 @@
+name: Import article cover
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and verify the two images
+        run: |
+          set -euo pipefail
+          d=assets/articles/foundation-vs-operations
+          mkdir -p "$d"
+          curl -fsSL -o "$d/cover.jpg" 'https://drive.google.com/uc?export=download&id=1IGJJTl5lUKEO-qyGeeye7ty-eC-_r94h'
+          curl -fsSL -o "$d/cover-og.jpg" 'https://drive.google.com/uc?export=download&id=14MqbILATA0XZFdiZmpcKoIc8I2yA0UPR'
+          for f in "$d/cover.jpg" "$d/cover-og.jpg"; do
+            s=$(stat -c%s "$f")
+            m=$(od -An -tx1 -N3 "$f" | tr -d ' \n')
+            echo "$f size=$s magic=$m"
+            test "$s" -gt 20000
+            test "$m" = "ffd8ff"
+          done
+      - name: Commit the images to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/articles/foundation-vs-operations
+          git commit -m "Add the article cover and its og:image"
+          git push
