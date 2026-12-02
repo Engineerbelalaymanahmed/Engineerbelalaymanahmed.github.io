@@ -83,8 +83,13 @@ const OG = (a) => {
     '@context': 'https://schema.org', '@type': 'Article', headline: v.title, description: v.summary || v.title,
     datePublished: a.date, inLanguage: v.lang, image: [img],
     mainEntityOfPage: {'@type': 'WebPage', '@id': url},
-    author: {'@type': 'Person', name: 'Belal Ayman Ahmed', url: base + '/'},
-    publisher: {'@type': 'Person', name: 'Belal Ayman Ahmed', url: base + '/'}
+    url,
+    author: {'@type': 'Person', '@id': base + '/#person', name: 'Belal Ayman Ahmed', url: base + '/'},
+    publisher: {'@type': 'Organization', '@id': base + '/#org', name: 'EBAA', url: base + '/',
+      logo: {'@type': 'ImageObject', url: `${base}/assets/branding/logo-900.webp`, width: 900, height: 600}},
+    dateModified: a.date,
+    articleSection: (v.tags && v.tags.length) ? v.tags : undefined,
+    wordCount: v.words
   };
   return [
     `<meta property="og:type" content="article">`,
@@ -98,7 +103,8 @@ const OG = (a) => {
 
 for (const a of live) {
   const v = a.langs.en || a.langs.ar;
-  shell(`articles/${a.slug}`, '../../', 'article', `${v.title} - ${NAME}`, v.summary || v.title, `articles/${a.slug}/`);
+  // Arabic headlines are long; a short brand suffix keeps the title inside the SERP width.
+  shell(`articles/${a.slug}`, '../../', 'article', `${v.title} | ${v.lang === 'ar' ? 'EBAA' : NAME}`, v.summary || v.title, `articles/${a.slug}/`);
   // Article pages replace the site-level Open Graph type and add article metadata + structured data.
   const f = `articles/${a.slug}/index.html`;
   let html = readFileSync(f, 'utf8');
@@ -110,9 +116,11 @@ for (const a of live) {
 
 // Sitemap: add the listing plus every published article.
 const sm = readFileSync('sitemap.xml', 'utf8');
-const add = [`articles/`, ...live.map(a => `articles/${a.slug}/`)]
-  .filter(p => !sm.includes(`${SITE}${p}</loc>`))
-  .map(p => `<url><loc>${SITE}${p}</loc></url>`).join('\n');
+const have = new Set([...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]));
+const add = [{loc: `${SITE}articles/`, lastmod: ''},
+  ...live.map(a => ({loc: `${SITE}articles/${a.slug}/`, lastmod: a.date}))]
+  .filter(r => !have.has(r.loc))
+  .map(r => `<url><loc>${r.loc}</loc>${r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : ''}</url>`).join('\n');
 if (add) writeFileSync('sitemap.xml', sm.replace('</urlset>', `${add}\n</urlset>`));
 
 console.log(`articles: ${live.length} built${PREVIEW ? ' (preview: drafts included)' : ''}`);
