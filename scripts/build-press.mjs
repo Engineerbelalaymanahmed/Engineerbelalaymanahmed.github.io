@@ -164,9 +164,7 @@ const html = `<!doctype html>
 <meta name="twitter:title" content="${esc(TITLE)}">
 <meta name="twitter:description" content="${esc(DESC)}">
 <meta name="twitter:image" content="${esc(SITE)}assets/branding/og.jpg">
-<link rel="icon" href="${R}assets/icons/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="${R}assets/icons/favicon.png" sizes="64x64" type="image/png">
-<link rel="apple-touch-icon" href="${R}assets/icons/apple-touch-icon.png">
+<link rel="icon" href="${R}assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}site.webmanifest">
 <link rel="stylesheet" href="${R}assets/css/main.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
