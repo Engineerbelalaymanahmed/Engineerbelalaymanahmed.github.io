@@ -135,3 +135,7 @@ html[lang=ar] .prose{line-height:2.05;font-size:1.08rem}
 .cert-qr.link:hover,.cert-qr.link:focus-visible{box-shadow:0 0 0 2px var(--gold)}
 .card .cert-qr{padding:6px;margin-top:8px;align-self:flex-start}
 .card .cert-qr svg{width:62px;height:62px}
+
+/* Press kit: Arabic blocks need the same line-height the Arabic UI uses. */
+html[data-page=press] [lang=ar] p,html[data-page=press] [lang=ar] .big,html[data-page=press] [lang=ar] .lead{line-height:1.9}
+html[data-page=press] .two>[lang=ar],html[data-page=press] .two>[lang=en]{min-width:0}
