@@ -58,6 +58,8 @@ for (const page of PAGES) {
 
 const link = (hreflang, href) => `<xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}"/>`;
 const entry = u => `<url><loc>${u.en}</loc>${link('en', u.en)}${link('ar', u.ar)}${link('x-default', u.en)}</url>\n<url><loc>${u.ar}</loc>${link('en', u.en)}${link('ar', u.ar)}${link('x-default', u.en)}</url>`;
-writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(entry).join('\n')}\n</urlset>\n`);
+// /press/ is one bilingual page with no counterpart, so it goes in without alternates.
+const pressEntry = `<url><loc>${SITE}press/</loc></url>`;
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(entry).join('\n')}\n${pressEntry}\n</urlset>\n`);
 writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 console.log(`shells: ${PAGES.length * LANGS.length} pages (${PAGES.length} en + ${PAGES.length} ar), sitemap ${urls.length * 2} URLs with hreflang pairs`);
