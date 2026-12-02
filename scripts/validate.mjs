@@ -12,7 +12,7 @@ const AD='content/articles';
 if(existsSync(AD))for(const f of readdirSync(AD)){if(!/\.(ar|en)\.md$/.test(f))continue;const s2=readFileSync(join(AD,f),'utf8');
  ['title','summary','date','lang'].forEach(k=>ck(new RegExp('^'+k+':','m').test(s2),`content/articles/${f} missing ${k}`));
  ck(/^date:\s*\d{4}-\d{2}-\d{2}$/m.test(s2),`content/articles/${f} date must be YYYY-MM-DD`);}
-const walk=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return f==='.git'?[]:statSync(p).isDirectory()?walk(p):[p]});
+const walk=d=>readdirSync(d).flatMap(f=>{const p=join(d,f);return (f==='.git'||f==='node_modules')?[]:statSync(p).isDirectory()?walk(p):[p]});
 for(const f of walk('.').filter(f=>/\.(html|json|js|css)$/.test(f)&&!/^(scripts|docs)/.test(f))){const s=readFileSync(f,'utf8');
  if(/noya\.et\.team/i.test(s))bad.push(`legacy email in ${f}`);
  if(!f.includes('samples')&&/CONTENT_PENDING|PLACEHOLDER|TODO/.test(s))bad.push(`placeholder token in ${f}`)}
