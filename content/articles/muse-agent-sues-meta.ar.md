@@ -5,8 +5,8 @@ byline: بلال أيمن أحمد، مؤسس EBAA
 date: 2026-12-02
 lang: ar
 tags: [وكلاء الذكاء الاصطناعي, ميتا, قانون, بيزنس صغير]
-cover: assets/articles/muse-agent-sues-meta/cover.png
-og: assets/articles/muse-agent-sues-meta/cover.png
+cover: assets/articles/muse-agent-sues-meta/cover.svg
+og: assets/articles/muse-agent-sues-meta/cover.svg
 draft: false
 ---
 
