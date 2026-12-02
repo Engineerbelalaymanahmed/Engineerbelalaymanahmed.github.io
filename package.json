@@ -1,0 +1,8 @@
+{
+  "name": "ebaa-site",
+  "private": true,
+  "description": "Build tooling for the EBAA site. The site itself is plain HTML, CSS and JSON with no runtime dependencies; the only package here rasterises article covers into social preview PNGs during deploy.",
+  "devDependencies": {
+    "sharp": "0.33.5"
+  }
+}
