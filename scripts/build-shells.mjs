@@ -1,0 +1,63 @@
+// Generates the per-page HTML shells for every language, plus sitemap.xml and robots.txt.
+// Run from repo root: node scripts/build-shells.mjs
+//
+// One source of copy per page and language lives in data/pages.json, one base URL in
+// data/site.json (through scripts/site.mjs), and one HTML shape in scripts/template.html.
+// English pages sit at /services/, Arabic pages at /ar/services/, and every page carries
+// its own canonical plus the hreflang pair that points at its counterpart.
+import {readFileSync, writeFileSync, mkdirSync} from 'fs';
+import {SITE} from './site.mjs';
+
+const PAGES = ['home', 'services', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact'];
+const LANGS = ['en', 'ar'];
+const HTML_LANG = {en: 'en', ar: 'ar'}, OG_LOCALE = {en: 'en_US', ar: 'ar_AR'};
+const SKIP = {en: 'Skip to content', ar: 'تخطَّ إلى المحتوى'};
+const JSMSG = {en: 'Enable JavaScript to see the full site.', ar: 'فعّل JavaScript لعرض الموقع كاملًا.'};
+const LABEL = {en: 'Main', ar: 'القائمة الرئيسية'};
+
+const tpl = readFileSync('scripts/template.html', 'utf8');
+const copy = JSON.parse(readFileSync('data/pages.json', 'utf8'));
+const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Path of a page in a language, always with a trailing slash, relative to the site root.
+const relPath = (lang, page) => `${lang === 'ar' ? 'ar/' : ''}${page === 'home' ? '' : `${page}/`}`;
+const depth = rel => rel.split('/').filter(Boolean).length;
+const rootOf = rel => (depth(rel) ? '../'.repeat(depth(rel)) : './');
+
+const alternates = (enRel, arRel) => [
+  `<link rel="alternate" hreflang="en" href="${SITE}${enRel}">`,
+  `<link rel="alternate" hreflang="ar" href="${SITE}${arRel}">`,
+  `<link rel="alternate" hreflang="x-default" href="${SITE}${enRel}">`
+].join('\n');
+
+const urls = [];
+for (const page of PAGES) {
+  const enRel = relPath('en', page), arRel = relPath('ar', page);
+  for (const lang of LANGS) {
+    const rel = lang === 'ar' ? arRel : enRel,
+          c = copy[lang]?.[page] || copy.en[page],
+          file = `${rel}index.html`;
+    mkdirSync(rel || '.', {recursive: true});
+    writeFileSync(file, tpl
+      .replaceAll('{{LANG}}', HTML_LANG[lang])
+      .replaceAll('{{DIR}}', lang === 'ar' ? 'rtl' : 'ltr')
+      .replaceAll('{{OGLOCALE}}', OG_LOCALE[lang])
+      .replaceAll('{{SKIP}}', SKIP[lang])
+      .replaceAll('{{JSMSG}}', JSMSG[lang])
+      .replaceAll('{{NAVLABEL}}', LABEL[lang])
+      .replaceAll('{{ROOT}}', rootOf(rel))
+      .replaceAll('{{PAGE}}', page)
+      .replaceAll('{{TITLE}}', esc(c.title))
+      .replaceAll('{{DESC}}', esc(c.desc))
+      .replaceAll('{{SITE}}', SITE)
+      .replaceAll('{{PATH}}', rel)
+      .replaceAll('{{ALT}}', alternates(enRel, arRel)));
+  }
+  urls.push({en: `${SITE}${enRel}`, ar: `${SITE}${arRel}`});
+}
+
+const link = (hreflang, href) => `<xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}"/>`;
+const entry = u => `<url><loc>${u.en}</loc>${link('en', u.en)}${link('ar', u.ar)}${link('x-default', u.en)}</url>\n<url><loc>${u.ar}</loc>${link('en', u.en)}${link('ar', u.ar)}${link('x-default', u.en)}</url>`;
+writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(entry).join('\n')}\n</urlset>\n`);
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
+console.log(`shells: ${PAGES.length * LANGS.length} pages (${PAGES.length} en + ${PAGES.length} ar), sitemap ${urls.length * 2} URLs with hreflang pairs`);
