@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="EBAA">
+  <!-- The EBAA crown mark, traced from the logo so it stays sharp at any size. -->
+  <rect width="64" height="64" rx="12" fill="#0d0d0f"/>
+  <g fill="#d4a94e" fill-rule="evenodd" transform="translate(9 19.8) scale(0.46)">
+      <path d="M48.53 0.0 L52.54 3.88 L52.14 5.48 L63.1 23.26 L62.83 24.2 L61.63 22.33 L65.24 30.08 L58.96 33.29 L48.66 13.5 L37.7 33.42 L32.22 29.55 L48.53 0.0 Z"/>
+      <path d="M98.4 17.25 L99.87 17.51 L99.06 18.98 L100.0 19.79 L97.86 20.19 L95.32 23.93 L80.48 52.81 L16.58 52.94 L0.0 19.39 L4.41 20.19 L28.61 32.22 L25.67 37.17 L12.3 30.35 L20.59 46.66 L56.02 47.33 L77.01 46.66 L85.96 29.81 L71.39 37.03 L68.85 32.09 L98.4 17.25 Z"/>
+      <path d="M30.75 33.42 L43.58 40.24 L31.02 40.37 L28.34 38.64 L30.75 33.42 Z"/>
+      <path d="M66.04 33.56 L69.25 37.97 L66.71 39.84 L53.74 40.37 L66.04 33.56 Z"/>
+  </g>
+</svg>
