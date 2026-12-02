@@ -3,11 +3,12 @@
 // a crawler or a no-JS reader gets the full text, the assets and the contact details.
 // Run from repo root after scripts/prerender.mjs: node scripts/build-press.mjs
 import {readFileSync, writeFileSync, mkdirSync} from 'fs';
+import {SITE} from './site.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), PR = J('data/projects.json'),
       CF = J('data/certificates.json'), PK = J('data/packages.json'), SK = J('data/skills.json');
-const SITE = J('data/site.json').siteUrl, R = '../';
+const R = '../';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const t = (v, l) => (v && typeof v === 'object') ? (v[l] ?? v.en ?? '') : (v ?? '');
 
