@@ -88,21 +88,30 @@ const shell = (dir, root, page, title, desc, path, lang = 'en', alt = '') => {
 };
 shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and research on digital marketing, brands and cybersecurity.', 'articles/', 'en', altLinks('articles/', 'ar/articles/'));
 shell('ar/articles', '../../', 'articles', 'المقالات | EBAA', 'مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني.', 'ar/articles/', 'ar', altLinks('articles/', 'ar/articles/'));
-const OG = (a) => {
-  const v = a.langs.en || a.langs.ar, base = SITE.replace(/\/$/, ''), url = `${base}/articles/${a.slug}/`;
+const OG = (a, x, canonicalPath, L) => {
+  const base = SITE.replace(/\/$/, ''), url = `${base}/${canonicalPath}`;
   const ogPath = a.og || a.cover;
   const img = ogPath ? `${base}/${ogPath.replace(/^\//, '')}` : `${base}/assets/branding/og.jpg`;
   const ld = {
-    '@context': 'https://schema.org', '@type': 'Article', headline: v.title, description: v.summary || v.title,
-    datePublished: a.date, inLanguage: v.lang, image: [img],
+    '@context': 'https://schema.org', '@type': 'Article', headline: x.title, description: x.summary || x.title,
+    datePublished: a.date, inLanguage: x.lang, image: [img],
     mainEntityOfPage: {'@type': 'WebPage', '@id': url},
     url,
     author: {'@type': 'Person', '@id': base + '/#person', name: 'Belal Ayman Ahmed', url: base + '/'},
     publisher: {'@type': 'Organization', '@id': base + '/#org', name: 'EBAA', url: base + '/',
       logo: {'@type': 'ImageObject', url: `${base}/assets/branding/logo-900.webp`, width: 900, height: 600}},
     dateModified: a.date,
-    articleSection: (v.tags && v.tags.length) ? v.tags : undefined,
-    wordCount: v.words
+    articleSection: (x.tags && x.tags.length) ? x.tags : undefined,
+    wordCount: x.words
+  };
+  // Breadcrumbs give the article a place in the site tree, in the page's own language.
+  const home = `${base}/${x.lang === 'ar' ? 'ar/' : ''}`, list = `${home}articles/`;
+  const crumbs = {
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      {'@type': 'ListItem', position: 1, name: x.lang === 'ar' ? 'الرئيسية' : 'Home', item: home},
+      {'@type': 'ListItem', position: 2, name: x.lang === 'ar' ? 'المقالات' : 'Articles', item: list},
+      {'@type': 'ListItem', position: 3, name: x.title, item: url}
+    ]
   };
   return [
     `<meta property="og:type" content="article">`,
@@ -110,7 +119,8 @@ const OG = (a) => {
     `<meta property="og:image" content="${esc(img)}">`,
     `<meta property="article:published_time" content="${esc(a.date)}">`,
     `<meta property="article:author" content="Belal Ayman Ahmed">`,
-    `<script type="application/ld+json">${JSON.stringify(ld)}</script>`
+    `<script type="application/ld+json">${JSON.stringify(ld)}</script>`,
+    `<script type="application/ld+json">${JSON.stringify(crumbs)}</script>`
   ].join('\n');
 };
 
@@ -131,14 +141,17 @@ for (const a of live) {
           root = '../'.repeat(dir.split('/').filter(Boolean).length);
     shell(dir, root, 'article',
       `${x.title} | ${x.lang === 'ar' ? 'EBAA' : NAME}`, x.summary || x.title, canonical, L, alt);
+    // Each language page replaces the site-level Open Graph type and carries its own
+    // Article and BreadcrumbList structured data, in that page's language.
+    const f = `${dir}/index.html`;
+    let html = readFileSync(f, 'utf8');
+    html = html.replace('<meta property="og:type" content="website">', OG(a, x, canonical, L))
+      // The page's own locale follows the text it actually shows, not the URL it sits at.
+      .replace(/<meta property="og:locale" content="[^"]*">/, `<meta property="og:locale" content="${x.lang === 'ar' ? 'ar_AR' : 'en_US'}">`);
+    const ogPath2 = a.og || a.cover;
+    if (ogPath2) html = html.replaceAll(`${SITE}assets/branding/og.jpg`, `${SITE.replace(/\/$/, '')}/${ogPath2.replace(/^\//, '')}`);
+    writeFileSync(f, html);
   }
-  // Article pages replace the site-level Open Graph type and add article metadata + structured data.
-  const f = `articles/${a.slug}/index.html`;
-  let html = readFileSync(f, 'utf8');
-  html = html.replace('<meta property="og:type" content="website">', OG(a));
-  const ogPath2 = a.og || a.cover;
-  if (ogPath2) html = html.replaceAll(`${SITE}assets/branding/og.jpg`, `${SITE.replace(/\/$/, '')}/${ogPath2.replace(/^\//, '')}`);
-  writeFileSync(f, html);
 }
 
 // Sitemap: add the listing plus every published article.
