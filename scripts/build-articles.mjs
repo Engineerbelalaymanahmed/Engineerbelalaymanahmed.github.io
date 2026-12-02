@@ -8,6 +8,7 @@
 import {readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync} from 'fs';
 import {plainText} from '../assets/js/md.mjs';
 import {SITE, root} from './site.mjs';
+import {ogImageFor} from './og-image.mjs';
 
 const DIR = 'content/articles', PREVIEW = process.env.ARTICLES_PREVIEW === '1';
 const NAME = 'Engineer Belal Ayman Ahmed';
@@ -60,7 +61,7 @@ for (const file of readdirSync(DIR).sort()) {
 const all = [...bySlug.values()].sort((x, y) => String(y.date).localeCompare(String(x.date)));
 const live = all.filter(a => !a.draft || PREVIEW);
 const index = live.map(a => ({
-  slug: a.slug, date: a.date, tags: a.tags, cover: a.cover, platforms: a.platforms,
+  slug: a.slug, date: a.date, tags: a.tags, cover: a.cover, og: a.og || '', platforms: a.platforms,
   draft: a.draft, primary: a.langs.ar && !a.langs.en ? 'ar' : 'en', langs: a.langs
 }));
 writeFileSync('data/articles.json', JSON.stringify(index, null, 1) + '\n');
@@ -90,8 +91,9 @@ shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and researc
 shell('ar/articles', '../../', 'articles', 'المقالات | EBAA', 'مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني.', 'ar/articles/', 'ar', altLinks('articles/', 'ar/articles/'));
 const OG = (a, x, canonicalPath, L) => {
   const base = SITE.replace(/\/$/, ''), url = `${base}/${canonicalPath}`;
-  const ogPath = a.og || a.cover;
-  const img = ogPath ? `${base}/${ogPath.replace(/^\//, '')}` : `${base}/assets/branding/og.jpg`;
+  // Always the raster the build generates for this article, never the source art: social
+  // platforms do not render SVG, and a cover's own size is not 1200x630.
+  const img = `${base}/${ogImageFor(a)}`;
   const ld = {
     '@context': 'https://schema.org', '@type': 'Article', headline: x.title, description: x.summary || x.title,
     datePublished: a.date, inLanguage: x.lang, image: [img],
@@ -116,7 +118,6 @@ const OG = (a, x, canonicalPath, L) => {
   return [
     `<meta property="og:type" content="article">`,
     `<meta property="og:url" content="${esc(url)}">`,
-    `<meta property="og:image" content="${esc(img)}">`,
     `<meta property="article:published_time" content="${esc(a.date)}">`,
     `<meta property="article:author" content="Belal Ayman Ahmed">`,
     `<script type="application/ld+json">${JSON.stringify(ld)}</script>`,
@@ -148,8 +149,14 @@ for (const a of live) {
     html = html.replace('<meta property="og:type" content="website">', OG(a, x, canonical, L))
       // The page's own locale follows the text it actually shows, not the URL it sits at.
       .replace(/<meta property="og:locale" content="[^"]*">/, `<meta property="og:locale" content="${x.lang === 'ar' ? 'ar_AR' : 'en_US'}">`);
-    const ogPath2 = a.og || a.cover;
-    if (ogPath2) html = html.replaceAll(`${SITE}assets/branding/og.jpg`, `${SITE.replace(/\/$/, '')}/${ogPath2.replace(/^\//, '')}`);
+    // One og:image and one twitter:image per page, both absolute and both pointing at the
+    // generated 1200x630 PNG. The template's tags are rewritten in place; appending a second
+    // og:image here is what used to give article pages two of them.
+    const img = `${SITE.replace(/\/$/, '')}/${ogImageFor(a)}`;
+    html = html
+      .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(img)}">`)
+      .replace(/<meta property="og:image:alt" content="[^"]*">/, `<meta property="og:image:alt" content="${esc(x.title)}">`)
+      .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${esc(img)}">`);
     writeFileSync(f, html);
   }
 }
