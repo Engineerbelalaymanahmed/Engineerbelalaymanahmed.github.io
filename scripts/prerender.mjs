@@ -16,7 +16,9 @@ const ARTS = (() => { try { return J('data/articles.json'); } catch { return [];
 let currentSlug = null;
 const fmtDate = (d, l = 'en') => { try { return new Date(d + 'T00:00:00Z').toLocaleDateString(l === 'ar' ? 'ar-EG' : 'en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}); } catch { return d; } };
 const uiL = (k, l) => I[l]?.[k] ?? I.en[k] ?? k;
-const lang = 'en', ui = k => I[lang][k] ?? I.en[k] ?? k, t = v => v && typeof v === 'object' ? v[lang] ?? v.en ?? '' : v ?? '';
+let lang = 'en';
+const ui = k => I[lang]?.[k] ?? I.en[k] ?? k, t = v => v && typeof v === 'object' ? v[lang] ?? v.en ?? '' : v ?? '';
+const DIRS = {en: '', ar: 'ar/'}, other = l => (l === 'ar' ? 'en' : 'ar');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Render a group intro: lead paragraph, then the "**Name** — description" entries as a list.
 const mdIntro = s => {
@@ -45,8 +47,8 @@ const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
   `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul>`;
 const logoHtml = () => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="lazy" decoding="async"></div>`;
 
-const headerHtml = page => `<div class="wrap bar"><a class="brand" href="{R}">${esc(t(P.professionalName))}</a><nav aria-label="Main">${NAV.map(p =>
-  `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><button id="lt" class="btn sm" lang="ar">العربية</button></div>`;
+const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}">${esc(t(P.professionalName))}</a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
+  `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
 
 const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc(t(P.professionalName))}</strong><p class="mut small">${esc(t(P.bio.short))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name))}. ${esc(ui('rights'))}.</p></div><nav aria-label="Footer">${NAV.map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}">${esc(ui(p))}</a>`).join('')}</nav><div>${socialsHtml()}<p class="small"><a href="mailto:${esc(P.contact.professional.email)}" dir="ltr">${esc(P.contact.professional.email)}</a></p></div></div>`;
@@ -114,13 +116,13 @@ const pages = {
   article: () => {
     const a = ARTS.find(x => x.slug === currentSlug);
     if (!a) return [head(ui('notFound')), sec(null, `<p class="empty">${esc(ui('notFound'))}</p>`)];
-    const x = a.langs.en || a.langs.ar, other = Object.keys(a.langs).find(k => k !== x.lang);
+    const x = a.langs[lang] || a.langs.en || a.langs.ar, other = Object.keys(a.langs).find(k => k !== x.lang);
     const body = mdToHtml(stripFm(readFileSync(x.file, 'utf8')));
     const rel = ARTS.filter(r => r.slug !== a.slug).slice(0, 3);
     const byline = `<div class="byline"><img class="avatar" src="{R}assets/profile/4-about-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="96" height="96" loading="eager" decoding="async"><div class="byline-txt"><a class="byline-name" href="{R}information/">${esc(tl(P.professionalName, x.lang))}</a><p class="small mut">${esc(x.byline || tl(P.bio.short, x.lang))}</p><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(uiL('minRead', x.lang))}</span>${a.draft ? `<span class="badge">${esc(uiL('draftNote', x.lang))}</span>` : ''}</p></div></div>`;
     const cover = a.cover ? `<figure class="art-cover"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="eager" decoding="async"></figure>` : '';
     const author = `<aside class="card author"><img class="avatar lg" src="{R}assets/profile/4-about-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="800" height="800" loading="lazy" decoding="async"><div><p class="gold small">${esc(ui('writtenBy'))}</p><h3>${esc(tl(P.professionalName, x.lang))}</h3><p class="mut small">${esc(tl(P.bio.official, x.lang))}</p><div class="cta"><a class="btn" href="{R}information/">${esc(ui('about'))}</a><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a></div>${socialsHtml()}</div></aside>`;
-    return [head(x.title), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="art-lang">${other ? `<a class="btn sm" href="{R}articles/${a.slug}/?lang=${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div></div>`),
+    return [head(x.title), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="art-lang">${other ? `<a class="btn sm" href="{R}${DIRS[other]}articles/${a.slug}/" hreflang="${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div></div>`),
       rel.length ? sec(ui('moreArticles'), `<div class="art-list">${rel.map(artCardHtml).join('')}</div>`) : null];
   },
   certifications: () => {
@@ -149,17 +151,43 @@ const pages = {
   }
 };
 
-const targets = NAV.map(p => ({page: p, file: p === 'home' ? 'index.html' : `${p}/index.html`, root: p === 'home' ? './' : '../', slug: null}))
-  .concat(ARTS.filter(a => a?.slug).map(a => ({page: 'article', file: `articles/${a.slug}/index.html`, root: '../../', slug: a.slug})));
+const pageTargets = [];
+for (const L of ['en', 'ar']) {
+  for (const p of NAV) {
+    const dir = `${DIRS[L]}${p === 'home' ? '' : `${p}/`}`,
+          up = dir.split('/').filter(Boolean).length;
+    pageTargets.push({
+      page: p, lang: L, slug: null, file: `${dir}index.html`,
+      root: up ? '../'.repeat(up) : './',
+      // Where the language switch goes: the same page in the other language.
+      counterpart: `${DIRS[other(L)]}${p === 'home' ? '' : `${p}/`}`
+    });
+  }
+}
+// One target per article and per language it exists in: /articles/<slug>/ and /ar/articles/<slug>/.
+for (const a of ARTS.filter(x => x?.slug)) {
+  for (const L of ['en', 'ar']) {
+    const dir = `${DIRS[L]}articles/${a.slug}/`, up = dir.split('/').filter(Boolean).length;
+    pageTargets.push({
+      page: 'article', lang: L, slug: a.slug, file: `${dir}index.html`,
+      root: up ? '../'.repeat(up) : './',
+      counterpart: `${DIRS[other(L)]}articles/${a.slug}/`
+    });
+  }
+}
+const targets = pageTargets;
 
 for (const t of targets) {
-  const {page, file, root} = t;
+  const {page, file, root, counterpart} = t;
+  lang = t.lang || 'en';
   currentSlug = t.slug;
   let html = readFileSync(file, 'utf8');
-  const fill = s => s.replaceAll('{R}', root);
+  // {R} is the site root (assets, data). Page links also carry the language prefix.
+  const linkRoot = root + (lang === 'ar' ? 'ar/' : '');
+  const fill = s => String(s).replaceAll('{R}assets/', `${root}assets/`).replaceAll('{R}', linkRoot);
   const parts = [...pages[page]().filter(Boolean), ...(page === 'contact' ? [] : [cta()])].map(fill);
   html = html
-    .replace('<header id="hdr"></header>', `<header id="hdr">${fill(headerHtml(page))}</header>`)
+    .replace('<header id="hdr"></header>', `<header id="hdr">${fill(headerHtml(page, root + (counterpart ?? '')))}</header>`)
     .replace(/<main id="main" tabindex="-1">[\s\S]*?<\/main>/, `<main id="main" tabindex="-1">${parts.join('')}</main>`)
     .replace('<footer id="ftr"></footer>', `<footer id="ftr">${fill(footerHtml())}</footer>`);
   writeFileSync(file, html);
