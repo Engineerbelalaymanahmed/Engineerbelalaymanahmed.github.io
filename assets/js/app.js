@@ -14,6 +14,8 @@ const h=(tag,a={},...k)=>{const e=D.createElement(tag);for(const[n,v]of Object.e
 const ext=(u,c,...k)=>h('a',{href:u,class:c,target:'_blank',rel:'noopener noreferrer'},...k);
 const path=p=>R+(lang==='ar'?'ar/':'')+(p==='home'?'':p+'/');
 const otherLangPath=p=>R+(lang==='ar'?'':'ar/')+(p==='home'?'':p+'/');
+// The press kit is one bilingual page at the site root, not under /ar/.
+const rootPath=p=>R+(p==='home'?'':p+'/');
 const asset=p=>/^https:/.test(p)?p:R+p;
 const ph=alt=>h('div',{class:'ph',role:'img','aria-label':alt},ui('imgMissing'));
 const img=(p,alt,a={})=>p?h('img',{src:asset(p),alt,loading:'lazy',decoding:'async',...a,onerror(){this.replaceWith(ph(alt))}}):ph(alt);
@@ -53,11 +55,11 @@ async function home(){
  sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo())),
  sec(ui('do'),svGrid(sv||[]),'paper'),
  sec(ui('learn'),skGrid(sk||[]),'paper'),
- sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(path('press'),ui('press')),btn(path('social'),ui('social')))))]}
+ sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(rootPath('press'),ui('press')),btn(path('social'),ui('social')))))]}
 
 async function information(){
  const [sv,sk]=await Promise.all([get('services'),get('skills')]);
- return[head(ui('information')),sec(ui('about'),h('div',{class:'two'},h('div',{class:'portrait',style:'max-width:300px;margin:auto'},img('assets/profile/4-about-800.webp',P.fullNameAr||t(P.professionalName),{loading:'eager',width:800,height:800})),h('div',{},h('p',{class:'gold'},P.fullNameAr||''),h('p',{class:'big'},t(P.bio.long)),h('p',{class:'mt'},h('strong',{},ui('birthdate')+': '),t(P.birthDate)),h('p',{class:'mt'},btn(path('press'),ui('press')))))),sec(ui('skills'),skGrid(sk||[]),'paper'),sec(ui('services'),svGrid(sv||[])),
+ return[head(ui('information')),sec(ui('about'),h('div',{class:'two'},h('div',{class:'portrait',style:'max-width:300px;margin:auto'},img('assets/profile/4-about-800.webp',P.fullNameAr||t(P.professionalName),{loading:'eager',width:800,height:800})),h('div',{},h('p',{class:'gold'},P.fullNameAr||''),h('p',{class:'big'},t(P.bio.long)),h('p',{class:'mt'},h('strong',{},ui('birthdate')+': '),t(P.birthDate)),h('p',{class:'mt'},btn(rootPath('press'),ui('press')))))),sec(ui('skills'),skGrid(sk||[]),'paper'),sec(ui('services'),svGrid(sv||[])),
   P.journey?.length?sec(ui('journey'),tl(P.journey)):null,P.experience?.length?sec(ui('experience'),tl(P.experience)):null]}
 
 const CS=['problem','research','strategy','planning','execution','technology','result','lessons'];
