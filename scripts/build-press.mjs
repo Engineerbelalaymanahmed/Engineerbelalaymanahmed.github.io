@@ -155,10 +155,19 @@ const html = `<!doctype html>
 <meta property="og:description" content="${esc(DESC)}">
 <meta property="og:url" content="${esc(URL)}">
 <meta property="og:image" content="${esc(SITE)}assets/branding/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(NAME_EN)} - EBAA - press kit">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="${R}assets/icons/favicon.png">
+<meta name="twitter:title" content="${esc(TITLE)}">
+<meta name="twitter:description" content="${esc(DESC)}">
+<meta name="twitter:image" content="${esc(SITE)}assets/branding/og.jpg">
+<link rel="icon" href="${R}assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="${R}assets/icons/favicon.png" sizes="64x64" type="image/png">
+<link rel="apple-touch-icon" href="${R}assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="${R}site.webmanifest">
 <link rel="stylesheet" href="${R}assets/css/main.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>
 </head>
