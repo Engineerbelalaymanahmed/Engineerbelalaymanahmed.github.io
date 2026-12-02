@@ -2,7 +2,9 @@ import {mdToHtml,stripFm} from './md.mjs';
 const D=document,H=D.documentElement,R=H.dataset.root,PAGE=H.dataset.page;
 const DEV=['localhost','127.0.0.1'].includes(location.hostname)&&location.search.includes('sample');
 const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{return null}};
-let lang=ls('lang')||'en',site,P,S,I,api=null;const C={};
+// Language comes from the URL the build generated (/ is English, /ar/ is Arabic),
+// never from a stored preference, so a shared link always opens in the language it names.
+let lang=H.dataset.lang==='ar'?'ar':'en',site,P,S,I,api=null;const C={};
 // Data layer: the only place that knows where content lives. Set site.json "apiBase" to move to an API/CMS.
 const get=n=>C[n]??=fetch(api?`${api}/${n}`:`${R}data/${DEV&&/^(certificates|projects)$/.test(n)?'samples/':''}${n}.json`).then(r=>r.ok?r.json():null).catch(()=>null);
 const t=v=>v&&typeof v==='object'?v[lang]??v.en??'':v??'';
@@ -10,7 +12,8 @@ const ui=k=>I?.[lang]?.[k]??I?.en?.[k]??k.replace(/([A-Z])/g,' $1').replace(/^./
 const safe=u=>/^(https?:|mailto:|tel:|\/|\.|\?|#)/i.test(u)?u:'#';
 const h=(tag,a={},...k)=>{const e=D.createElement(tag);for(const[n,v]of Object.entries(a)){if(v==null||v===false)continue;if(n==='class')e.className=v;else if(n.startsWith('on'))e.addEventListener(n.slice(2),v);else e.setAttribute(n,n==='href'?safe(v):v===true?'':v)}e.append(...k.flat(9).filter(c=>c!=null&&c!==false));return e};
 const ext=(u,c,...k)=>h('a',{href:u,class:c,target:'_blank',rel:'noopener noreferrer'},...k);
-const path=p=>R+(p==='home'?'':p+'/');
+const path=p=>R+(lang==='ar'?'ar/':'')+(p==='home'?'':p+'/');
+const otherLangPath=p=>R+(lang==='ar'?'':'ar/')+(p==='home'?'':p+'/');
 const asset=p=>/^https:/.test(p)?p:R+p;
 const ph=alt=>h('div',{class:'ph',role:'img','aria-label':alt},ui('imgMissing'));
 const img=(p,alt,a={})=>p?h('img',{src:asset(p),alt,loading:'lazy',decoding:'async',...a,onerror(){this.replaceWith(ph(alt))}}):ph(alt);
@@ -29,7 +32,7 @@ const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateStrin
 const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
 const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},t(P.professionalName)),
  h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
- h('button',{id:'lt',class:'btn sm',lang:lang==='en'?'ar':'en',onclick:async()=>{lang=lang==='en'?'ar':'en';ls('lang',lang);await render();D.getElementById('lt')?.focus()}},lang==='en'?'العربية':'English'));
+ h('a',{id:'lt',class:'btn sm',href:otherLangPath(PAGE),hreflang:lang==='ar'?'en':'ar',lang:lang==='ar'?'en':'ar'},lang==='ar'?'English':'العربية'));
 const footer=()=>h('div',{class:'wrap foot'},logo(),h('div',{},h('strong',{},t(P.professionalName)),h('p',{class:'mut small'},t(P.bio.short)),h('p',{class:'mut small'},`© ${new Date().getFullYear()} ${t(P.name)}. ${ui('rights')}.`)),
  h('nav',{'aria-label':'Footer'},NAV.map(p=>h('a',{href:path(p)},ui(p)))),h('div',{},socials(),h('p',{class:'small'},h('a',{href:'mailto:'+P.contact.professional.email,dir:'ltr'},P.contact.professional.email))));
 const cta=()=>sec(ui('ctaTitle'),h('div',{class:'cta'},btn(path('contact'),ui('contactCta'),1),btn(path('social'),ui('social'))),'center');
