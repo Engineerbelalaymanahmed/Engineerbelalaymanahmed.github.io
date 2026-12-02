@@ -67,14 +67,27 @@ writeFileSync('data/articles.json', JSON.stringify(index, null, 1) + '\n');
 
 // Per-page HTML shells from scripts/template.html, same shape as generate-pages.sh output.
 const tpl = readFileSync('scripts/template.html', 'utf8');
-const shell = (dir, root, page, title, desc, path) => {
+const SKIP = {en: 'Skip to content', ar: 'تخطَّ إلى المحتوى'};
+const JSMSG = {en: 'Enable JavaScript to see the full site.', ar: 'فعّل JavaScript لعرض الموقع كاملًا.'};
+const NAVLABEL = {en: 'Main', ar: 'القائمة الرئيسية'};
+const OG_LOCALE = {en: 'en_US', ar: 'ar_AR'};
+const altLinks = (enPath, arPath) => [
+  `<link rel="alternate" hreflang="en" href="${SITE}${enPath}">`,
+  `<link rel="alternate" hreflang="ar" href="${SITE}${arPath}">`,
+  `<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`
+].join('\n');
+const shell = (dir, root, page, title, desc, path, lang = 'en', alt = '') => {
   mkdirSync(dir, {recursive: true});
   writeFileSync(`${dir}/index.html`, tpl
+    .replaceAll('{{LANG}}', lang).replaceAll('{{DIR}}', lang === 'ar' ? 'rtl' : 'ltr')
+    .replaceAll('{{OGLOCALE}}', OG_LOCALE[lang]).replaceAll('{{SKIP}}', SKIP[lang])
+    .replaceAll('{{JSMSG}}', JSMSG[lang]).replaceAll('{{NAVLABEL}}', NAVLABEL[lang])
     .replaceAll('{{ROOT}}', root).replaceAll('{{PAGE}}', page)
     .replaceAll('{{TITLE}}', esc(title)).replaceAll('{{DESC}}', esc(desc))
-    .replaceAll('{{SITE}}', SITE).replaceAll('{{PATH}}', path));
+    .replaceAll('{{SITE}}', SITE).replaceAll('{{PATH}}', path).replaceAll('{{ALT}}', alt));
 };
-shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and research on digital marketing, brands and cybersecurity.', 'articles/');
+shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and research on digital marketing, brands and cybersecurity.', 'articles/', 'en', altLinks('articles/', 'ar/articles/'));
+shell('ar/articles', '../../', 'articles', 'المقالات | EBAA', 'مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني.', 'ar/articles/', 'ar', altLinks('articles/', 'ar/articles/'));
 const OG = (a) => {
   const v = a.langs.en || a.langs.ar, base = SITE.replace(/\/$/, ''), url = `${base}/articles/${a.slug}/`;
   const ogPath = a.og || a.cover;
@@ -104,7 +117,18 @@ const OG = (a) => {
 for (const a of live) {
   const v = a.langs.en || a.langs.ar;
   // Arabic headlines are long; a short brand suffix keeps the title inside the SERP width.
-  shell(`articles/${a.slug}`, '../../', 'article', `${v.title} | ${v.lang === 'ar' ? 'EBAA' : NAME}`, v.summary || v.title, `articles/${a.slug}/`);
+  const langs = Object.keys(a.langs), primary = langs.includes('en') ? 'en' : 'ar';
+  const pathOf = L => `${L === 'ar' ? 'ar/' : ''}articles/${a.slug}/`;
+  // Both language URLs always exist so no link on the site can 404. When an article has
+  // only one language, the other URL shows that language's text and its canonical points
+  // at the URL that really holds the article, so Google sees one page, not two.
+  for (const L of ['en', 'ar']) {
+    const x = a.langs[L] || a.langs[primary],
+          canonical = a.langs[L] ? pathOf(L) : pathOf(primary),
+          alt = altLinks(pathOf('en'), pathOf('ar'));
+    shell(`${L === 'ar' ? 'ar/' : ''}articles/${a.slug}`, '../../', 'article',
+      `${x.title} | ${x.lang === 'ar' ? 'EBAA' : NAME}`, x.summary || x.title, canonical, L, alt);
+  }
   // Article pages replace the site-level Open Graph type and add article metadata + structured data.
   const f = `articles/${a.slug}/index.html`;
   let html = readFileSync(f, 'utf8');
@@ -117,10 +141,17 @@ for (const a of live) {
 // Sitemap: add the listing plus every published article.
 const sm = readFileSync('sitemap.xml', 'utf8');
 const have = new Set([...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]));
-const add = [{loc: `${SITE}articles/`, lastmod: ''},
-  ...live.map(a => ({loc: `${SITE}articles/${a.slug}/`, lastmod: a.date}))]
+const xl = (hreflang, href) => `<xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}"/>`;
+const pair = (enLoc, arLoc, lastmod) => {
+  const links = `${xl('en', enLoc)}${xl('ar', arLoc)}${xl('x-default', enLoc)}`;
+  return [{loc: enLoc, lastmod, links}, {loc: arLoc, lastmod, links}];
+};
+const listLinks = `${xl('en', `${SITE}articles/`)}${xl('ar', `${SITE}ar/articles/`)}${xl('x-default', `${SITE}articles/`)}`;
+const add = [{loc: `${SITE}articles/`, lastmod: '', links: listLinks},
+  {loc: `${SITE}ar/articles/`, lastmod: '', links: listLinks},
+  ...live.flatMap(a => pair(`${SITE}articles/${a.slug}/`, `${SITE}ar/articles/${a.slug}/`, a.date))]
   .filter(r => !have.has(r.loc))
-  .map(r => `<url><loc>${r.loc}</loc>${r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : ''}</url>`).join('\n');
+  .map(r => `<url><loc>${r.loc}</loc>${r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : ''}${r.links || ''}</url>`).join('\n');
 if (add) writeFileSync('sitemap.xml', sm.replace('</urlset>', `${add}\n</urlset>`));
 
 console.log(`articles: ${live.length} built${PREVIEW ? ' (preview: drafts included)' : ''}`);
