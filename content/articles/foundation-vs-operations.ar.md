@@ -3,7 +3,7 @@ title: التأسيس مش التشغيل: إزاي تختار باقة حضور
 summary: ست باقات في عيلتين: تأسيس مرة واحدة وتشغيل شهري. إيه اللي بيتغير بين كل باقة، وإيه اللي مش داخل فيها، والأسئلة اللي تسألها قبل ما تدفع.
 byline: المهندس بلال أيمن أحمد، مؤسس EBAA، مهندس أمن سيبراني وباحث في التسويق الرقمي
 date: 2026-12-01
-cover: assets/articles/foundation-vs-operations/cover.jpg
+cover: assets/articles/foundation-vs-operations/cover.svg
 og: assets/articles/foundation-vs-operations/cover-og.jpg
 lang: ar
 draft: false
