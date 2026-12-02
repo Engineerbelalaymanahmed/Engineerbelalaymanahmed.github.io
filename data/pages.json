@@ -1,0 +1,24 @@
+{
+  "en": {
+    "home": {"title": "Engineer Belal Ayman Ahmed - Digital Marketing and Cybersecurity", "desc": "Digital marketing strategist and cybersecurity researcher. Social media management, paid advertising, brand building, and secure digital solutions."},
+    "services": {"title": "Services and EBAA packages - Engineer Belal Ayman Ahmed", "desc": "Social media management, paid advertising and the six EBAA digital presence packages by Engineer Belal Ayman Ahmed: what each one includes and what it does not."},
+    "information": {"title": "About - Engineer Belal Ayman Ahmed", "desc": "Skills, services and professional profile of digital marketing strategist and cybersecurity researcher Belal Ayman Ahmed."},
+    "portfolio": {"title": "Portfolio - Engineer Belal Ayman Ahmed", "desc": "Projects and case studies in digital marketing, social media growth, and cybersecurity research."},
+    "articles": {"title": "Articles - Engineer Belal Ayman Ahmed", "desc": "Articles and research on digital marketing, brands and cybersecurity."},
+    "certifications": {"title": "Certifications - Engineer Belal Ayman Ahmed", "desc": "Searchable gallery of professional certifications and credentials."},
+    "social": {"title": "Social Hub - Engineer Belal Ayman Ahmed", "desc": "Every official account of Engineer Belal Ayman Ahmed in one place: LinkedIn, X, GitHub, YouTube, Facebook, Instagram, TikTok and Threads."},
+    "contact": {"title": "Contact - Engineer Belal Ayman Ahmed", "desc": "Professional email, phone, WhatsApp and Telegram for Engineer Belal Ayman Ahmed."},
+    "press": {"title": "Press Kit - Engineer Belal Ayman Ahmed", "desc": "Biography, achievements, headshots, logos and contact details for Engineer Belal Ayman Ahmed, ready for press use."}
+  },
+  "ar": {
+    "home": {"title": "المهندس بلال أيمن أحمد | تسويق رقمي وأمن سيبراني", "desc": "استراتيجي تسويق رقمي وباحث في الأمن السيبراني. إدارة حسابات التواصل الاجتماعي، الإعلانات المدفوعة، بناء العلامة التجارية، وحلول رقمية آمنة."},
+    "services": {"title": "الخدمات وباقات EBAA | المهندس بلال أيمن أحمد", "desc": "إدارة حسابات التواصل الاجتماعي والإعلانات المدفوعة وباقات الحضور الرقمي الست من EBAA: ما تتضمنه كل باقة وما لا تتضمنه."},
+    "information": {"title": "نبذة | المهندس بلال أيمن أحمد", "desc": "المهارات والخدمات والملف المهني لبلال أيمن أحمد، استراتيجي تسويق رقمي وباحث في الأمن السيبراني."},
+    "portfolio": {"title": "الأعمال | المهندس بلال أيمن أحمد", "desc": "مشاريع ودراسات حالة في التسويق الرقمي ونمو حسابات التواصل الاجتماعي وأبحاث الأمن السيبراني."},
+    "articles": {"title": "المقالات | EBAA", "desc": "مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني."},
+    "certifications": {"title": "الشهادات | المهندس بلال أيمن أحمد", "desc": "معرض قابل للبحث للشهادات والاعتمادات المهنية."},
+    "social": {"title": "الحسابات | المهندس بلال أيمن أحمد", "desc": "كل حسابات المهندس بلال أيمن أحمد الرسمية في مكان واحد: لينكدإن، إكس، جيت هاب، يوتيوب، فيسبوك، إنستغرام، تيك توك وثريدز."},
+    "contact": {"title": "تواصل | المهندس بلال أيمن أحمد", "desc": "البريد المهني والهاتف وواتساب وتيليجرام للمهندس بلال أيمن أحمد."},
+    "press": {"title": "الملف الصحفي | المهندس بلال أيمن أحمد", "desc": "نبذة وإنجازات وصور وشعارات وبيانات تواصل للمهندس بلال أيمن أحمد، جاهزة للاستخدام الصحفي."}
+  }
+}
