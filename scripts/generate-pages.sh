@@ -2,7 +2,10 @@
 # Regenerates per-page HTML shells (clean URLs), sitemap.xml and robots.txt.
 # Usage from repo root: SITE=https://your-domain/ bash scripts/generate-pages.sh
 set -e
-SITE="${SITE:-https://engineerbelalaymanahmed.github.io/}"; N="Engineer Belal Ayman Ahmed"; : > sitemap.tmp
+# Base URL: data/site.json "siteUrl" through scripts/site.mjs - the single source
+# of truth for every absolute URL the build emits. SITE=... overrides it locally.
+SITE="${SITE:-$(node --input-type=module -e "import {SITE} from './scripts/site.mjs'; process.stdout.write(SITE)")}"
+N="Engineer Belal Ayman Ahmed"; : > sitemap.tmp
 gen(){ d="$1"; root="./"; out="index.html"; pg="home"; u=""
   if [ -n "$d" ]; then mkdir -p "$d"; root="../"; out="$d/index.html"; pg="$d"; u="$d/"; fi
   sed -e "s~{{ROOT}}~$root~g" -e "s~{{PAGE}}~$pg~g" -e "s~{{TITLE}}~$2~g" -e "s~{{DESC}}~$3~g" -e "s~{{SITE}}~$SITE~g" -e "s~{{PATH}}~$u~g" scripts/template.html > "$out"
