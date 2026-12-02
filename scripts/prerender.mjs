@@ -185,7 +185,11 @@ for (const t of targets) {
   let html = readFileSync(file, 'utf8');
   // {R} is the site root (assets, data). Page links also carry the language prefix.
   const linkRoot = root + (lang === 'ar' ? 'ar/' : '');
-  const fill = s => String(s).replaceAll('{R}assets/', `${root}assets/`).replaceAll('{R}', linkRoot);
+  // The press kit is one bilingual page at /press/, outside the language folders, so its
+  // links point at the site root rather than at the current language.
+  const fill = s => String(s).replaceAll('{R}assets/', `${root}assets/`)
+    .replaceAll('{R}press/', `${root}press/`)
+    .replaceAll('{R}', linkRoot);
   const parts = [...pages[page]().filter(Boolean), ...(page === 'contact' ? [] : [cta()])].map(fill);
   html = html
     .replace('<header id="hdr"></header>', `<header id="hdr">${fill(headerHtml(page, root + (counterpart ?? '')))}</header>`)
