@@ -7,9 +7,9 @@
 // Drafts are skipped entirely unless ARTICLES_PREVIEW=1 (local preview only).
 import {readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync} from 'fs';
 import {plainText} from '../assets/js/md.mjs';
+import {SITE, root} from './site.mjs';
 
 const DIR = 'content/articles', PREVIEW = process.env.ARTICLES_PREVIEW === '1';
-const SITE = JSON.parse(readFileSync('data/site.json', 'utf8')).siteUrl;
 const NAME = 'Engineer Belal Ayman Ahmed';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
