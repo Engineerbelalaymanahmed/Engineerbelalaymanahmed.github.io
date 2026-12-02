@@ -125,8 +125,11 @@ for (const a of live) {
   for (const L of ['en', 'ar']) {
     const x = a.langs[L] || a.langs[primary],
           canonical = a.langs[L] ? pathOf(L) : pathOf(primary),
-          alt = altLinks(pathOf('en'), pathOf('ar'));
-    shell(`${L === 'ar' ? 'ar/' : ''}articles/${a.slug}`, '../../', 'article',
+          alt = altLinks(pathOf('en'), pathOf('ar')),
+          dir = `${L === 'ar' ? 'ar/' : ''}articles/${a.slug}`,
+          // Depth-derived, so /ar/articles/<slug>/ reaches assets three levels up, not two.
+          root = '../'.repeat(dir.split('/').filter(Boolean).length);
+    shell(dir, root, 'article',
       `${x.title} | ${x.lang === 'ar' ? 'EBAA' : NAME}`, x.summary || x.title, canonical, L, alt);
   }
   // Article pages replace the site-level Open Graph type and add article metadata + structured data.
