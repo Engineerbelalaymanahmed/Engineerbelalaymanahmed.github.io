@@ -88,7 +88,7 @@ const pages = {
     sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml()}</div>`),
     sec(ui('do'), svGrid(), 'paper'),
     sec(ui('learn'), skGrid(), 'paper'),
-    sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
+    sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
   ],
   services: () => [
     head(ui('services')),
@@ -98,7 +98,7 @@ const pages = {
   ],
   information: () => [
     head(ui('information')),
-    sec(ui('about'), `<div class="two"><div class="portrait" style="max-width:300px;margin:auto"><img src="{R}assets/profile/4-about-800.webp" alt="${esc(P.fullNameAr || t(P.professionalName))}" width="800" height="800" loading="eager"></div><div><p class="gold">${esc(P.fullNameAr || '')}</p><p class="big">${esc(t(P.bio.long))}</p><p class="mt"><strong>${esc(ui('birthdate'))}: </strong>${esc(t(P.birthDate))}</p></div></div>`),
+    sec(ui('about'), `<div class="two"><div class="portrait" style="max-width:300px;margin:auto"><img src="{R}assets/profile/4-about-800.webp" alt="${esc(P.fullNameAr || t(P.professionalName))}" width="800" height="800" loading="eager"></div><div><p class="gold">${esc(P.fullNameAr || '')}</p><p class="big">${esc(t(P.bio.long))}</p><p class="mt"><strong>${esc(ui('birthdate'))}: </strong>${esc(t(P.birthDate))}</p><p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></div></div>`),
     sec(ui('skills'), skGrid(), 'paper'),
     sec(ui('services'), svGrid())
   ],
