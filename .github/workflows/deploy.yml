@@ -10,12 +10,22 @@ jobs:
     environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22', cache: npm }
+      - run: npm ci
+      # Covers are Arabic SVG art; librsvg needs an Arabic-capable font to draw the type.
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core
       - run: node scripts/validate.mjs
       - run: bash scripts/generate-pages.sh
       - run: node scripts/build-articles.mjs
       - run: node scripts/build-certs.mjs
       - run: node scripts/prerender.mjs
       - run: node scripts/build-press.mjs
+      # Social previews: rasterise each article cover to a 1200x630 PNG in the deployed
+      # output. Nothing binary is committed; the PNGs are generated here and served.
+      - run: node scripts/build-og.mjs
+      # Build dependencies are not part of the site: keep node_modules out of the artifact.
+      - run: rm -rf node_modules
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: . }
