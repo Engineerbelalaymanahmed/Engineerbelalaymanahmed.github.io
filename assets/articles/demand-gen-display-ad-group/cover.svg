@@ -1,28 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
+  <title id="t">جوجل أدز نقلت إعداد Display في Demand Gen من الحملة للمجموعة الإعلانية</title>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#C8A44D" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#C8A44D"/>
-      <stop offset="82%" stop-color="#C8A44D"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1080" height="1350" fill="#0E0E0E"/>
-  <rect width="1080" height="1350" fill="url(#glow)"/>
-  <rect x="1071" y="0" width="9" height="1350" fill="url(#bar)"/>
-  <text x="1010" y="100" fill="#C8A44D" font-size="34" font-weight="700" letter-spacing="8" text-anchor="end" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">EBAA</text>
-  <text x="70" y="100" fill="#C8A44D" fill-opacity="0.6" font-size="24" letter-spacing="5" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">07</text>
-  <g text-anchor="start" direction="rtl">
-    <text x="1010" y="250" fill="#C8A44D" font-size="36" font-weight="500">في Google Ads</text>
-    <text x="1010" y="360" fill="#F5F3EE" font-size="62" font-weight="900">إعداد Display اتنقل</text>
-    <text x="1010" y="452" fill="#F5F3EE" font-size="62" font-weight="900">من الحملة للمجموعة</text>
-    <text x="1010" y="554" fill="#C8A44D" font-size="36" font-weight="500">في حملات Demand Gen</text>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g transform="translate(96,140)">
+    <rect x="0" y="0" width="600" height="570" rx="20" fill="#14141b" stroke="#2f2f38" stroke-width="2"/>
+    <text x="556" y="60" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="700" fill="#a39e92" text-anchor="start" direction="rtl">الحملة</text>
+    <rect x="36" y="96" width="528" height="126" rx="14" fill="#191921" stroke="#3a3a44" stroke-width="2"/><text x="524" y="148" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#8f8a80" text-anchor="start" direction="rtl">المجموعة 1</text><rect x="36" y="246" width="528" height="126" rx="14" fill="#191921" stroke="#3a3a44" stroke-width="2"/><text x="524" y="298" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#8f8a80" text-anchor="start" direction="rtl">المجموعة 2</text><rect x="36" y="396" width="528" height="126" rx="14" fill="#191921" stroke="#3a3a44" stroke-width="2"/><text x="524" y="448" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="28" font-weight="700" fill="#8f8a80" text-anchor="start" direction="rtl">المجموعة 3</text>
+    <rect x="36" y="96" width="528" height="126" rx="14" fill="none" stroke="#4a7dff" stroke-width="3" stroke-dasharray="10 8"/>
+    <g transform="translate(60,128)">
+      <rect x="0" y="0" width="196" height="62" rx="31" fill="#4a7dff" fill-opacity="0.14" stroke="#4a7dff" stroke-width="2"/>
+      <circle cx="33" cy="31" r="20" fill="#3a3a44"/>
+      <text x="98" y="41" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f6f3ec">Display</text></g>
+    <path d="M170 232 v72" stroke="#c8973a" stroke-width="3" stroke-dasharray="7 9"/>
+    <path d="M156 296 l14 18 14 -18" fill="none" stroke="#c8973a" stroke-width="3" stroke-linecap="round"/>
+    <g transform="translate(36,486)">
+      <rect x="0" y="0" width="528" height="126" rx="14" fill="#c8973a" fill-opacity="0.07" stroke="#c8973a" stroke-width="2"/>
+      <g transform="translate(60,32)">
+      <rect x="0" y="0" width="196" height="62" rx="31" fill="#c8973a" fill-opacity="0.22" stroke="#c8973a" stroke-width="2"/>
+      <circle cx="163" cy="31" r="20" fill="#c8973a"/>
+      <text x="98" y="41" text-anchor="middle" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="23" font-weight="700" fill="#f6f3ec">Display</text></g>
+      <text x="508" y="78" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="22" font-weight="700" fill="#e6c27a" text-anchor="start" direction="rtl">على مستوى المجموعة</text>
+    </g>
   </g>
-  <line x1="70" y1="1265" x2="1010" y2="1265" stroke="#C8A44D" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="1010" y="1310" fill="#9C978E" font-size="22" text-anchor="start" direction="rtl">المصدر: Google Ads Developer Blog</text>
+  <g>
+    <text x="1470" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="33" font-weight="700" fill="#c8973a" letter-spacing="1" text-anchor="start" direction="rtl">Google Ads · Demand Gen</text>
+    <text x="1470" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="54" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">إعداد Display نزل</text>
+  <text x="1470" y="487.24" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="54" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">للمجموعة الإعلانية</text>
+    <text x="1470" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="35" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">من 1 ديسمبر 2026 · التحكم اتنقل</text>
+    <text x="1470" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="32" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">قفله من الحملة بقى بيرجع خطأ</text>
+  </g>
+  
+  <text x="1444" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="1444" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 02</text>
+  <rect x="1470" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE ADS · DEMAND GEN</text>
+
 </svg>
