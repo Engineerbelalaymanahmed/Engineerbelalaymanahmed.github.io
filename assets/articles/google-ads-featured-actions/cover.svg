@@ -1,28 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
+  <title id="t">جوجل بتحط زرار اتصال وواتساب فوق صفحتك - featured actions</title>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#C8A44D" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#C8A44D"/>
-      <stop offset="82%" stop-color="#C8A44D"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1080" height="1350" fill="#0E0E0E"/>
-  <rect width="1080" height="1350" fill="url(#glow)"/>
-  <rect x="1071" y="0" width="9" height="1350" fill="url(#bar)"/>
-  <text x="1010" y="100" fill="#C8A44D" font-size="34" font-weight="700" letter-spacing="8" text-anchor="end" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">EBAA</text>
-  <text x="70" y="100" fill="#C8A44D" fill-opacity="0.6" font-size="24" letter-spacing="5" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">01</text>
-  <g text-anchor="start" direction="rtl">
-    <text x="1010" y="250" fill="#C8A44D" font-size="36" font-weight="500">بيتا جديدة في Google Ads</text>
-    <text x="1010" y="360" fill="#F5F3EE" font-size="66" font-weight="900">جوجل بتحط زرار اتصال</text>
-    <text x="1010" y="450" fill="#F5F3EE" font-size="66" font-weight="900">وواتساب فوق صفحتك</text>
-    <text x="1010" y="540" fill="#C8A44D" font-size="36" font-weight="500">featured actions جوه تطبيق البحث</text>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g stroke="#212125" stroke-width="1"><line x1="820" y1="0" x2="820" y2="900"/><line x1="960" y1="0" x2="960" y2="900"/><line x1="1100" y1="0" x2="1100" y2="900"/><line x1="1240" y1="0" x2="1240" y2="900"/><line x1="1380" y1="0" x2="1380" y2="900"/><line x1="1520" y1="0" x2="1520" y2="900"/></g>
+  <g transform="translate(1010,100)">
+    <rect x="0" y="0" width="400" height="630" rx="42" fill="#14141b" stroke="#3a3a44" stroke-width="3"/>
+    <rect x="150" y="18" width="100" height="10" rx="5" fill="#3a3a44"/>
+    <rect x="34" y="60" width="332" height="190" rx="14" fill="#191921"/>
+    <rect x="54" y="84" width="250" height="12" rx="6" fill="#2c2c34"/><rect x="54" y="116" width="188" height="12" rx="6" fill="#2c2c34"/><rect x="54" y="148" width="126" height="12" rx="6" fill="#2c2c34"/>
+    <g transform="translate(34,272)">
+      <rect x="0" y="0" width="332" height="92" rx="14" fill="#c8973a" fill-opacity="0.1" stroke="#c8973a" stroke-width="2"/>
+      <text x="308" y="30" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="19" font-weight="700" fill="#e6c27a" text-anchor="start" direction="rtl">من إعلانك · جوجل</text>
+      <g transform="translate(18,46)">
+        <rect x="0" y="0" width="96" height="30" rx="15" fill="#c8973a" /><text x="48" y="23" text-anchor="middle" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#000">اتصال</text>
+        <rect x="104" y="0" width="100" height="30" rx="15" fill="#4ad9a033" stroke="#4ad9a0"/><text x="154" y="23" text-anchor="middle" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#d9f7ea">واتساب</text>
+        <rect x="212" y="0" width="84" height="30" rx="15" fill="none" stroke="#4a4a56"/><text x="254" y="23" text-anchor="middle" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="15" font-weight="700" fill="#a39e92">ديمو</text>
+      </g>
+    </g>
+    <rect x="34" y="398" width="300" height="14" rx="7" fill="#242429"/><rect x="34" y="444" width="258" height="14" rx="7" fill="#242429"/><rect x="34" y="490" width="216" height="14" rx="7" fill="#242429"/><rect x="34" y="536" width="174" height="14" rx="7" fill="#242429"/>
+    <rect x="34" y="566" width="150" height="34" rx="17" fill="#242429"/>
   </g>
-  <line x1="70" y1="1265" x2="1010" y2="1265" stroke="#C8A44D" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="1010" y="1310" fill="#9C978E" font-size="22" text-anchor="start" direction="rtl">المصدر: Google Ads Help، featured actions (beta)</text>
+  <g>
+    <text x="760" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="33" font-weight="700" fill="#c8973a" text-anchor="start" direction="rtl">Google Ads · بيتا محدودة</text>
+    <text x="760" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="58" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">زرار اتصال</text>
+  <text x="760" y="490.32" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="58" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">وواتساب فوق صفحتك</text>
+    <text x="760" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">الزائر بيدوس من غير ما يسيب الصفحة</text>
+    <text x="760" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">اتصال، واتساب، أو طلب ديمو</text>
+  </g>
+  
+  <text x="760" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="760" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 09</text>
+  <rect x="786" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE ADS · FEATURED ACTIONS</text>
+
 </svg>
