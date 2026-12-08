@@ -127,13 +127,25 @@ const pages = {
       rel.length ? sec(ui('moreArticles'), `<div class="art-list">${rel.map(artCardHtml).join('')}</div>`) : null];
   },
   certifications: () => {
-    const card = c => `<article class="card">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}, ${esc(t(c.issuer))}" loading="lazy" decoding="async">` : ''}${c.featured ? `<span class="badge">${esc(ui('featured'))}</span>` : ''}<h3>${esc(t(c.title))}</h3><p class="mut small">${[t(c.issuer), c.date].filter(Boolean).map(esc).join(' · ')}</p>${c.description ? `<p class="mut small clamp3">${esc(t(c.description))}</p>` : ''}</article>`;
+    const link = c => typeof c.credentialUrl === 'string' && /^https:\/\//.test(c.credentialUrl);
+    const issuers = [...new Set(CF.map(c => t(c.issuer)).filter(Boolean))];
+    const years = CF.map(c => String(c.date || '').slice(0, 4)).filter(Boolean).sort();
+    const hours = CF.reduce((s2, c) => s2 + (Number(c.hours) || 0), 0);
+    const star = CF.find(c => c.featured) || CF[0];
+    const fact = (k, v) => v ? `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>` : '';
+    const stat = (v, l, note) => `<li class="cert-stat"><b>${esc(v)}</b><span>${esc(l)}</span>${note ? `<small class="mut">${esc(note)}</small>` : ''}</li>`;
+    const lead = lang === 'ar'
+      ? `${CF.length} شهادة من ${issuers.length} جهة مانحة، بين ${years[0]} و${years[years.length - 1]}. أكبرها مسار الأمن السيبراني من المعهد القومي للاتصالات: ${star.hours} ساعة.`
+      : `${CF.length} certificates from ${issuers.length} issuing bodies, between ${years[0]} and ${years[years.length - 1]}. The largest is the cybersecurity track from Egypt's National Telecommunication Institute: ${star.hours} hours.`;
+    const hero = `<section class="cert-hero"><div class="wrap cert-hero-in"><figure class="cert-portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(ui('certPortrait'))}" width="800" height="800" loading="eager" decoding="async"><figcaption>${esc(ui('certPortrait'))}</figcaption></figure><div class="cert-hero-txt"><p class="gold small">${esc(ui('certifications'))}</p><h1>${esc(ui('certifications'))}</h1><p class="lead">${esc(lead)}</p><ul class="cert-stats">${stat(CF.length, ui('certStatCerts'))}${stat(issuers.length, ui('certStatIssuers'))}${stat(years[0] + '–' + years[years.length - 1], ui('certStatSpan'))}${stat(hours, ui('certStatHours'), ui('certHoursNote'))}</ul>${CG.verifyNote ? `<p class="small mut">${esc(t(CG.verifyNote))}</p>` : ''}</div></div></section>`;
+    const flag = `<section class="sec cert-flag-sec"><div class="wrap"><div class="cert-flag"><figure class="cert-flag-img"><img src="{R}${esc(star.image)}" alt="${esc(t(star.title))}" loading="eager" decoding="async"><figcaption>${esc(ui('certScan'))}</figcaption></figure><div class="cert-flag-body"><span class="badge">${esc(ui('certFlagship'))}</span><h2>${esc(t(star.title))}</h2><p class="gold">${esc(t(star.issuer))}</p><p class="mut small">${esc(t(star.organizer))}</p><dl class="cert-facts">${fact(ui('certPeriod'), t(star.period))}${fact(ui('certHours'), star.hours)}${fact(ui('certScore'), star.score)}${fact(ui('certVerifyShort'), link(star) ? ui('certVerifyYes') : ui('certVerifyNo'))}</dl><p>${esc(t(star.description))}</p></div></div></div></section>`;
+    const card = c => `<article class="card cert-card"><div class="cert-thumb">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}</div><div class="cert-card-body"><h3>${esc(t(c.title))}</h3><p class="mut small">${esc([t(c.issuer) || t(c.organizer), c.date ? fmtDate(c.date, lang) : ui('certNoDate')].filter(Boolean).join(' · '))}</p>${c.description ? `<p class="cert-scope small">${esc(t(c.description))}</p>` : ''}<p class="cert-meta">${Number(c.hours) ? `<span class="pill">${esc(String(c.hours))} ${esc(ui('certHoursShort'))}</span>` : ''}<span class="pill ${link(c) ? 'ok' : 'dim'}">${esc(link(c) ? ui('certVerifyShort') : ui('certVerifyNo'))}</span></p></div></article>`;
     const group = gr => {
-      const items = CF.filter(c => c.group === gr.id),
-            body = `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${gr.intro ? mdIntro(t(gr.intro)) : ''}${items.length ? `<div class="grid">${items.map(card).join('')}</div>` : ''}`;
-      return sec(t(gr.title), body);
+      const items = CF.filter(c => c.group === gr.id);
+      const body = `${gr.lead ? `<p class="lead">${esc(t(gr.lead))}</p>` : ''}${gr.details ? `<details class="cert-details"><summary>${esc(ui('certAboutIssuer'))}</summary><p class="small mut">${esc(t(gr.details))}</p></details>` : ''}<div class="cert-grid">${items.map(card).join('')}</div>`;
+      return sec(t(gr.title), `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${body}`);
     };
-    return [head(ui('certifications')), CG.intro ? sec(null, `<p class="lead">${esc(t(CG.intro))}</p>`) : '', ...CG.groups.map(group), CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
+    return [hero, flag, ...CG.groups.map(group), CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
   },
   social: () => {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
