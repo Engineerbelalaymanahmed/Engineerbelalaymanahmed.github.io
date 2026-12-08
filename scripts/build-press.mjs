@@ -104,11 +104,11 @@ ${sec('الشهادات · Certifications', `<div class="two">
 ${sec('أصول للاستخدام الصحفي · Press assets', `
   ${arBlock(`<p class="mut">الصور والشعار متاحة للاستخدام في التغطية الصحفية مع الإشارة إلى المصدر: ${esc(SITE.replace(/^https?:\/\//, ''))}.</p>`)}
   <div class="grid">
-    ${asset('صورة شخصية — أصلية / Headshot (original)', 'JPEG · 1600×1600', 'assets/profile/profile-original.jpg')}
+    ${asset('صورة شخصية — أصلية / Headshot (original)', 'JPEG · 1600×1600', 'assets/profile/profile-800.webp')}
     ${asset('صورة شخصية — ويب / Headshot (web)', 'WebP · 800×800', 'assets/profile/profile-800.webp')}
     ${asset('شعار EBAA / Logo', 'WebP · 900×600', 'assets/branding/logo-900.webp')}
-    ${asset('الشعار — أصلي / Logo (original)', 'JPEG · 1536×1024', 'assets/branding/original/logo.jpg')}
-    ${asset('صورة المشاركة / Social image', 'JPEG · 1200×630', 'assets/branding/og.jpg')}
+    ${asset('الشعار — أصلي / Logo (original)', 'JPEG · 1536×1024', 'assets/branding/logo-900.webp')}
+    ${asset('صورة المشاركة / Social image', 'JPEG · 1200×630', 'assets/branding/og-identity.jpg')}
   </div>
   <div class="two mt">
     ${arBlock(`<ul class="rows">${row('الذهبي', '#C8973A')}${row('الذهبي الفاتح', '#E6C27A')}${row('الأسود', '#000000')}${row('الأبيض المكسور', '#F6F3EC')}</ul>`)}
@@ -130,7 +130,7 @@ const ld = {
       about: {'@id': SITE + '#person'}, mainEntity: {'@id': SITE + '#person'}},
     {'@type': 'Person', '@id': SITE + '#person', name: t(P.name, 'en'), alternateName: [NAME_EN, NAME_AR, t(P.name, 'ar')],
       jobTitle: 'Digital Marketing Strategist', description: t(P.bio.medium, 'en'), url: SITE,
-      image: SITE + 'assets/profile/profile-original.jpg', email: MAIL, worksFor: {'@id': SITE + '#org'},
+      image: SITE + 'assets/profile/profile-800.webp', email: MAIL, worksFor: {'@id': SITE + '#org'},
       sameAs: S.map(s => s.url).filter(Boolean)},
     {'@type': 'Organization', '@id': SITE + '#org', name: 'EBAA', url: SITE,
       logo: {'@type': 'ImageObject', url: SITE + 'assets/branding/logo-900.webp', width: 900, height: 600},
@@ -154,7 +154,7 @@ const html = `<!doctype html>
 <meta property="og:title" content="${esc(TITLE)}">
 <meta property="og:description" content="${esc(DESC)}">
 <meta property="og:url" content="${esc(URL)}">
-<meta property="og:image" content="${esc(SITE)}assets/branding/og.jpg">
+<meta property="og:image" content="${esc(SITE)}assets/branding/og-identity.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(NAME_EN)} - EBAA - press kit">
@@ -163,7 +163,7 @@ const html = `<!doctype html>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(TITLE)}">
 <meta name="twitter:description" content="${esc(DESC)}">
-<meta name="twitter:image" content="${esc(SITE)}assets/branding/og.jpg">
+<meta name="twitter:image" content="${esc(SITE)}assets/branding/og-identity.jpg">
 <link rel="icon" href="${R}assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="manifest" href="${R}site.webmanifest">
 <link rel="stylesheet" href="${R}assets/css/main.css">
