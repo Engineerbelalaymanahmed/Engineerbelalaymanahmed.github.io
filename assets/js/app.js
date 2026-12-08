@@ -77,115 +77,117 @@ async function portfolio(){
  return[head(ui('portfolio')),sec(null,all.length?h('div',{},cats.length>1?h('div',{class:'tools'},sel):null,g):empty(ui('soon')))]}
 
 async function certifications(){
- 
-const escH=x=>String(x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
-const mdIntroHtml=s=>{const re=/\*\*(.+?)\*\*/g,items=[];let lead='',last=0,m;
-while((m=re.exec(s))){const chunk=s.slice(last,m.index),num=/(\d+)\.\s*$/.exec(chunk);
-if(!items.length)lead=num?chunk.replace(/\s*\d+\.\s*$/,''):chunk;else items[items.length-1].body+=num?chunk.replace(/\s*\d+\.\s*$/,''):chunk;
-items.push({name:m[1],body:'',num:num?Number(num[1]):null});last=re.lastIndex;}
-if(!items.length)return `<p class="mut">${escH(s.trim())}</p>`;
-items[items.length-1].body+=s.slice(last);
-const clean=x=>x.replace(/\s*[-–]\s*$/,'').trim();lead=clean(lead);
-const lis=items.map(it=>`<li><strong>${escH(it.name)}</strong>${escH(clean(it.body))}</li>`);
-if(items.length===1)return `<p class="mut">${lead?escH(lead)+' ':''}<strong>${escH(items[0].name)}</strong>${escH(clean(items[0].body))}</p>`;
-const tag=items.every(it=>it.num!==null)?'ol':'ul';
-return `${lead?`<p class="mut">${escH(lead)}</p>`:''}<${tag} class="fld mut">${lis.join('')}</${tag}>`;};
-const introEl=s=>{const d=document.createElement('div');d.className='cert-intro';d.innerHTML=mdIntroHtml(s);return d;};
-const qrOf=c=>QR&&QR[c.id]?QR[c.id]:null;
-const qrBox=(c,quiet)=>{const q=qrOf(c);if(!q)return null;const s=document.createElement('span');s.className='cert-qr';if(quiet)s.setAttribute('aria-hidden','true');s.innerHTML=q.svg+(quiet?'':`<span class="cert-qr-lab">${escH(ui('verifyScan'))}</span>`);return s};
-const qrLink=c=>{const q=qrOf(c);if(!q)return null;const a=document.createElement('a');a.className='cert-qr link';a.href=q.url;a.target='_blank';a.rel='noopener noreferrer';a.innerHTML=q.svg+`<span class="cert-qr-lab">${escH(ui('verifyScan'))}</span>`;return a};
-const [all,CG,QR]=await Promise.all([get('certificates'),get('certificate-groups'),get('cert-qr')]),st={q:'',cat:'',sort:'featured'};
- const CATK={'Cybersecurity':'catCybersecurity','Business and entrepreneurship':'catBusiness','Digital Marketing':'catDigitalMarketing','Edraak':'catEdraak'},catLabel=c=>CATK[c]?ui(CATK[c]):c;
- const d=(x,y)=>String(y.date||'').localeCompare(String(x.date||'')),srt={featured:(x,y)=>(!!y.featured-!!x.featured)||d(x,y),new:d,old:(x,y)=>d(y,x),title:(x,y)=>t(x.title).localeCompare(t(y.title))};
- const n=h('p',{class:'mut small','aria-live':'polite'}),dlg=h('dialog',{'aria-label':ui('certifications')});
+ const escH=x=>String(x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+ const [all,CG,QR]=await Promise.all([get('certificates'),get('certificate-groups'),get('cert-qr')]);
+ if(!all||!all.length)return[head(ui('certifications')),sec(null,empty(ui('emptyCerts')))];
+ const num=n=>Number(n).toLocaleString('en-US');
+ const link=c=>typeof c.credentialUrl==='string'&&/^https:\/\//.test(c.credentialUrl);
+ const qrOf=c=>QR&&QR[c.id]?QR[c.id]:null;
+ const qrEl=q=>{const s=D.createElement('span');s.className='cert-qr';s.innerHTML=q.svg;return s};
+ const CATK={'Cybersecurity':'catCybersecurity','Business and entrepreneurship':'catBusiness','Digital Marketing':'catDigitalMarketing','Edraak':'catEdraak'};
+ const catLabel=c=>CATK[c]?ui(CATK[c]):c;
+ const yr=c=>String(c.date||'').slice(0,4);
+ const issuers=[...new Set(all.map(c=>t(c.issuer)).filter(Boolean))];
+ const years=all.map(yr).filter(Boolean).sort();
+ const totalHours=all.reduce((s,c)=>s+(Number(c.hours)||0),0);
+ const linked=all.filter(link).length;
+ const star=all.find(c=>c.featured)||all[0];
+ const fact=(k,v)=>v?h('div',{},h('dt',{},k),h('dd',{},v)):null;
+ const stat=(v,l,note)=>h('li',{class:'cert-stat'},h('b',{},v),h('span',{},l),note?h('small',{class:'mut'},note):null);
+
+ const hero=rv(h('section',{class:'cert-hero'},h('div',{class:'wrap cert-hero-in'},
+  h('figure',{class:'cert-portrait'},img('assets/profile/profile-800.webp',ui('certPortrait'),{loading:'eager',width:800,height:800}),h('figcaption',{},ui('certPortrait'))),
+  h('div',{class:'cert-hero-txt'},
+   h('p',{class:'gold small'},ui('certifications')),
+   h('h1',{},ui('certifications')),
+   h('p',{class:'lead'},lang==='ar'
+     ? `${num(all.length)} شهادة من ${num(issuers.length)} جهة مانحة، بين ${years[0]} و${years[years.length-1]}. أكبرها مسار الأمن السيبراني من المعهد القومي للاتصالات: ${num(star.hours)} ساعة.`
+     : `${num(all.length)} certificates from ${num(issuers.length)} issuing bodies, between ${years[0]} and ${years[years.length-1]}. The largest is the cybersecurity track from Egypt's National Telecommunication Institute: ${num(star.hours)} hours.`),
+   h('ul',{class:'cert-stats'},
+    stat(num(all.length),ui('certStatCerts')),
+    stat(num(issuers.length),ui('certStatIssuers')),
+    stat(h('span',{dir:'ltr'},`${years[0]}–${years[years.length-1]}`),ui('certStatSpan')),
+    stat(num(totalHours),ui('certStatHours'),ui('certHoursNote'))),
+   CG?.verifyNote?h('p',{class:'small mut'},t(CG.verifyNote)):null))));
+
+ const flag=rv(h('section',{class:'sec cert-flag-sec'},h('div',{class:'wrap'},
+  h('div',{class:'cert-flag'},
+   h('figure',{class:'cert-flag-img'},star.image?img(star.image,t(star.title),{loading:'eager'}):null,h('figcaption',{},ui('certScan'))),
+   h('div',{class:'cert-flag-body'},
+    h('span',{class:'badge'},ui('certFlagship')),
+    h('h2',{},t(star.title)),
+    t(star.issuer)?h('p',{class:'gold'},t(star.issuer)):null,
+    t(star.organizer)?h('p',{class:'mut small'},t(star.organizer)):null,
+    h('dl',{class:'cert-facts'},
+     fact(ui('certPeriod'),t(star.period)),
+     fact(ui('certHours'),Number(star.hours)?num(star.hours):null),
+     fact(ui('certScore'),star.score),
+     fact(ui('certVerifyShort'),link(star)?ext(star.credentialUrl,'btn sm',ui('certVerifyYes')):ui('certVerifyNo'))),
+    star.description?h('p',{},t(star.description)):null,
+    star.skills?.length?chips(star.skills):null)))));
+ flag.classList.add('in');
+
+ const dlg=h('dialog',{'aria-label':ui('certifications')});
  dlg.addEventListener('click',e=>e.target===dlg&&dlg.close());
- const open=c=>{dlg.replaceChildren(h('button',{class:'btn sm',onclick:()=>dlg.close()},ui('close')),...(c.image?[img(c.image,t(c.title)+', '+t(c.issuer),{loading:'eager'})]:[]),h('h2',{},t(c.title)),
-  h('dl',{},[['issuer',t(c.issuer)],['organizer',t(c.organizer)],['date',c.date],['category',catLabel(c.category)],['credentialId',c.credentialId]].filter(x=>x[1]).flatMap(([k,v])=>[h('dt',{},ui(k)),h('dd',{},v)])),
-  c.description?h('p',{},t(c.description)):null,c.skills?.length?chips(c.skills):null,
-  qrLink(c),h('div',{class:'cta mt'},c.credentialUrl?ext(c.credentialUrl,'btn p',ui('verify')):null,c.image?ext(asset(c.image),'btn',ui('fullView')):null));dlg.showModal()};
- const card=c=>h('button',{class:'card',onclick:()=>open(c)},...(c.image?[img(c.image,t(c.title)+', '+t(c.issuer))]:[]),c.featured?h('span',{class:'badge'},ui('featured')):null,h('h3',{},t(c.title)),h('p',{class:'mut small'},[t(c.issuer),c.date].filter(Boolean).join(' · ')),c.description?h('p',{class:'mut small clamp3'},t(c.description)):null,qrBox(c,true));
- const groups=(CG?.groups)||[],boxes=groups.map(gr=>{const g=grid([]),s=rv(h('section',{class:'sec'},h('div',{class:'wrap'},h('h2',{},t(gr.title)),gr.level?h('p',{class:'gold small'},t(gr.level)):null,gr.intro?introEl(t(gr.intro)):null,g)));s.classList.add('in');return{id:gr.id,g,s}});
+ const open=c=>{
+  const q=qrOf(c);
+  dlg.replaceChildren(
+   h('div',{class:'dlg-head'},h('h2',{},t(c.title)),h('button',{class:'btn sm',onclick:()=>dlg.close()},ui('close'))),
+   h('dl',{class:'cert-facts'},
+    fact(ui('issuer'),t(c.issuer)),fact(ui('organizer'),t(c.organizer)),
+    fact(ui('date'),c.date?fmtDate(c.date):ui('certNoDate')),
+    fact(ui('certHours'),Number(c.hours)?num(c.hours)+' '+ui('certHours'):null),
+    fact(ui('certScore'),c.score),fact(ui('category'),catLabel(c.category)),
+    fact(ui('credentialId'),c.credentialId)),
+   c.description?h('p',{},t(c.description)):null,
+   c.skills?.length?chips(c.skills):null,
+   c.image?img(c.image,t(c.title),{loading:'eager'}):null,
+   link(c)?h('div',{class:'cert-verify'},q?qrEl(q):null,ext(c.credentialUrl,'btn p',ui('certVerifyYes')))
+          :h('p',{class:'cert-noverify small'},ui('certVerifyNo')),
+   c.image?h('div',{class:'cta mt'},ext(asset(c.image),'btn',ui('fullView'))):null);
+  dlg.showModal();
+ };
+ const card=c=>{const el=h('article',{class:'card cert-card',tabindex:'0',role:'button','aria-label':t(c.title),
+   onclick:()=>open(c),onkeydown:e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}}},
+   h('div',{class:'cert-thumb'},c.image?img(c.image,t(c.title)):null),
+   h('div',{class:'cert-card-body'},
+    h('h3',{},t(c.title)),
+    h('p',{class:'mut small'},[t(c.issuer)||t(c.organizer),c.date?fmtDate(c.date):ui('certNoDate')].filter(Boolean).join(' · ')),
+    c.description?h('p',{class:'cert-scope small'},t(c.description)):null,
+    h('p',{class:'cert-meta'},
+     Number(c.hours)?h('span',{class:'pill'},num(c.hours)+' '+ui('certHoursShort')):null,
+     link(c)?h('span',{class:'pill ok'},ui('certVerifyShort')):h('span',{class:'pill dim'},ui('certVerifyNo')))));return el};
+
+ const groups=(CG?.groups)||[];
+ const boxes=groups.map(gr=>{const g=h('div',{class:'cert-grid'}),cnt=h('p',{class:'mut small cert-count'});
+  const s=rv(h('section',{class:'sec cert-group'},h('div',{class:'wrap'},
+   h('div',{class:'cert-group-head'},h('h2',{},t(gr.title)),h('p',{class:'gold small'},t(gr.level)),cnt),
+   gr.lead?h('p',{class:'lead'},t(gr.lead)):null,
+   gr.details?h('details',{class:'cert-details'},h('summary',{},ui('certAboutIssuer')),h('p',{class:'small mut'},t(gr.details))):null,
+   g)));
+  s.classList.add('in');return{id:gr.id,g,s,cnt}});
+
+ const st={q:'',cat:'',sort:'featured'};
+ const d=(x,y)=>String(y.date||'').localeCompare(String(x.date||''));
+ const srt={featured:(x,y)=>(!!y.featured-!!x.featured)||d(x,y),new:d,old:(x,y)=>d(y,x),title:(x,y)=>t(x.title).localeCompare(t(y.title))};
+ const n=h('p',{class:'mut small','aria-live':'polite'});
  const msg=h('div',{});
  const draw=()=>{const q=st.q.toLowerCase(),a=all.filter(c=>(!st.cat||c.category===st.cat)&&(!q||[t(c.title),t(c.issuer),t(c.organizer),catLabel(c.category),c.credentialId,...(c.skills||[])].map(t).join(' ').toLowerCase().includes(q))).sort(srt[st.sort]);
   n.textContent=all.length?`${a.length} / ${all.length}`:'';
   let shown=0;
-  boxes.forEach(b=>{const items=a.filter(c=>c.group===b.id);shown+=items.length;b.s.style.display=items.length?'':'none';items.length?paged(items,card,b.g):b.g.replaceChildren()});
+  boxes.forEach(b=>{const items=a.filter(c=>c.group===b.id);shown+=items.length;b.s.style.display=items.length?'':'none';
+   b.cnt.textContent=items.length?(lang==='ar'?`${num(items.length)} شهادة`:`${num(items.length)} certificate${items.length>1?'s':''}`):'';
+   if(items.length)paged(items,card,b.g,12);else b.g.replaceChildren()});
   msg.replaceChildren(...(all.length&&!shown?[empty(ui('noResults'))]:[]))};
  const cats=[...new Set(all.map(c=>c.category).filter(Boolean))];
  const bar=h('div',{class:'tools'},h('input',{type:'search','aria-label':ui('search'),placeholder:ui('search'),oninput:e=>{st.q=e.target.value;draw()}}),
   h('select',{'aria-label':ui('category'),onchange:e=>{st.cat=e.target.value;draw()}},h('option',{value:''},ui('all')),cats.map(c=>h('option',{value:c},catLabel(c)))),
   h('select',{'aria-label':ui('sortBy'),onchange:e=>{st.sort=e.target.value;draw()}},[['featured','featured'],['new','newest'],['old','oldest'],['title','title']].map(([v,k])=>h('option',{value:v},ui(k)))));
- draw();return[head(ui('certifications')),CG?.intro?sec(null,h('p',{class:'lead'},t(CG.intro))):null,sec(null,h('div',{},all.length?bar:null,n)),...boxes.map(b=>b.s),msg,CG?.outro?sec(null,h('p',{class:'mut small'},t(CG.outro))):null,dlg]}
+ draw();
 
+ return[hero,flag,sec(null,h('div',{class:'cert-tools-row'},bar,n)),...boxes.map(b=>b.s),msg,
+  CG?.outro?sec(null,h('p',{class:'mut small'},t(CG.outro))):null,dlg]}
 
-const L=(v,l)=>v&&typeof v==='object'?(v[l]??v.en??''):(v??'');
-const artPick=a=>a.langs[lang]||a.langs[a.primary]||a.langs.en||a.langs.ar||{};
-const artCard=a=>{const x=artPick(a);return h('a',{class:'art-card'+(a.cover?' has-cover':''),href:`${R}articles/${a.slug}/`},
- a.cover?h('span',{class:'art-thumb'},img(a.cover,x.title,{width:1600,height:900})):null,
- h('div',{class:'art-body'},
- h('p',{class:'art-meta'},h('time',{datetime:a.date},fmtDate(a.date)),h('span',{class:'dot'},'·'),h('span',{},`${x.minutes} ${ui('minRead')}`),a.draft?h('span',{class:'badge'},ui('draftNote')):null),
- h('h3',{dir:'auto'},x.title),h('p',{class:'mut',dir:'auto'},x.summary),(x.tags||a.tags)?.length?chips(x.tags||a.tags):null))};
-const artUrl=a=>((site?.siteUrl)||location.origin+'/').replace(/\/$/,'')+`/articles/${a.slug}/`;
-const shareRow=(a,v)=>{const u=artUrl(a),tx=v.title,
- links=[['whatsapp','WhatsApp',`https://wa.me/?text=${encodeURIComponent(tx+' '+u)}`],
-  ['facebook','Facebook',`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(u)}`],
-  ['x','X',`https://x.com/intent/tweet?url=${encodeURIComponent(u)}&text=${encodeURIComponent(tx)}`],
-  ['linkedin','LinkedIn',`https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`],
-  ['telegram','Telegram',`https://t.me/share/url?url=${encodeURIComponent(u)}&text=${encodeURIComponent(tx)}`]];
- return h('div',{class:'share'},h('span',{class:'share-lab'},ui('share')),
-  links.map(([k,label,url])=>ext(url,'btn sm',label)),copy(u,ui('copyLink'),ui('copyLink')));};
-const byline=(a,v)=>h('div',{class:'byline'},
- img('assets/profile/4-about-800.webp',L(P.professionalName,v.lang),{class:'avatar',loading:'eager'}),
- h('div',{class:'byline-txt'},h('a',{class:'byline-name',href:path('information')},L(P.professionalName,v.lang)),
-  h('p',{class:'small mut'},v.byline||L(P.bio.short,v.lang)),
-  h('p',{class:'art-meta'},h('time',{datetime:a.date},fmtDate(a.date,v.lang)),h('span',{class:'dot'},'·'),h('span',{},`${v.minutes} ${uiL('minRead',v.lang)}`),a.draft?h('span',{class:'badge'},uiL('draftNote',v.lang)):null)));
-const authorCard=v=>h('aside',{class:'card author'},
- img('assets/profile/4-about-800.webp',L(P.professionalName,v.lang),{class:'avatar lg'}),
- h('div',{},h('p',{class:'gold small'},ui('writtenBy')),h('h3',{},L(P.professionalName,v.lang)),
-  h('p',{class:'mut small'},L(P.bio.official,v.lang)),
-  h('div',{class:'cta'},btn(path('information'),ui('about')),btn(path('contact'),ui('contactCta'),1)),
-  socials()));
-
-async function articles(){
- const all=(await get('articles'))||[];
- return[head(ui('articles')),sec(null,h('div',{},h('p',{class:'lead'},ui('articlesIntro')),all.length?h('div',{class:'art-list'},all.map(artCard)):empty(ui('noArticles'))))]}
-
-async function article(){
- const all=(await get('articles'))||[],forced=new URLSearchParams(location.search).get('lang'),
-  slug=decodeURIComponent(location.pathname.replace(/\/+$/,'').split('/').pop()),a=all.find(x=>x.slug===slug);
- if(!a)return[head(ui('notFound')),sec(null,h('div',{},empty(ui('notFound')),h('p',{class:'mt'},btn(path('articles'),ui('allArticles')))))];
- const v=a.langs[forced]||a.langs[lang]||a.langs[a.primary]||a.langs.en||a.langs.ar,other=Object.keys(a.langs).find(k=>k!==v.lang),
-  raw=await fetch(R+v.file).then(r=>r.ok?r.text():'').catch(()=>''),
-  body=h('div',{class:'prose',lang:v.lang,dir:v.lang==='ar'?'rtl':'ltr'});
- body.innerHTML=mdToHtml(stripFm(raw));
- const rel=all.filter(x=>x.slug!==a.slug).slice(0,3);
- const wrap=h('div',{class:'art-head',lang:v.lang,dir:v.lang==='ar'?'rtl':'ltr'},
-  a.cover?h('figure',{class:'art-cover'},img(R+a.cover,v.title,{width:1600,height:900,loading:'eager'})):null,
-  byline(a,v),
-  h('p',{class:'lead'},v.summary),
-  shareRow(a,v),body,
-  a.platforms?.length?h('p',{class:'small mut mt'},ui('alsoOn')+': '+a.platforms.map(p=>p.label).join(' · ')):null,
-  authorCard(v),
-  h('div',{class:'art-lang'},
-   other?h('a',{class:'btn sm',href:`${R}articles/${a.slug}/?lang=${other}`},ui(other==='ar'?'readInAr':'readInEn')):null,
-   h('a',{class:'btn',href:path('articles')},ui('allArticles'))));
- return[head(v.title),sec(null,wrap),rel.length?sec(ui('moreArticles'),h('div',{class:'art-list'},rel.map(artCard))):null]}
-
-async function social(){
- const order=['Professional','Personal','Technical','Content','Communication'],g={};S.forEach(s=>(g[s.type==='personal'?'Personal':s.category]??=[]).push(s));
- return[head(ui('social')),...[...order,...Object.keys(g).filter(k=>!order.includes(k))].filter(k=>g[k]).map(k=>sec(ui(k.toLowerCase()),grid(g[k].map(s=>ext(s.url,'card soc-card',h('span',{class:'mono','aria-hidden':'true'},s.icon),h('strong',{},s.platform),h('span',{class:'mut',dir:'ltr'},s.username),s.description?h('span',{class:'small'},t(s.description)):null))),k==='Personal'?'paper':''))]}
-
-async function contact(){
- const c=P.contact,row=(l,v,href)=>h('li',{class:'row'},h('span',{class:'lab'},ui(l)),h('a',{href,dir:'ltr'},v),copy(v,ui(l)));
- const blk=(title,o,cls)=>h('div',{class:'card '+cls},h('h2',{class:'h3'},title),h('ul',{class:'rows'},row('email',o.email,'mailto:'+o.email),row('phone',o.phone,'tel:'+o.whatsapp.replace(/\s/g,'')),row('whatsapp',o.whatsapp,o.whatsappUrl),o.telegram?row('telegram',o.telegram,'https://t.me/'+o.telegram.slice(1)):null));
- const pRow=(l,v)=>h('li',{class:'row'},h('span',{class:'lab'},ui(l)),h('span',{dir:'ltr'},v),copy(v,ui(l))),pBlk=(title,o)=>h('div',{class:'card pay'},h('h2',{class:'h3'},title),h('ul',{class:'rows'},o.vodafoneCash?pRow('vodafoneCash',o.vodafoneCash):null,o.instapay?pRow('instapay',o.instapay):null));
- return[head(ui('contact')),sec(null,h('div',{class:'two'},blk(ui('professional'),c.professional,'pro'),...(c.personal?[blk(ui('personal'),c.personal,'pers')]:[]),...(c.payment?[pBlk(ui('paymentMethods'),c.payment)]:[]))),sec(ui('social'),h('div',{},socials(),h('p',{class:'mt'},btn(path('social'),ui('social')))))]}
-
-async function services(){
- const [sv,pk,tm]=await Promise.all([get('services'),get('packages'),get('terms')]);
- const grp=(g,tk,ik,nk)=>h('div',{class:'pkgroup'},h('h3',{class:'mt'},ui(tk)),h('p',{class:'mut'},ui(ik)),h('p',{class:'small mut'},ui(nk)),grid((pk||[]).filter(p=>p.group===g).map(pkCard)));
- const tBlk=g=>tm&&tm[g]?h('div',{class:'card'},h('h3',{},ui(g==='foundation'?'pkFndTitle':'pkOpsTitle')),h('ul',{class:'feat'},(tm[g][lang]||tm[g].en||[]).map(x=>h('li',{},x)))):null;
- return[head(ui('services')),sec(null,svGrid(sv||[])),sec(ui('packages'),h('div',{},grp('foundation','pkFndTitle','pkFndIntro','pkFndNote'),grp('operations','pkOpsTitle','pkOpsIntro','pkOpsNote'),h('p',{class:'small mut mt'},ui('estNote')))),tm?sec(ui('termsTitle'),h('div',{class:'two'},tBlk('foundation'),tBlk('operations'))):null]}
 
 const pages={home,services,information,portfolio,articles,article,certifications,social,contact};
 async function render(){
