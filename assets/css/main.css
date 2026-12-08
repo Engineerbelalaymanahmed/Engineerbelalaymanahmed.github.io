@@ -139,3 +139,51 @@ html[lang=ar] .prose{line-height:2.05;font-size:1.08rem}
 /* Press kit: Arabic blocks need the same line-height the Arabic UI uses. */
 html[data-page=press] [lang=ar] p,html[data-page=press] [lang=ar] .big,html[data-page=press] [lang=ar] .lead{line-height:1.9}
 html[data-page=press] .two>[lang=ar],html[data-page=press] .two>[lang=en]{min-width:0}
+
+/* Certifications: portrait-led header, the flagship certificate, then the record by area */
+.cert-hero{padding:clamp(36px,6vw,80px) 0 clamp(18px,3vw,34px)}
+.cert-hero-in{display:grid;gap:clamp(24px,4vw,48px);grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center}
+.cert-hero h1{font-size:clamp(2.1rem,5vw,3.4rem);margin:6px 0 14px}
+.cert-portrait{margin:0}
+.cert-portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;border-radius:var(--r);border:1px solid var(--gold);box-shadow:0 0 0 1px rgba(200,151,58,.22),0 22px 60px rgba(0,0,0,.55)}
+.cert-portrait figcaption{font-size:.78rem;color:var(--mut);margin-top:10px;line-height:1.5}
+.cert-stats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));margin:22px 0 16px;list-style:none}
+.cert-stat{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;background:var(--bg2)}
+.cert-stat b{display:block;font-size:clamp(1.4rem,2.8vw,1.9rem);line-height:1.15;color:var(--gold2)}
+.cert-stat span{display:block;font-size:.82rem;color:#d6d2c7}
+.cert-stat small{display:block;margin-top:6px;font-size:.7rem;line-height:1.45}
+.cert-flag{display:grid;gap:clamp(18px,3vw,36px);grid-template-columns:minmax(0,400px) minmax(0,1fr);align-items:start;border:1px solid var(--gold);border-radius:var(--r);padding:clamp(14px,2.2vw,26px);background:linear-gradient(180deg,rgba(200,151,58,.09),rgba(200,151,58,0))}
+.cert-flag-img{margin:0}
+.cert-flag-img img{border-radius:8px;border:1px solid var(--line)}
+.cert-flag-img figcaption{font-size:.74rem;color:var(--mut);margin-top:8px}
+.cert-flag-body{text-align:start}
+.cert-flag h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:8px 0 6px;line-height:1.3}
+.cert-facts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin:16px 0}
+.cert-facts>div{border:1px solid var(--line);border-radius:10px;padding:9px 12px;background:rgba(255,255,255,.02)}
+.cert-facts dt{font-size:.72rem;color:var(--mut);margin:0}
+.cert-facts dd{margin:3px 0 0;font-weight:600;font-size:.95rem;overflow-wrap:anywhere}
+.cert-group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.cert-group-head h2{margin:0}
+.cert-count{margin:0}
+.cert-group .lead{margin:12px 0 16px}
+.cert-details{margin:0 0 22px;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:var(--bg2)}
+.cert-details summary{cursor:pointer;font-weight:600;font-size:.88rem;color:var(--gold2)}
+.cert-details p{margin-top:10px}
+.cert-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.cert-card{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:13px;align-items:start;text-align:start}
+.cert-thumb img{width:76px;margin:0;aspect-ratio:4/3;object-fit:cover;border-radius:6px;border:1px solid var(--line)}
+.cert-card-body{min-width:0}
+.cert-card h3{font-size:.98rem;line-height:1.35;margin:0 0 4px}
+.cert-scope{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 8px;color:#b9b3a7}
+.cert-meta{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:1px 10px;font-size:.71rem;color:var(--mut);line-height:1.7}
+.pill.ok{border-color:rgba(200,151,58,.55);color:var(--gold2)}
+.pill.dim{opacity:.7}
+.cert-verify{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:14px}
+.cert-qr svg{width:92px;height:92px;background:#fff;border-radius:6px;padding:4px}
+.cert-noverify{border:1px dashed var(--line);border-radius:10px;padding:10px 12px;margin-top:14px}
+.dlg-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.dlg-head h2{margin:0 0 10px;font-size:clamp(1.15rem,2.2vw,1.5rem);line-height:1.35}
+.cert-tools-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.cert-tools-row .tools{margin:0;flex:1 1 320px}
+@media(max-width:760px){.cert-hero-in{grid-template-columns:1fr}.cert-portrait{max-width:250px}.cert-flag{grid-template-columns:1fr}.cert-card{grid-template-columns:68px minmax(0,1fr)}.cert-thumb img{width:68px}}
