@@ -15,6 +15,12 @@
    "ar": "مبادرة شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، وزارة الاتصالات وتكنولوجيا المعلومات"
   },
   "date": "2026-04-01",
+  "period": {
+   "en": "5 January to 1 April 2026",
+   "ar": "5 يناير إلى 1 أبريل 2026"
+  },
+  "hours": 540,
+  "score": "91%",
   "category": "Cybersecurity",
   "featured": true,
   "description": {
@@ -267,8 +273,8 @@
    "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
    "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60"
+  "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60",
+  "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp"
  },
  {
   "id": "hp-life-business-communications",
@@ -292,8 +298,8 @@
    "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
    "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1"
+  "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1",
+  "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp"
  },
  {
   "id": "hp-life-unique-value-proposition",
@@ -317,8 +323,8 @@
    "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
    "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c"
+  "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c",
+  "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp"
  },
  {
   "id": "hp-life-crm",
@@ -342,8 +348,8 @@
    "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
    "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-crm.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3"
+  "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3",
+  "image": "assets/certificates/digital-marketing/hp-life-crm.webp"
  },
  {
   "id": "hp-life-pricing",
@@ -367,8 +373,8 @@
    "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
    "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-pricing.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1"
+  "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1",
+  "image": "assets/certificates/digital-marketing/hp-life-pricing.webp"
  },
  {
   "id": "hp-life-social-entrepreneurship",
@@ -392,8 +398,8 @@
    "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
    "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae"
+  "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae",
+  "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp"
  },
  {
   "id": "hp-life-social-media-marketing",
@@ -421,8 +427,8 @@
    "Social media marketing",
    "Facebook advertising"
   ],
-  "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf"
+  "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf",
+  "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp"
  },
  {
   "id": "hp-life-art-of-sales",
@@ -446,8 +452,8 @@
    "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
    "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6"
+  "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6",
+  "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp"
  },
  {
   "id": "hp-life-success-mindset",
@@ -471,8 +477,8 @@
    "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
    "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f"
+  "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f",
+  "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp"
  },
  {
   "id": "hp-life-effective-leadership",
@@ -496,8 +502,8 @@
    "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
    "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6"
+  "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6",
+  "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp"
  },
  {
   "id": "hp-life-target-audience",
@@ -521,8 +527,8 @@
    "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
    "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
   },
-  "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp",
-  "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf"
+  "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf",
+  "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp"
  },
  {
   "id": "edraak-01",
@@ -540,12 +546,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-08",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف الطالب في هذا المساق على أساسيات استخدام التقنيات الرقمية، كيف يعمل جهاز الحاسوب وكيفية التعامل مع مكوّناته، ما هي الطرق المختلفة للوصول إلى المعلومات على الانترنت، وأهمية مشاركة المعلومات بأمان وبمسؤولية عبر الإنترنت، وكيفية إنشاء محتوى رقمي ذو قيمة",
+   "en": "The basics of using digital technology: how a computer works and its parts, the different ways to reach information online, sharing information safely and responsibly, and creating digital content of real value."
   },
+  "credentialId": "db76d3979a2747c893fa404b0d5880e9",
   "credentialUrl": "https://courses.edraak.org/certificates/db76d3979a2747c893fa404b0d5880e9",
   "image": "assets/certificates/edraak/edraak-01.svg"
  },
@@ -565,12 +573,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-03",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف الطالب في هذا المساق على السمات البيولوجية الست الأساسية التي تكتسبها الخلية خلال تطور الأورام لدى البشر فضًلا عن السمات المكتشفة حديثًا لهذه الخلية والعوامل المساعدة لها وانعكاسات ذلك على الخيارات للممارسات السريرية العلاجية العلاجية المستقبلية للسرطان",
+   "en": "The six biological hallmarks a cell acquires as tumours develop in humans, the recently discovered hallmarks and the factors that assist them, and what that means for future clinical treatment options in cancer."
   },
+  "credentialId": "9eaaa25f0cde428c9f1c4340483b2640",
   "credentialUrl": "https://courses.edraak.org/certificates/9eaaa25f0cde428c9f1c4340483b2640",
   "image": "assets/certificates/edraak/edraak-02.svg"
  },
@@ -593,9 +603,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "قد لا تكون النٌهج التقليدية مناسبة للتصدي للتحديات الحضرية في العالم الناشئ. ويتطلب تعقيد البيئة الحضرية في الجنوب العالمي أن يتجاوز الاستراتيجيات والسياسات الحضرية التقليدية، وبناءً على ذلك،",
+   "en": "Why traditional approaches often fall short on urban challenges in the developing world, and three alternative urban themes explored through case studies: spatial justice, urban resilience, and housing provision and management."
   },
+  "credentialId": "917875cf2c154007b726c1fd4c9a6e58",
   "credentialUrl": "https://courses.edraak.org/certificates/917875cf2c154007b726c1fd4c9a6e58",
   "image": "assets/certificates/edraak/edraak-03.svg"
  },
@@ -615,12 +626,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "قدّم المساق تعريفاً شاملاً لوضع اللاجئيين و مشاكل اللاجئين بشكل عام في العالم عامةً و العالم العربي خاصة، وتعلّم الطالب فيه أهم مشاكل الصحة النفسية للاجئين وكيفية علاجها والتعامل معها، ما هي حقوق اللاجئين وواجباتهم،",
+   "en": "A broad picture of the situation of refugees worldwide and in the Arab world, the main mental-health problems refugees face and how they are treated, the rights and duties of refugees, and the first steps in supporting them."
   },
+  "credentialId": "85bb41f6896c447cb58afbfc5656d43b",
   "credentialUrl": "https://courses.edraak.org/certificates/85bb41f6896c447cb58afbfc5656d43b",
   "image": "assets/certificates/edraak/edraak-04.svg"
  },
@@ -640,12 +653,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "ستقوم بالتعرف على نظام ال Kali Linux وأهم الأدوات المستخدمة به",
+   "en": "The Kali Linux system and the main tools used with it."
   },
+  "credentialId": "da586bd2f37d439081aa12f54a66d360",
   "credentialUrl": "https://courses.edraak.org/certificates/da586bd2f37d439081aa12f54a66d360",
   "image": "assets/certificates/edraak/edraak-05.svg"
  },
@@ -668,9 +683,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلم في هذا المساق على فن إجراء مقابلات عمل ناجحة وفعالة وتمت تغطية المواضيع الآتية: الأمور التي يبحث صاحب العمل في المرشح الأمثل، الأنواع المختلفة للمقابلات ومقابلات حديثي التخرج والطلبة، إضافةً إلى مجموعة واسعة من الأسئلة المختصة بقطاعات معينة وإجاباتها المقترحة",
+   "en": "How to run a successful job interview: what an employer looks for in the ideal candidate, the different interview formats, interviews for graduates and students, and a wide set of sector-specific questions with suggested answers."
   },
+  "credentialId": "4926cf2209d9482798fa03b250fb4537",
   "credentialUrl": "https://courses.edraak.org/certificates/4926cf2209d9482798fa03b250fb4537",
   "image": "assets/certificates/edraak/edraak-06.svg"
  },
@@ -690,12 +706,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "استعرض المساق الأسس النظرية والفلسفية للبحث العلمي، حيث تعرّف المتعلّم على أنواع المناهج البحثية في العلوم المختلفة إضافة إلى مراحل وخطوات اجراء البحوث العلمية من تحديد المشكلات البحثية وتحليلها، ومفهوم الفرضيات بنوعيها، وأدوات وأساليب جمع البيانات والمعلومات وخصائصها",
+   "en": "The theoretical and philosophical foundations of scientific research: research methods across disciplines, the stages of carrying out research from framing and analysing a research problem, the concept of hypotheses, and the tools and methods of collecting data."
   },
+  "credentialId": "6e0ce855fd5249a1b7f7eb1cba7d188f",
   "credentialUrl": "https://courses.edraak.org/certificates/6e0ce855fd5249a1b7f7eb1cba7d188f",
   "image": "assets/certificates/edraak/edraak-07.svg"
  },
@@ -715,12 +733,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "ستتعرف على أحدث الطرق وأكثرها فعالية في حماية الانظمة من الاختراقات وأهم أساليب الاختراق المنتشرة في عالم الأمن السيبراني",
+   "en": "The newest and most effective ways to protect systems from intrusion, and the attack methods most common in cybersecurity."
   },
+  "credentialId": "5159759850d54516852dc5d831346f0b",
   "credentialUrl": "https://courses.edraak.org/certificates/5159759850d54516852dc5d831346f0b",
   "image": "assets/certificates/edraak/edraak-08.svg"
  },
@@ -740,12 +760,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "التعرف على أهم الامور الأساسية في الأمن السيبراني والجرائم الإلكترونية وانواع الهجمات والتهديدات",
+   "en": "The core ideas of cybersecurity and cybercrime, and the types of attacks and threats."
   },
+  "credentialId": "14e1955f0b84453cb0072b3ce3480855",
   "credentialUrl": "https://courses.edraak.org/certificates/14e1955f0b84453cb0072b3ce3480855",
   "image": "assets/certificates/edraak/edraak-09.svg"
  },
@@ -765,12 +787,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "يختص هذا المساق في فهم الأدوار الوظيفية في الأمن السيبراني وما هي مجالات العمل والمسار الوظيفي في الأمن السيبراني",
+   "en": "The job roles inside cybersecurity, the fields of work, and the career path."
   },
+  "credentialId": "2f02242c7f6b4c498e9ee747de5202bc",
   "credentialUrl": "https://courses.edraak.org/certificates/2f02242c7f6b4c498e9ee747de5202bc",
   "image": "assets/certificates/edraak/edraak-10.svg"
  },
@@ -793,9 +817,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "مساق مقدم من قِبل مركز محمد بن راشد للابتكار الحكومي. ويوفّر هذا المساق منهجيات عالمية وأدواتٍ عملية لتمكين ولترسيخ ثقافة الابتكار في القطاع الحكومي وتعزيز آليات تحليل وسن سياسات عامة مبتكرة تلائم تحديات القرن الواحد والعشرين التي تواجه الحكومات.",
+   "en": "Worldwide methodologies and practical tools for building a culture of innovation in the public sector, and for analysing and drafting innovative public policy that meets the challenges governments face this century. Delivered by the Mohammed Bin Rashid Centre for Government Innovation."
   },
+  "credentialId": "f8aebcfb88f24a668516de2e102e7d66",
   "credentialUrl": "https://courses.edraak.org/certificates/f8aebcfb88f24a668516de2e102e7d66",
   "image": "assets/certificates/edraak/edraak-11.svg"
  },
@@ -815,12 +840,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 1,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلم على مفهوم خدمة العملاء وأهميتها وما هي محددات رضا الزبون، كيف يمكن لجودة الخدمات أن تؤثر على رضا العملاء، وما هي أساسيات التعامل مع العملاء ومنهجيات فهم العميل، وكيفية إدارة توقعات العملاء وأمور أخرى لضمان رفع مستوى خدمة العملاء لأي مؤسسة",
+   "en": "What customer service is and why it matters, what drives customer satisfaction, how service quality affects it, the basics of dealing with customers, methods for understanding them, and managing expectations."
   },
+  "credentialId": "1396d598e68e4fe9b164b10f26f013d2",
   "credentialUrl": "https://courses.edraak.org/certificates/1396d598e68e4fe9b164b10f26f013d2",
   "image": "assets/certificates/edraak/edraak-12.svg"
  },
@@ -840,12 +867,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف الطالب في المساق على كيفية التعامل مع المواقف الطارئة والحوادث بمختلف انواعها ومدى امكانية التدخل للمساعدة من عدمه، ناقش المساق كيفية التصرف في المواقف الطارئة والحوادث بمختلف انواعها: توقف القلب والتنفس، الاختناق أو الغصة ، اضطراب أو تغير درجة الوعي، الحروق والكسور والجروح والنزيف،",
+   "en": "How to handle emergencies and accidents of every kind and when intervention is possible: cardiac and respiratory arrest, choking, changed consciousness, burns, fractures, wounds and bleeding."
   },
+  "credentialId": "a543b769e03140d19b71b6f50bbe56a9",
   "credentialUrl": "https://courses.edraak.org/certificates/a543b769e03140d19b71b6f50bbe56a9",
   "image": "assets/certificates/edraak/edraak-13.svg"
  },
@@ -865,12 +894,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "يشمل نظريات وتطبيقات تكنولوجيا التعليم وأدوات مجانية تساعدك كمعلم على أداء مهامك بشكلٍ سهل ومتميز.",
+   "en": "Theories and applications of educational technology, and free tools that help a teacher do the job easily and well."
   },
+  "credentialId": "58cdf5eb70674d0eb0e673b77a4f4146",
   "credentialUrl": "https://courses.edraak.org/certificates/58cdf5eb70674d0eb0e673b77a4f4146",
   "image": "assets/certificates/edraak/edraak-14.svg"
  },
@@ -890,12 +921,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 6,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلّم على مفهوم بحوث الاعلام التفاعلي وقواعده الأساسية وتطبيقاته ومجالاته وخصائصه المميزة، ثم استخدام الأدوات المناسبة لمناهج البحث الإعلامي، ودراسة جمهور وسائل الإعلام التفاعلية والمحتوى الرقمي الإعلامي",
+   "en": "Interactive media research: its basic rules, applications, fields and distinguishing features, the right tools for media research methods, and studying interactive media audiences and digital media content."
   },
+  "credentialId": "dcd64a4f2513426e930cfc9b93527917",
   "credentialUrl": "https://courses.edraak.org/certificates/dcd64a4f2513426e930cfc9b93527917",
   "image": "assets/certificates/edraak/edraak-15.svg"
  },
@@ -915,12 +948,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "سنتعرف على أساسيات ومهارات التكنولوجيا الأساسية، وأدوات التواصل المهني وكيفية استخدام منصات التواصل الاجتماعي والاستفادة منها لتفعيل مجتمعات التعلم المهنية، كما سنتعرف على أساسيات السلامة والمواطنة الرقمية.",
+   "en": "Basic technology skills and professional communication tools, using social platforms to activate professional learning communities, and the basics of digital safety and digital citizenship."
   },
+  "credentialId": "d9d6ec394742494cb6961ac9eaef1bc4",
   "credentialUrl": "https://courses.edraak.org/certificates/d9d6ec394742494cb6961ac9eaef1bc4",
   "image": "assets/certificates/edraak/edraak-16.svg"
  },
@@ -940,12 +975,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في هذا المساق أساسيات علم الاتيكيت بدءاً بنبذة تاريخية عنه وأصوله وفروعه وقواعده، وكيف يمكن التميّز في الاتيكيت في الانطباع الأول ولغة الجسد، وما هي فنون اتيكيت المحادثة والمظهر على المستوى الشخصي وفي مكان العمل >",
+   "en": "The basics of etiquette: its history, roots, branches and rules, standing out through first impressions and body language, and the etiquette of conversation and appearance in person and at work."
   },
+  "credentialId": "3cb233d190cc4c3a996144d9e4d96259",
   "credentialUrl": "https://courses.edraak.org/certificates/3cb233d190cc4c3a996144d9e4d96259",
   "image": "assets/certificates/edraak/edraak-17.svg"
  },
@@ -968,9 +1005,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب كيفية قياس وتتبع جميع النشاطات على المواقع الإلكترونية باستخدام Google Analytics، خرائط التفاعل وتحليلات تطبيقات الهواتف الذكية، وكيفية استخدام Search Console لقياس تحسينات المواقع لمحركات البحث",
+   "en": "Measuring and tracking activity on websites with Google Analytics, heatmaps and mobile app analytics, and using Search Console to measure search improvements."
   },
+  "credentialId": "9be3d419809e402ebf7cd09c2deaa29d",
   "credentialUrl": "https://courses.edraak.org/certificates/9be3d419809e402ebf7cd09c2deaa29d",
   "image": "assets/certificates/edraak/edraak-18.svg"
  },
@@ -993,9 +1031,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب أساسيات تحسين المواقع وتهيئتها لمحركات البحث SEO، ما هي أهم عوامل ترتيب وتصدّر النتائج على محرك جوجل، وما هي أفضل الطرق للوصول بصفحات الموقع إلى نتائج بحث جوجل، وكيف يمكن تحسين نتائج البحث المحلية باستخدام Google My Business",
+   "en": "The basics of search engine optimisation: the factors that decide ranking in Google, the best ways to get a site's pages into Google's results, and improving local results with Google My Business."
   },
+  "credentialId": "c9170d0b85a64528be64758d59e9a91e",
   "credentialUrl": "https://courses.edraak.org/certificates/c9170d0b85a64528be64758d59e9a91e",
   "image": "assets/certificates/edraak/edraak-19.svg"
  },
@@ -1018,8 +1057,8 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك.",
+   "en": "An introductory crash course in training of trainers (TOT), completed through Edraak."
   },
   "credentialUrl": "https://courses.edraak.org/certificates/555e83d889f342f9b0e5515bb7109ad5",
   "image": "assets/certificates/edraak/edraak-20.svg"
@@ -1043,9 +1082,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "هذا المساق موجه للمعلمين في السياقات المختلفة الذين يودون الحصول على الدعم في التدريس عبر الإنترنت. تتناول الدورة التحديات التي تقابلنا عند التعلّم، وتوفر إطارًا علميًا لتصميم عملية تعليمية عبر الإنترنت.",
+   "en": "For teachers who want support with teaching online: the challenges learning runs into, and a scientific framework for designing an online learning process."
   },
+  "credentialId": "57b17c08344a4db28a570bfeb96d9c22",
   "credentialUrl": "https://courses.edraak.org/certificates/57b17c08344a4db28a570bfeb96d9c22",
   "image": "assets/certificates/edraak/edraak-21.svg"
  },
@@ -1065,12 +1105,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-08",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلم في هذا المساق على الدعم اللازم للصحّة العقلية للصحفيين وللناشطيين الاجتماعيين والعاملين في مجال الإعلام العربي بشكل عام لتوفير معلومات عمليّة حول كيفيّة المعالجة والتعامل مع الصدمات النفسية والاضطرابات",
+   "en": "Mental-health support for journalists, social activists and media workers in the Arab world: practical information on handling psychological trauma and stress disorders."
   },
+  "credentialId": "17cd6c36b59b4fe7bd8d626cb4b3f002",
   "credentialUrl": "https://courses.edraak.org/certificates/17cd6c36b59b4fe7bd8d626cb4b3f002",
   "image": "assets/certificates/edraak/edraak-22.svg"
  },
@@ -1090,12 +1132,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في هذه الدورة المفاهيم الضرورية في أساسيات الحاسوب والتعامل مع كافة مكوناته، كأدوات الإدخال والإخراج، ووحدات التخزين والضغط والشبكات والامن والحماية وكيفية التحكم بالحاسوب بشكل عام. الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+   "en": "The concepts behind computer basics and its components: input and output devices, storage, compression, networks, security and protection, and controlling the machine. Part of the ICDL-Base series."
   },
+  "credentialId": "6b5a1548e038427c95100a531d4a0255",
   "credentialUrl": "https://courses.edraak.org/certificates/6b5a1548e038427c95100a531d4a0255",
   "image": "assets/certificates/edraak/edraak-23.svg"
  },
@@ -1115,12 +1159,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب كيفية استخدام البريد الإلكتروني باستخدام Outlook بإتقان، ومفاهيم عامة وشاملة عن تصفّح الإنترنت والاتصال والتواصل، وما هي أفضل ممارسات استخدام الإنترنت بأمان، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+   "en": "Using email properly with Outlook, the general concepts of browsing, connecting and communicating online, and the best practices for using the internet safely. Part of the ICDL-Base series."
   },
+  "credentialId": "5c571d6f738140179a40d5fb815eec40",
   "credentialUrl": "https://courses.edraak.org/certificates/5c571d6f738140179a40d5fb815eec40",
   "image": "assets/certificates/edraak/edraak-24.svg"
  },
@@ -1140,12 +1186,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-08",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرف الطالب في الدورة على مفاهيم أساسية في ممارسة الرياضة، لماذا وكيف يجب الحفاظ على جسم رياضي رشيق، مع التعرف على العديد من التمارين التي يمكن إجراءها في المنزل وفي النادي الرياضي",
+   "en": "Basic concepts of exercise: why and how to keep a fit body, with a set of exercises that can be done at home or at the gym."
   },
+  "credentialId": "5def190c801f421e8c6f41ac21618419",
   "credentialUrl": "https://courses.edraak.org/certificates/5def190c801f421e8c6f41ac21618419",
   "image": "assets/certificates/edraak/edraak-25.svg"
  },
@@ -1165,12 +1213,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في هذه الدورة أساسيات التعامل مع النصوص والتنسيقات والتعديل عليها باستخدام برنامج Word، حيث غطّت الدورة مواضيع مختلفة مثل الرموز الخاصة، طرق البحث والإبدال، الأنماط والكائنات، وكيفية دمج المراسلات وتحضير المخرجات، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+   "en": "Working with text, formatting and editing in Word: special characters, find and replace, styles and objects, mail merge and preparing output. Part of the ICDL-Base series."
   },
+  "credentialId": "4b74459aacad427f98760bc0260eae36",
   "credentialUrl": "https://courses.edraak.org/certificates/4b74459aacad427f98760bc0260eae36",
   "image": "assets/certificates/edraak/edraak-26.svg"
  },
@@ -1190,12 +1240,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-03",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف الطالب في هذا المساق على تعريف شامل لمرض السرطان، وأعراضه وأكثر أنواعه انتشاراً في الوطن العربي والعالم، طرق الوقاية منه بمختلف أنواعه، وأهمية وكيفية المكافحة والتوعية بمرض السرطان في المجتمع، مع تركيز على سرطان الثدي وطرق الكشف المبكر عنه وسرطان القولون،",
+   "en": "Cancer: what it is, its symptoms, the types most common in the Arab world and worldwide, prevention, and how to raise awareness in the community, with a focus on breast cancer and early detection and on colon cancer."
   },
+  "credentialId": "b1d5e67ee18f48e4ae93f2ecdc8894f9",
   "credentialUrl": "https://courses.edraak.org/certificates/b1d5e67ee18f48e4ae93f2ecdc8894f9",
   "image": "assets/certificates/edraak/edraak-27.svg"
  },
@@ -1215,12 +1267,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في المساق كيفية تطوير مهارات حل المشكلات واتخاذ القرار من خلال توضيح مفهوم المشكلات وآلية وصفها وتحديدها، كما قدّم المساق أيضاً عرضًا تفصيليًا لمراحل حل المشكلة الثلاث وكيفية تطبيق الخطوات في كل مرحلة مع ضرورة التعرّف على الأدوات المختلفة والتي تسهم في حل المشكلات والتفكير بإبداع وعلى…",
+   "en": "Problem solving and decision making: what a problem is and how to describe and define it, the three stages of solving a problem and how to apply the steps in each, and the tools that help solve problems and think creatively."
   },
+  "credentialId": "19fab9d487214e6bbc013ad8a4de589d",
   "credentialUrl": "https://courses.edraak.org/certificates/19fab9d487214e6bbc013ad8a4de589d",
   "image": "assets/certificates/edraak/edraak-28.svg"
  },
@@ -1243,9 +1297,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في هذا المساق كيفية استكشاف واستخراج إمكانات الإبداع الكامنة داخل كل شخص فينا، ثم تطوريها كمهارات لاستخدامها بشكل فعال في حياتنا الشخصية وكيف يمكننا نقل الإبداع والاستحداث إلى مكان العمل",
+   "en": "Finding and drawing out the creative potential inside each of us, developing it as a skill for personal life, and carrying creativity and innovation into the workplace."
   },
+  "credentialId": "f30853a2cff14b0d961a556354c0a2d6",
   "credentialUrl": "https://courses.edraak.org/certificates/f30853a2cff14b0d961a556354c0a2d6",
   "image": "assets/certificates/edraak/edraak-29.svg"
  },
@@ -1268,9 +1323,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "سنتعرف على تطبيقات للتقييم التكويني والحصول على تغذية راجعة، وكيف يمكن اتخاذ قرار حول الأداة التكنولوجية المناسبة للموقف التعليمي والمحتوى الذي تقوم بتدريسه.",
+   "en": "Applications for formative assessment and getting feedback, and how to decide which technology tool suits a given teaching situation and the content being taught."
   },
+  "credentialId": "e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
   "credentialUrl": "https://courses.edraak.org/certificates/e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
   "image": "assets/certificates/edraak/edraak-30.svg"
  },
@@ -1293,9 +1349,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب أفضل الممارسات للتواجد الصحيح على شبكة الإنترنت، من مواقع وتطبيقات وصفحات رسمية، وأهمية التحسين المحلي لنتائج البحث باستخدام Google My Business، والخطوات العملية لبناء محتوى رقمي مميز واستخدام حملات البريد الإلكتروني في التسويق بفعالية",
+   "en": "Best practice for a sound presence online, across official sites, apps and pages, the importance of local search optimisation with Google My Business, and the practical steps to building distinctive digital content and using email campaigns in marketing."
   },
+  "credentialId": "f3b1d6402d9a47868522ff1dba0bd614",
   "credentialUrl": "https://courses.edraak.org/certificates/f3b1d6402d9a47868522ff1dba0bd614",
   "image": "assets/certificates/edraak/edraak-31.svg"
  },
@@ -1315,12 +1372,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "اكتسب الطالب في هذا المساق مهارات الذكاء العاطفي وكيفية تنميته وإدراك فوائده وربطه بطبيعة ومكان العمل، كما تعرّف أيضاً على طرق اكتساب المهارات الاجتماعية والتواصل مع الآخرين بنجاح، والموازنة بين التفاؤل والتشاؤم والتأثير على الآخرين بفاعلية وتقبل الاختلاف",
+   "en": "Emotional intelligence: how to develop it, its benefits, and how it connects to the nature of the workplace, along with social skills, communicating successfully with others, balancing optimism and pessimism, and influencing others while accepting difference."
   },
+  "credentialId": "a5272671c88b4110b67ae5a389b5dbc2",
   "credentialUrl": "https://courses.edraak.org/certificates/a5272671c88b4110b67ae5a389b5dbc2",
   "image": "assets/certificates/edraak/edraak-32.svg"
  },
@@ -1340,12 +1399,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-30",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلّم في هذا المساق على أسس الصحافة الاستقصائية، متطلباتها والفرق بينها وبين الصحافة التقليدية، استكشاف المصادر وكيفية استخدامها بشكلها الأمثل، وأيضاً تطرّق المساق بشكل مفصّل إلى السرد القصصي للتحقيقات الاستقصائية والسرد القصصي التليفزيوني",
+   "en": "The foundations of investigative journalism, what it requires, how it differs from conventional journalism, finding sources and using them well, and storytelling for investigations and for television."
   },
+  "credentialId": "f2453ecda6954ee3adcce90b404a39b8",
   "credentialUrl": "https://courses.edraak.org/certificates/f2453ecda6954ee3adcce90b404a39b8",
   "image": "assets/certificates/edraak/edraak-33.svg"
  },
@@ -1368,9 +1429,10 @@
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "هذا المساق درّب وطوّر مهارات التفكير بوضوح وعقلانية عن طريق الربط بين الأفكار للوصول إلى قرارات سليمة وحلول فعالة وخلاقة للمشاكل بصورة مستدامة",
+   "en": "Thinking clearly and rationally by connecting ideas, to reach sound decisions and effective, creative and lasting solutions to problems."
   },
+  "credentialId": "09bbe40f2d9f42ec926591c5647f8d9a",
   "credentialUrl": "https://courses.edraak.org/certificates/09bbe40f2d9f42ec926591c5647f8d9a",
   "image": "assets/certificates/edraak/edraak-34.svg"
  },
@@ -1390,12 +1452,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-28",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "المعلومات الأساسية في الأمن السيبراني والمصطلحات التقنية وأهم المفاهيم في عالم الأمن السيبراني",
+   "en": "The basic information, technical terms and main concepts of cybersecurity."
   },
+  "credentialId": "005f1f7f4921424e9babb33bbd2fd6f7",
   "credentialUrl": "https://courses.edraak.org/certificates/005f1f7f4921424e9babb33bbd2fd6f7",
   "image": "assets/certificates/edraak/edraak-35.svg"
  },
@@ -1415,12 +1479,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 3,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "سنتعرف على مهارات تكنولوجية متقدمة من خلال وحدة التفكير الحاسوبي والبرمجة، كما يتضمن المساق على جزء للقادة التربويين بحيث يعرض كيفية صياغة رؤية وخطط عمل لاستخدام التكنولوجيا في المدرسة لتتناسب مع التطور التكنولوجي.",
+   "en": "Advanced technology skills through computational thinking and programming, plus a part for education leaders on setting a vision and action plan for using technology in school."
   },
+  "credentialId": "c55f6cf2e3164d74a1d23af5990ff2d9",
   "credentialUrl": "https://courses.edraak.org/certificates/c55f6cf2e3164d74a1d23af5990ff2d9",
   "image": "assets/certificates/edraak/edraak-36.svg"
  },
@@ -1440,12 +1506,14 @@
    "ar": "إدراك"
   },
   "date": "2021-11-08",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعرّف المتعلّم في المساق على إنترنت الأشياء، تاريخه وبداية ظهوره، ما هي مكونات أي نظام متصل بالإنترنت، وكيف يؤثر على حياتنا اليومية في مجالات مختلفة، مع التعرّف على المتطلبات والمكونات لهذه التكنولوجيا والهيكل العام لبنائها، مع مقارنة بين المؤيدين والمعارضين لانترنت الأشياء ووجهات نظر الطرفين",
+   "en": "The Internet of Things: its history and beginnings, the components of any connected system, how it affects daily life across fields, what it takes to build one, and the arguments for and against it."
   },
+  "credentialId": "134d76c9f70c495d89e0792b24af0a68",
   "credentialUrl": "https://courses.edraak.org/certificates/134d76c9f70c495d89e0792b24af0a68",
   "image": "assets/certificates/edraak/edraak-37.svg"
  },
@@ -1465,12 +1533,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 2,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلّم الطالب في هذه الدورة أساسيات استخدام تطبيق الجداول الالكترونية باستخدام برنامج Excel، حيث غطّت الدورة جوانب الصيغ والدالات الرياضية والتنسيق، وكيفية إنشاء المخططات والتدقيق والطباعة، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+   "en": "Spreadsheets in Excel: formulas, functions and formatting, building charts, auditing and printing. Part of the ICDL-Base series."
   },
+  "credentialId": "6c7bfc5cada64c9b8ae8e4a795e91747",
   "credentialUrl": "https://courses.edraak.org/certificates/6c7bfc5cada64c9b8ae8e4a795e91747",
   "image": "assets/certificates/edraak/edraak-38.svg"
  },
@@ -1490,12 +1560,14 @@
    "ar": "إدراك"
   },
   "date": "2021-10-29",
+  "hours": 4,
   "category": "Edraak",
   "featured": false,
   "description": {
-   "en": "Course-completion certificate issued through Edraak.",
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك."
+   "ar": "تعلم الطالب في هذا المساق أساسيات التسويق الإلكتروني وكيفية إنشاء وإدارة الحملات الإعلانية الرقمية على الشبكات الإعلانية كشبكة جوجل للإعلان وعلى محركات البحث مثل محرك جوجل، وأيضاً الحملات الرقمية على منصات التواصل الاجتماعي المختلفة مثل فيسبوك وتويتر",
+   "en": "The basics of digital marketing and how to build and run digital ad campaigns on ad networks such as Google's and on search engines, plus campaigns on social platforms such as Facebook and Twitter."
   },
+  "credentialId": "fa3b728adfa8439caa5a6004064e5cf5",
   "credentialUrl": "https://courses.edraak.org/certificates/fa3b728adfa8439caa5a6004064e5cf5",
   "image": "assets/certificates/edraak/edraak-39.svg"
  }
