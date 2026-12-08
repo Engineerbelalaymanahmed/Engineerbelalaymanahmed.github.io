@@ -1,31 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
-  <title id="t">وكيل ذكاء اصطناعي رفع قضية على ميتا - مش مبرمج، مش شركة، وكيل</title>
+  <title id="t">وكيل ذكاء اصطناعي رفع قضية على ميتا</title>
   <defs>
-    <radialGradient id="glow" cx="0.78" cy="0.18" r="0.85">
-      <stop offset="0" stop-color="#c8973a" stop-opacity="0.20"/>
-      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.05"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
       <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#c8973a" stop-opacity="0"/>
-      <stop offset="0.18" stop-color="#c8973a" stop-opacity="1"/>
-      <stop offset="0.82" stop-color="#c8973a" stop-opacity="1"/>
-      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
-    </linearGradient>
   </defs>
-  <rect width="1600" height="900" fill="#121212"/>
+  <rect width="1600" height="900" fill="url(#fade)"/>
   <rect width="1600" height="900" fill="url(#glow)"/>
-  <rect x="1594" y="0" width="6" height="900" fill="url(#bar)"/>
-  <g fill="#c8973a">
-    <path d="M1500 78 l32 56 h-64 z" fill="none" stroke="#c8973a" stroke-width="6" stroke-linejoin="round"/>
-    <path d="M1500 102 l17 30 h-34 z"/>
+
+  <g stroke="#212125" stroke-width="1"><line x1="0" y1="80" x2="760" y2="80"/><line x1="0" y1="230" x2="760" y2="230"/><line x1="0" y1="380" x2="760" y2="380"/><line x1="0" y1="530" x2="760" y2="530"/><line x1="0" y1="680" x2="760" y2="680"/><line x1="0" y1="830" x2="760" y2="830"/></g>
+  <g transform="translate(110,270)">
+    <rect x="0" y="0" width="250" height="250" rx="26" fill="#15151b" stroke="#c8973a" stroke-width="2"/>
+    <circle cx="82" cy="98" r="17" fill="#c8973a"/><circle cx="168" cy="98" r="17" fill="#c8973a"/>
+    <rect x="70" y="158" width="110" height="15" rx="7" fill="#c8973a" fill-opacity="0.85"/>
+    <path d="M125 0 v-36" stroke="#c8973a" stroke-width="3"/><circle cx="125" cy="-44" r="9" fill="#c8973a"/>
+    <path d="M-38 66 h38 M-38 184 h38" stroke="#c8973a" stroke-width="3" stroke-opacity="0.55"/>
   </g>
-  <text x="1440" y="118" text-anchor="end" font-family="'Segoe UI', 'Noto Sans Arabic', Tahoma, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="8" fill="#c8973a">EBAA</text>
-  <text x="1440" y="160" text-anchor="end" font-family="'Segoe UI', 'Noto Sans Arabic', Tahoma, Arial, sans-serif" font-size="21" font-weight="600" letter-spacing="6" fill="#c8973a" fill-opacity="0.62">ARTICLE 03</text>
-  <text x="1450" y="420" text-anchor="start" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="116" font-weight="700" fill="#f5f3ee">وكيل ذكاء اصطناعي</text>
-  <text x="1450" y="556" text-anchor="start" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="116" font-weight="700" fill="#f5f3ee">رفع قضية على ميتا</text>
-  <text x="1450" y="706" text-anchor="start" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="56" font-weight="600" fill="#c8973a">مش مبرمج. مش شركة. وكيل.</text>
-  <rect x="150" y="782" width="1300" height="1" fill="#c8973a" fill-opacity="0.35"/>
-  <text x="1450" y="836" text-anchor="start" direction="rtl" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, Arial, sans-serif" font-size="30" font-weight="600" fill="#cfcac2">مهندس بلال أيمن أحمد</text>
-  <text x="150" y="836" text-anchor="start" font-family="'Segoe UI', Tahoma, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="4" fill="#c8973a" fill-opacity="0.7">META · AI AGENT LAWSUIT</text>
+  <text x="455" y="390" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="46" font-weight="800" fill="#c8973a" text-anchor="middle">VS</text>
+  <g transform="translate(505,270)" fill="none" stroke="#cf6b6b" stroke-width="3" stroke-opacity="0.9">
+    <path d="M0 250 h250"/><path d="M20 250 v-44 h210 v44"/>
+    <path d="M40 206 v-140 M85 206 v-140 M130 206 v-140 M175 206 v-140 M220 206 v-140" stroke-opacity="0.7"/>
+    <path d="M18 66 h214 l-16 -38 h-182 z" fill="#cf6b6b" fill-opacity="0.14"/>
+  </g>
+  <g>
+    <text x="1470" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="40" font-weight="700" fill="#c8973a" text-anchor="start" direction="rtl">قضية في محكمة</text>
+    <text x="1470" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="60" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">وكيل ذكاء اصطناعي</text>
+  <text x="1470" y="493" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="60" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">رفع قضية على ميتا</text>
+    <text x="1470" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="38" font-weight="600" fill="#e6c27a" text-anchor="start" direction="rtl">مش مبرمج. مش شركة. وكيل.</text>
+    <text x="1470" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="31" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">وميتا قفلت الصفحات حوالي أسبوع</text>
+  </g>
+  
+  <text x="1444" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="1444" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 05</text>
+  <rect x="1470" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">META · AI AGENT LAWSUIT</text>
+
 </svg>
