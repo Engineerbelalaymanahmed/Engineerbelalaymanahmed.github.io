@@ -1,28 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
+  <title id="t">YouTube Insights - الترند والجمهور قبل ما يبان</title>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#C8A44D" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#C8A44D"/>
-      <stop offset="82%" stop-color="#C8A44D"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1080" height="1350" fill="#0E0E0E"/>
-  <rect width="1080" height="1350" fill="url(#glow)"/>
-  <rect x="1071" y="0" width="9" height="1350" fill="url(#bar)"/>
-  <text x="1010" y="100" fill="#C8A44D" font-size="34" font-weight="700" letter-spacing="8" text-anchor="end" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">EBAA</text>
-  <text x="70" y="100" fill="#C8A44D" fill-opacity="0.6" font-size="24" letter-spacing="5" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">01</text>
-  <g text-anchor="start" direction="rtl">
-    <text x="1010" y="250" fill="#C8A44D" font-size="36" font-weight="500">تحديث من جوجل</text>
-    <text x="1010" y="360" fill="#F5F3EE" font-size="66" font-weight="900">يوتيوب بقى يوريك</text>
-    <text x="1010" y="450" fill="#F5F3EE" font-size="66" font-weight="900">الترند قبل ما يبان</text>
-    <text x="1010" y="540" fill="#C8A44D" font-size="36" font-weight="500">YouTube Insights</text>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g transform="translate(160,210)">
+    <circle cx="150" cy="150" r="150" fill="#c8973a" fill-opacity="0.09" stroke="#c8973a" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M112 78 l104 72 -104 72 z" fill="#c8973a"/>
+    <circle cx="300" cy="42" r="14" fill="#c8973a" fill-opacity="0.8" stroke="#0d0d0f" stroke-width="3"/>
+    <circle cx="330" cy="96" r="11" fill="#c8973a" fill-opacity="0.55" stroke="#0d0d0f" stroke-width="3"/>
+    <circle cx="330" cy="200" r="11" fill="#c8973a" fill-opacity="0.35" stroke="#0d0d0f" stroke-width="3"/>
   </g>
-  <line x1="70" y1="1265" x2="1010" y2="1265" stroke="#C8A44D" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="1010" y="1310" fill="#9C978E" font-size="22" text-anchor="start" direction="rtl">المصدر: Google، 3 ديسمبر 2026</text>
+  <g transform="translate(140,540)">
+    <path d="M0 120 C 130 108, 190 58, 300 72 S 520 34, 620 6" fill="none" stroke="#ff6b6b" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="0" cy="120" r="8" fill="#ff6b6b"/><circle cx="150" cy="92" r="8" fill="#ff6b6b"/><circle cx="300" cy="72" r="8" fill="#ff6b6b"/><circle cx="460" cy="42" r="8" fill="#ff6b6b"/><circle cx="620" cy="6" r="8" fill="#ff6b6b"/>
+    <path d="M0 150 h620" stroke="#2a2a33" stroke-width="2"/>
+    <text x="620" y="190" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="22" font-weight="700" fill="#a39e92" text-anchor="start" direction="rtl">ترند صاعد</text>
+  </g>
+  <g>
+    <text x="1470" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="33" font-weight="700" fill="#c8973a" letter-spacing="2" text-anchor="start" direction="rtl">YouTube Insights</text>
+    <text x="1470" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">الترند والجمهور</text>
+  <text x="1470" y="497.98" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">قبل ما يبان</text>
+    <text x="1470" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="33" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">بذكاء جوجل، من 3 ديسمبر 2026</text>
+    <text x="1470" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="29" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">وصلها محتاج 26 سوق وحد صرف</text>
+  </g>
+  
+  <text x="1444" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="1444" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 12</text>
+  <rect x="1470" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE · YOUTUBE INSIGHTS</text>
+
 </svg>
