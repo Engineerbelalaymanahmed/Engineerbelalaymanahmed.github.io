@@ -23,8 +23,8 @@ jobs:
       - run: node scripts/build-press.mjs
       # Social previews: rasterise each article cover to a 1200x630 PNG in the deployed
       # output. Nothing binary is committed; the PNGs are generated here and served.
-      - run: node scripts/build-og.mjs
       - run: node scripts/build-og-site.mjs
+      - run: node scripts/build-og.mjs
       # Build dependencies are not part of the site: keep node_modules out of the artifact.
       - run: rm -rf node_modules
       - uses: actions/configure-pages@v5
