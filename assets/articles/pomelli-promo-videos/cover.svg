@@ -1,29 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
+  <title id="t">Pomelli: صورك وكليبات موبايلك بقت إعلان قصير</title>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#C8A44D" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#C8A44D"/>
-      <stop offset="82%" stop-color="#C8A44D"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1080" height="1350" fill="#0E0E0E"/>
-  <rect width="1080" height="1350" fill="url(#glow)"/>
-  <rect x="1071" y="0" width="9" height="1350" fill="url(#bar)"/>
-  <text x="1010" y="100" fill="#C8A44D" font-size="34" font-weight="700" letter-spacing="8" text-anchor="end" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">EBAA</text>
-  <text x="70" y="100" fill="#C8A44D" fill-opacity="0.6" font-size="24" letter-spacing="5" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">08</text>
-  <g text-anchor="start" direction="rtl">
-    <text x="1010" y="250" fill="#C8A44D" font-size="36" font-weight="500">من Google Labs</text>
-    <text x="1010" y="360" fill="#F5F3EE" font-size="66" font-weight="900">Pomelli</text>
-    <text x="1010" y="452" fill="#F5F3EE" font-size="54" font-weight="900">إعلان من صورك</text>
-    <text x="1010" y="544" fill="#F5F3EE" font-size="54" font-weight="900">في دقايق</text>
-    <text x="1010" y="640" fill="#C8A44D" font-size="34" font-weight="500">صور + كليبات موبايل</text>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <g transform="translate(1180,130)">
+    <rect x="0" y="0" width="270" height="640" rx="38" fill="#14141b" stroke="#3a3a44" stroke-width="3"/>
+    <rect x="16" y="16" width="238" height="608" rx="28" fill="#0f0f14"/>
+    <rect x="40" y="48" width="190" height="310" rx="14" fill="#c8973a" fill-opacity="0.15" stroke="#c8973a" stroke-opacity="0.45"/>
+    <path d="M118 178 l46 32 -46 32 z" fill="#c8973a"/>
+    <text x="212" y="390" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#a39e92" text-anchor="start">0:15</text>
+    <rect x="40" y="424" width="170" height="14" rx="7" fill="#2c2c34"/><rect x="40" y="468" width="138" height="14" rx="7" fill="#2c2c34"/><rect x="40" y="512" width="106" height="14" rx="7" fill="#2c2c34"/>
+    <rect x="40" y="572" width="190" height="26" rx="13" fill="#d98cc4" fill-opacity="0.3"/>
   </g>
-  <line x1="70" y1="1265" x2="1010" y2="1265" stroke="#C8A44D" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="1010" y="1310" fill="#9C978E" font-size="22" text-anchor="start" direction="rtl">المصدر: Google Blog</text>
+  <g transform="translate(1004,214)">
+    <rect x="-10" y="-14" width="104" height="244" rx="14" fill="#15151b" stroke="#2f2f38" stroke-width="2"/>
+    <rect x="0" y="0" width="84" height="60" rx="9" fill="#c8973a" fill-opacity="0.3" stroke="#c8973a" stroke-opacity="0.45"/><rect x="0" y="76" width="84" height="60" rx="9" fill="#c8973a" fill-opacity="0.22999999999999998" stroke="#c8973a" stroke-opacity="0.45"/><rect x="0" y="152" width="84" height="60" rx="9" fill="#c8973a" fill-opacity="0.15999999999999998" stroke="#c8973a" stroke-opacity="0.45"/>
+    <path d="M108 108 h44" stroke="#d98cc4" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M146 100 l10 8 -10 8" fill="none" stroke="#d98cc4" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g>
+    <text x="760" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="32" font-weight="700" fill="#c8973a" letter-spacing="1" text-anchor="start" direction="rtl">Google Labs · Pomelli</text>
+    <text x="760" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">صورك وكليباتك</text>
+  <text x="760" y="498.64" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">بقت إعلان فيديو</text>
+    <text x="760" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="31" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">فيديو رأسي من غير فريق تصوير</text>
+    <text x="760" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="29" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">تجريبي ومجاني، وبالإنجليزي بس</text>
+  </g>
+  
+  <text x="760" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="760" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 14</text>
+  <rect x="786" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE · POMELLI</text>
+
 </svg>
