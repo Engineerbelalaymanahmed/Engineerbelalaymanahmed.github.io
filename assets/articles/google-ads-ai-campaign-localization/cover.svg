@@ -1,28 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="'Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="t">
+  <title id="t">جوجل أدز بقت تترجم حملة البحث كاملة بالذكاء الاصطناعي</title>
   <defs>
-    <radialGradient id="glow" cx="82%" cy="8%" r="70%">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#C8A44D" stop-opacity="0.05"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#C8A44D" stop-opacity="0"/>
-      <stop offset="18%" stop-color="#C8A44D"/>
-      <stop offset="82%" stop-color="#C8A44D"/>
-      <stop offset="100%" stop-color="#C8A44D" stop-opacity="0"/>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0d0f"/><stop offset="1" stop-color="#131317"/>
     </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.18" r="0.85">
+      <stop offset="0" stop-color="#c8973a" stop-opacity="0.15"/>
+      <stop offset="0.55" stop-color="#c8973a" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#c8973a" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1080" height="1350" fill="#0E0E0E"/>
-  <rect width="1080" height="1350" fill="url(#glow)"/>
-  <rect x="1071" y="0" width="9" height="1350" fill="url(#bar)"/>
-  <text x="1010" y="100" fill="#C8A44D" font-size="34" font-weight="700" letter-spacing="8" text-anchor="end" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">EBAA</text>
-  <text x="70" y="100" fill="#C8A44D" fill-opacity="0.6" font-size="24" letter-spacing="5" direction="ltr" font-family="'DejaVu Sans',Arial,sans-serif">02</text>
-  <g text-anchor="start" direction="rtl">
-    <text x="1010" y="250" fill="#C8A44D" font-size="36" font-weight="500">في Google Ads</text>
-    <text x="1010" y="360" fill="#F5F3EE" font-size="62" font-weight="900">ترجمة حملة البحث</text>
-    <text x="1010" y="450" fill="#F5F3EE" font-size="62" font-weight="900">بالذكاء الاصطناعي</text>
-    <text x="1010" y="540" fill="#C8A44D" font-size="36" font-weight="500">وإيه اللي تاخد بالك منه</text>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+
+  <circle cx="1290" cy="400" r="330" fill="none" stroke="#c8973a" stroke-opacity="0.09" stroke-width="2"/>
+  <g transform="translate(880,180)">
+    <rect x="0" y="0" width="266" height="320" rx="16" fill="#15151b" stroke="#33333b" stroke-width="2"/>
+    <text x="236" y="44" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#a39e92" text-anchor="start">EN</text>
+    <rect x="26" y="76" width="186" height="12" rx="6" fill="#2c2c34"/><rect x="26" y="116" width="160" height="12" rx="6" fill="#2c2c34"/><rect x="26" y="156" width="134" height="12" rx="6" fill="#2c2c34"/><rect x="26" y="196" width="108" height="12" rx="6" fill="#2c2c34"/>
+    <rect x="26" y="236" width="120" height="34" rx="17" fill="#242429"/>
   </g>
-  <line x1="70" y1="1265" x2="1010" y2="1265" stroke="#C8A44D" stroke-opacity="0.35" stroke-width="1.5"/>
-  <text x="1010" y="1310" fill="#9C978E" font-size="22" text-anchor="start" direction="rtl">المصدر: Google Ads Help</text>
+  <g transform="translate(1264,180)">
+    <rect x="0" y="0" width="266" height="320" rx="16" fill="#15151b" stroke="#c8973a" stroke-width="2"/>
+    <text x="236" y="44" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="26" font-weight="700" fill="#e6c27a" text-anchor="start" direction="rtl">ع</text>
+    <rect x="26" y="76" width="200" height="12" rx="6" fill="#c8973a" fill-opacity="0.42"/><rect x="42" y="116" width="174" height="12" rx="6" fill="#c8973a" fill-opacity="0.42"/><rect x="58" y="156" width="148" height="12" rx="6" fill="#c8973a" fill-opacity="0.42"/><rect x="74" y="196" width="122" height="12" rx="6" fill="#c8973a" fill-opacity="0.42"/>
+    <rect x="120" y="236" width="120" height="34" rx="17" fill="#c8973a" fill-opacity="0.3"/>
+  </g>
+  <g transform="translate(1170,300)">
+    <circle cx="46" cy="46" r="34" fill="#0d0d0f" stroke="#b48cff" stroke-width="2"/>
+    <path d="M16 36 h60 M16 56 h60" stroke="#b48cff" stroke-width="2" stroke-opacity="0.55"/>
+    <path d="M30 28 l16 36 M62 28 l-16 36" stroke="#b48cff" stroke-width="2" stroke-opacity="0.55"/>
+    <path d="M-10 46 l18 -13 v26 z" fill="#b48cff"/>
+  </g>
+  <text x="1280" y="560" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="24" font-weight="700" fill="#a39e92" text-anchor="middle" direction="rtl">نسخة كاملة بلغة تانية</text>
+  <g>
+    <text x="760" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="31" font-weight="700" fill="#c8973a" letter-spacing="1" text-anchor="start" direction="rtl">AI campaign localization</text>
+    <text x="760" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">حملة البحث</text>
+  <text x="760" y="498.64" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">بقت تترجم نفسها</text>
+    <text x="760" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">نسخة كاملة بلغة تانية، من غير شيتات</text>
+    <text x="760" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">العربي مش من اللغات المستهدفة</text>
+  </g>
+  
+  <text x="760" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
+  <text x="760" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 11</text>
+  <rect x="786" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
+  
+  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
+  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
+  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE ADS · LOCALIZATION</text>
+
 </svg>
