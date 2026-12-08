@@ -3,7 +3,7 @@
 import {existsSync} from 'node:fs';
 
 // The site-wide preview, used by every page that has no art of its own.
-export const DEFAULT_OG = 'assets/branding/og.jpg';
+export const DEFAULT_OG = 'assets/branding/og-identity.jpg';
 
 const clean = p => String(p || '').trim().replace(/^\//, '');
 
