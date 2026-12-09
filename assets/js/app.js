@@ -189,9 +189,23 @@ async function certifications(){
   CG?.outro?sec(null,h('p',{class:'mut small'},t(CG.outro))):null,dlg]}
 
 
-const pages={home,services,information,portfolio,articles,article,certifications,social,contact};
+async function marketingAlexandria(){
+ const m=(await get('marketing-alexandria'))?.[lang]||{};
+ const cards=a=>grid((a||[]).map(s=>h('article',{class:'card'},h('h3',{},s.t),h('p',{class:'mut'},s.d))));
+ const steps=a=>h('ol',{class:'tl'},(a||[]).map(s=>h('li',{},h('b',{},s.t),h('p',{},s.d))));
+ const faq=a=>grid((a||[]).map(q=>h('details',{class:'card'},h('summary',{},h('strong',{},q.q)),h('p',{class:'mut mt'},q.a))));
+ const wa='https://wa.me/201026531399?text='+encodeURIComponent(lang==='ar'?'مرحبًا، عايز أعرف أكتر عن التسويق الإلكتروني في الإسكندرية':'Hello, I would like to know more about digital marketing in Alexandria');
+ return[head(m.h1),sec(null,h('div',{},h('p',{class:'lead'},m.lead),h('div',{class:'two'},(m.intro||[]).map(x=>h('p',{class:'big'},x))),h('div',{class:'cta mt'},ext(wa,'btn p',m.ctaBtn),btn(path('services'),m.packagesBtn)))),
+  sec(m.servicesTitle,cards(m.services),'paper'),sec(m.processTitle,steps(m.process)),sec(m.localTitle,h('p',{class:'big'},m.local)),
+  sec(m.packagesTitle,h('div',{},h('p',{class:'big'},m.packages),h('div',{class:'cta mt'},btn(path('services'),m.packagesBtn),btn(path('articles'),ui('articles')))),'paper'),
+  sec(m.faqTitle,faq(m.faq))]}
+
+// Only pages with a client renderer live here. The rest keep the HTML prerendered at build
+// time (scripts/prerender.mjs), so render() must not wipe it for a page with no entry.
+const pages={home,information,portfolio,certifications,'marketing-alexandria':marketingAlexandria};
 async function render(){
  H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';const $=i=>D.getElementById(i);
+ if(!pages[PAGE])return;
  $('hdr').replaceChildren(header());
  try{$('main').replaceChildren(...(await pages[PAGE]()).filter(Boolean),...(PAGE==='contact'?[]:[cta()]))}catch{$('main').replaceChildren(empty(ui('loadErr')))}
  $('ftr').replaceChildren(footer())}
