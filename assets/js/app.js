@@ -35,8 +35,8 @@ const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
 const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},t(P.professionalName)),
  h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
  h('a',{id:'lt',class:'btn sm',href:otherLangPath(PAGE),hreflang:lang==='ar'?'en':'ar',lang:lang==='ar'?'en':'ar'},lang==='ar'?'English':'العربية'));
-const footer=()=>h('div',{class:'wrap foot'},logo(),h('div',{},h('strong',{},t(P.professionalName)),h('p',{class:'mut small'},t(P.bio.short)),h('p',{class:'mut small'},`© ${new Date().getFullYear()} ${t(P.name)}. ${ui('rights')}.`)),
- h('nav',{'aria-label':'Footer'},NAV.map(p=>h('a',{href:path(p)},ui(p)))),h('div',{},socials(),h('p',{class:'small'},h('a',{href:'mailto:'+P.contact.professional.email,dir:'ltr'},P.contact.professional.email))));
+const footer=()=>h('div',{class:'wrap foot'},logo(),h('div',{},h('strong',{},t(P.professionalName)),h('p',{class:'mut small'},t(P.bio.short)),h('p',{class:'mut small'},`© ${new Date().getFullYear()} ${t(P.name)}. ${ui('rights')}.`),h('p',{class:'small'},`${t(P.contact.address.line1)} · ${t(P.contact.address.line2)}`)),
+ h('nav',{'aria-label':'Footer'},[...NAV,'privacy'].map(p=>h('a',{href:path(p)},ui(p)))),h('div',{},socials(),h('p',{class:'small'},h('a',{href:'mailto:'+P.contact.professional.email,dir:'ltr'},P.contact.professional.email))));
 const cta=()=>sec(ui('ctaTitle'),h('div',{class:'cta'},btn(path('contact'),ui('contactCta'),1),btn(path('social'),ui('social'))),'center');
 const grid=a=>h('div',{class:'grid'},a);
 const svGrid=sv=>grid(sv.map(s=>h('article',{class:'card'},h('h3',{},t(s.title)),h('p',{class:'mut'},t(s.text)))));
