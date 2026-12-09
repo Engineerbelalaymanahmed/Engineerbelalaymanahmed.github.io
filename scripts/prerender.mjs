@@ -10,6 +10,7 @@ const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i18n.json'),
       SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'),
       TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json'),
+      MKT = J('data/marketing-alexandria.json'),
       CG = J('data/certificate-groups.json');
 const tl = (v, l) => v && typeof v === 'object' ? (v[l] ?? v.en ?? '') : (v ?? '');
 const ARTS = (() => { try { return J('data/articles.json'); } catch { return []; } })();
@@ -94,11 +95,28 @@ const pages = {
   ],
   services: () => [
     head(ui('services')),
+    sec(null, `<div class="cta"><a class="btn p" href="{R}marketing-alexandria/">${esc(lang === 'ar' ? 'تسويق إلكتروني في الإسكندرية' : 'Digital marketing in Alexandria')}</a></div>`),
     sec(null, svGrid()),
     sec(ui('packages'), `<div>${pkGroup('foundation', 'pkFndTitle', 'pkFndIntro', 'pkFndNote')}${pkGroup('operations', 'pkOpsTitle', 'pkOpsIntro', 'pkOpsNote')}<p class="small mut mt">${esc(ui('estNote'))}</p></div>`),
     sec(ui('termsTitle'), `<div class="two">${tmBlk('foundation')}${tmBlk('operations')}</div>`),
     sec(ui('articles'), `<p class="lead">${esc(ui('articlesIntro'))}</p><div class="cta"><a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>`)
   ],
+  'marketing-alexandria': () => {
+    const m = MKT[lang] || MKT.en;
+    const cards = a => `<div class="grid">${a.map(s => `<article class="card"><h3>${esc(s.t)}</h3><p class="mut">${esc(s.d)}</p></article>`).join('')}</div>`;
+    const steps = a => `<ol class="tl">${a.map(s => `<li><b>${esc(s.t)}</b><p>${esc(s.d)}</p></li>`).join('')}</ol>`;
+    const faq = a => `<div class="grid">${a.map(q => `<details class="card"><summary><strong>${esc(q.q)}</strong></summary><p class="mut mt">${esc(q.a)}</p></details>`).join('')}</div>`;
+    const wa = 'https://wa.me/201026531399?text=' + encodeURIComponent(lang === 'ar' ? 'مرحبًا، عايز أعرف أكتر عن التسويق الإلكتروني في الإسكندرية' : 'Hello, I would like to know more about digital marketing in Alexandria');
+    return [
+      head(m.h1),
+      sec(null, `<p class="lead">${esc(m.lead)}</p><div class="two">${m.intro.map(x => `<p class="big">${esc(x)}</p>`).join('')}</div><div class="cta mt"><a class="btn p" href="${esc(wa)}" target="_blank" rel="noopener noreferrer">${esc(m.ctaBtn)}</a><a class="btn" href="{R}services/">${esc(m.packagesBtn)}</a></div>`),
+      sec(m.servicesTitle, cards(m.services), 'paper'),
+      sec(m.processTitle, steps(m.process)),
+      sec(m.localTitle, `<p class="big">${esc(m.local)}</p>`),
+      sec(m.packagesTitle, `<p class="big">${esc(m.packages)}</p><div class="cta mt"><a class="btn" href="{R}services/">${esc(m.packagesBtn)}</a><a class="btn" href="{R}articles/">${esc(ui('articles'))}</a></div>`, 'paper'),
+      sec(m.faqTitle, faq(m.faq))
+    ];
+  },
   information: () => [
     head(ui('information')),
     sec(ui('about'), `<div class="two"><div class="portrait" style="max-width:300px;margin:auto"><img src="{R}assets/profile/profile-800.webp" alt="${esc(P.fullNameAr || t(P.professionalName))}" width="800" height="800" loading="eager"></div><div><p class="gold">${esc(P.fullNameAr || '')}</p><p class="big">${esc(t(P.bio.long))}</p><p class="mt"><strong>${esc(ui('birthdate'))}: </strong>${esc(t(P.birthDate))}</p><p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></div></div>`),
@@ -176,6 +194,16 @@ for (const L of ['en', 'ar']) {
       counterpart: `${DIRS[other(L)]}${p === 'home' ? '' : `${p}/`}`
     });
   }
+}
+// The Alexandria landing page is not in the main nav, but it is generated and prerendered
+// like every other page: /marketing-alexandria/ and /ar/marketing-alexandria/.
+for (const L of ['en', 'ar']) {
+  const dir = `${DIRS[L]}marketing-alexandria/`, up = dir.split('/').filter(Boolean).length;
+  pageTargets.push({
+    page: 'marketing-alexandria', lang: L, slug: null, file: `${dir}index.html`,
+    root: up ? '../'.repeat(up) : './',
+    counterpart: `${DIRS[other(L)]}marketing-alexandria/`
+  });
 }
 // One target per article and per language it exists in: /articles/<slug>/ and /ar/articles/<slug>/.
 for (const a of ARTS.filter(x => x?.slug)) {
