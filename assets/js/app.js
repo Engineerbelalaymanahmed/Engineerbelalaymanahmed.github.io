@@ -190,7 +190,7 @@ async function certifications(){
 
 
 async function marketingAlexandria(){
- const m=(await get('marketing-alexandria'))?.[lang]||{};
+ const m=(await get('marketing-alexandria-page'))?.[lang]||{};
  const cards=a=>grid((a||[]).map(s=>h('article',{class:'card'},h('h3',{},s.t),h('p',{class:'mut'},s.d))));
  const steps=a=>h('ol',{class:'tl'},(a||[]).map(s=>h('li',{},h('b',{},s.t),h('p',{},s.d))));
  const faq=a=>grid((a||[]).map(q=>h('details',{class:'card'},h('summary',{},h('strong',{},q.q)),h('p',{class:'mut mt'},q.a))));
