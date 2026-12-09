@@ -10,7 +10,7 @@ const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i18n.json'),
       SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'),
       TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json'),
-      MKT = J('data/marketing-alexandria.json'),
+      MKT = J('data/marketing-alexandria-page.json'),
       CG = J('data/certificate-groups.json');
 const tl = (v, l) => v && typeof v === 'object' ? (v[l] ?? v.en ?? '') : (v ?? '');
 const ARTS = (() => { try { return J('data/articles.json'); } catch { return []; } })();
