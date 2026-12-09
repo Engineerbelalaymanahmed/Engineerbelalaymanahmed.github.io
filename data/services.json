@@ -1,5 +1,38 @@
 [
  {
+  "id": "seo",
+  "title": {
+   "en": "SEO: Search Engine Optimization",
+   "ar": "SEO: تحسين محركات البحث"
+  },
+  "text": {
+   "en": "Site structure, content and technical signals that help your business appear in Google results for the searches your clients make.",
+   "ar": "هيكل الموقع والمحتوى والإشارات التقنية اللي تساعد نشاطك يظهر في نتائج جوجل لما العملاء يدوّروا عليه."
+  }
+ },
+ {
+  "id": "aeo",
+  "title": {
+   "en": "AEO: Answer Engine Optimization",
+   "ar": "AEO: تحسين الظهور في محركات الإجابة"
+  },
+  "text": {
+   "en": "Clear, structured answers to the questions your clients ask, so search engines can show your content as a direct answer.",
+   "ar": "إجابات واضحة ومنظمة على أسئلة عملائك، عشان محركات البحث تعرض محتواك كإجابة مباشرة."
+  }
+ },
+ {
+  "id": "geo",
+  "title": {
+   "en": "GEO: Generative Engine Optimization",
+   "ar": "GEO: تحسين الظهور في محركات الذكاء الاصطناعي التوليدي"
+  },
+  "text": {
+   "en": "Consistent, well-sourced information about your brand, so AI assistants can find it and mention it accurately in their answers.",
+   "ar": "معلومات ثابتة وموثقة عن علامتك، عشان أدوات الذكاء الاصطناعي تلاقيها وتذكرها بدقة في إجاباتها."
+  }
+ },
+ {
   "id": "marketing",
   "title": {
    "en": "Digital Marketing",
