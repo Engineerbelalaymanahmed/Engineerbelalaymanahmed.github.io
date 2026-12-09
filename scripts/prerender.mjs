@@ -11,6 +11,7 @@ const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i
       SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'),
       TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json'),
       MKT = J('data/marketing-alexandria-page.json'),
+      PRIV = J('data/privacy-page.json'),
       CG = J('data/certificate-groups.json');
 const tl = (v, l) => v && typeof v === 'object' ? (v[l] ?? v.en ?? '') : (v ?? '');
 const ARTS = (() => { try { return J('data/articles.json'); } catch { return []; } })();
@@ -51,7 +52,7 @@ const logoHtml = () => `<div class="plate"><img src="{R}assets/branding/logo-900
 const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}">${esc(t(P.professionalName))}</a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
 
-const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc(t(P.professionalName))}</strong><p class="mut small">${esc(t(P.bio.short))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name))}. ${esc(ui('rights'))}.</p></div><nav aria-label="Footer">${NAV.map(p =>
+const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc(t(P.professionalName))}</strong><p class="mut small">${esc(t(P.bio.short))}</p><p class="small">${esc(tl(P.contact.address.line1, lang))} · ${esc(tl(P.contact.address.line2, lang))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name))}. ${esc(ui('rights'))}.</p></div><nav aria-label="Footer">${[...NAV, 'privacy'].map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}">${esc(ui(p))}</a>`).join('')}</nav><div>${socialsHtml()}<p class="small"><a href="mailto:${esc(P.contact.professional.email)}" dir="ltr">${esc(P.contact.professional.email)}</a></p></div></div>`;
 
 const sec = (title, body, cls = '') => `<section class="sec rv in${cls ? ' ' + cls : ''}"><div class="wrap">${title ? `<h2>${esc(title)}</h2>` : ''}${body}</div></section>`;
@@ -117,6 +118,14 @@ const pages = {
       sec(m.faqTitle, faq(m.faq))
     ];
   },
+  privacy: () => {
+    const p = PRIV[lang] || PRIV.en;
+    return [
+      head(p.title),
+      sec(null, `<p class="lead">${esc(p.intro)}</p><p class="mut small">${esc(p.updated)}</p>`),
+      sec(null, p.sections.map(x => `<div class="card"><h3>${esc(x.t)}</h3><p class="mut">${esc(x.d)}</p></div>`).join(''))
+    ];
+  },
   information: () => [
     head(ui('information')),
     sec(ui('about'), `<div class="two"><div class="portrait" style="max-width:300px;margin:auto"><img src="{R}assets/profile/profile-800.webp" alt="${esc(P.fullNameAr || t(P.professionalName))}" width="800" height="800" loading="eager"></div><div><p class="gold">${esc(P.fullNameAr || '')}</p><p class="big">${esc(t(P.bio.long))}</p><p class="mt"><strong>${esc(ui('birthdate'))}: </strong>${esc(t(P.birthDate))}</p><p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></div></div>`),
@@ -177,6 +186,7 @@ const pages = {
     return [
       head(ui('contact')),
       sec(null, `<div class="two"><div class="card pro"><h2 class="h3">${esc(ui('professional'))}</h2><ul class="rows">${row('email', c.professional.email, 'mailto:' + c.professional.email)}${row('phone', c.professional.phone, 'tel:' + c.professional.whatsapp.replace(/\s/g, ''))}${row('whatsapp', c.professional.whatsapp, c.professional.whatsappUrl)}${c.professional.telegram ? row('telegram', c.professional.telegram, 'https://t.me/' + c.professional.telegram.slice(1)) : ''}</ul></div>${c.payment ? `<div class="card pay"><h2 class="h3">${esc(ui('paymentMethods'))}</h2><ul class="rows">${c.payment.vodafoneCash ? pRow('vodafoneCash', c.payment.vodafoneCash) : ''}${c.payment.instapay ? pRow('instapay', c.payment.instapay) : ''}</ul></div>` : ''}</div>`),
+      c.address ? sec(ui('addressTitle'), `<div class="card"><p><strong>${esc(tl(c.address.venue, lang))}</strong></p><p>${esc(tl(c.address.line1, lang))}<br>${esc(tl(c.address.line2, lang))}</p><p class="mut small">${esc(tl(c.address.note, lang))}</p><p class="mt"><a class="btn" href="${esc(c.mapsUrl)}" target="_blank" rel="noopener noreferrer">${esc(ui('openMap'))}</a></p><iframe src="https://maps.google.com/maps?q=The+Circle+Roushdy+15+Syria+Street+Alexandria&z=16&output=embed" width="100%" height="320" style="border:0;border-radius:12px" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${esc(ui('addressTitle'))}"></iframe></div>`) : '',
       sec(ui('social'), `<div>${socialsHtml()}<p class="mt"><a class="btn" href="{R}social/">${esc(ui('social'))}</a></p></div>`)
     ];
   }
@@ -203,6 +213,15 @@ for (const L of ['en', 'ar']) {
     page: 'marketing-alexandria', lang: L, slug: null, file: `${dir}index.html`,
     root: up ? '../'.repeat(up) : './',
     counterpart: `${DIRS[other(L)]}marketing-alexandria/`
+  });
+}
+// The privacy policy is a plain page outside the nav, generated like the others.
+for (const L of ['en', 'ar']) {
+  const dir = `${DIRS[L]}privacy/`, up = dir.split('/').filter(Boolean).length;
+  pageTargets.push({
+    page: 'privacy', lang: L, slug: null, file: `${dir}index.html`,
+    root: up ? '../'.repeat(up) : './',
+    counterpart: `${DIRS[other(L)]}privacy/`
   });
 }
 // One target per article and per language it exists in: /articles/<slug>/ and /ar/articles/<slug>/.
