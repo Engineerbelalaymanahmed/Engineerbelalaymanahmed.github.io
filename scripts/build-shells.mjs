@@ -8,7 +8,7 @@
 import {readFileSync, writeFileSync, mkdirSync} from 'fs';
 import {SITE} from './site.mjs';
 
-const PAGES = ['home', 'services', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact'];
+const PAGES = ['home', 'services', 'marketing-alexandria', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact'];
 const LANGS = ['en', 'ar'];
 const HTML_LANG = {en: 'en', ar: 'ar'}, OG_LOCALE = {en: 'en_US', ar: 'ar_AR'};
 const SKIP = {en: 'Skip to content', ar: 'تخطَّ إلى المحتوى'};
