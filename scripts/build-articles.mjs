@@ -130,13 +130,23 @@ for (const a of live) {
   // Arabic headlines are long; a short brand suffix keeps the title inside the SERP width.
   const langs = Object.keys(a.langs), primary = langs.includes('en') ? 'en' : 'ar';
   const pathOf = L => `${L === 'ar' ? 'ar/' : ''}articles/${a.slug}/`;
+  // hreflang only ever points at URLs that really hold that language. An article with one
+  // language gets a single self-referencing pair; the duplicate URL (which canonicalises
+  // here) carries none, so the two signals cannot contradict each other.
+  const altFor = () => {
+    const have = ['en', 'ar'].filter(L => a.langs[L]);
+    if (have.length > 1) return altLinks(pathOf('en'), pathOf('ar'));
+    return have.length
+      ? `<link rel="alternate" hreflang="${have[0]}" href="${SITE}${pathOf(have[0])}">\n<link rel="alternate" hreflang="x-default" href="${SITE}${pathOf(have[0])}">`
+      : '';
+  };
   // Both language URLs always exist so no link on the site can 404. When an article has
   // only one language, the other URL shows that language's text and its canonical points
   // at the URL that really holds the article, so Google sees one page, not two.
   for (const L of ['en', 'ar']) {
     const x = a.langs[L] || a.langs[primary],
           canonical = a.langs[L] ? pathOf(L) : pathOf(primary),
-          alt = altLinks(pathOf('en'), pathOf('ar')),
+          alt = a.langs[L] ? altFor() : '',
           dir = `${L === 'ar' ? 'ar/' : ''}articles/${a.slug}`,
           // Depth-derived, so /ar/articles/<slug>/ reaches assets three levels up, not two.
           root = '../'.repeat(dir.split('/').filter(Boolean).length);
@@ -165,14 +175,22 @@ for (const a of live) {
 const sm = readFileSync('sitemap.xml', 'utf8');
 const have = new Set([...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]));
 const xl = (hreflang, href) => `<xhtml:link rel="alternate" hreflang="${hreflang}" href="${href}"/>`;
-const pair = (enLoc, arLoc, lastmod) => {
-  const links = `${xl('en', enLoc)}${xl('ar', arLoc)}${xl('x-default', enLoc)}`;
-  return [{loc: enLoc, lastmod, links}, {loc: arLoc, lastmod, links}];
+const pairFor = (a, lastmod) => {
+  const have = ['en', 'ar'].filter(L => a.langs[L]),
+        loc = L => `${SITE}${L === 'ar' ? 'ar/' : ''}articles/${a.slug}/`;
+  if (have.length > 1) {
+    const links = `${xl('en', loc('en'))}${xl('ar', loc('ar'))}${xl('x-default', loc('en'))}`;
+    return [{loc: loc('en'), lastmod, links}, {loc: loc('ar'), lastmod, links}];
+  }
+  // One language: only the URL that really holds it belongs in the sitemap; the duplicate
+  // URL canonicalises to it and must not be advertised as an alternate.
+  const only = have[0] || 'en', links = `${xl(only, loc(only))}${xl('x-default', loc(only))}`;
+  return [{loc: loc(only), lastmod, links}];
 };
 const listLinks = `${xl('en', `${SITE}articles/`)}${xl('ar', `${SITE}ar/articles/`)}${xl('x-default', `${SITE}articles/`)}`;
 const add = [{loc: `${SITE}articles/`, lastmod: '', links: listLinks},
   {loc: `${SITE}ar/articles/`, lastmod: '', links: listLinks},
-  ...live.flatMap(a => pair(`${SITE}articles/${a.slug}/`, `${SITE}ar/articles/${a.slug}/`, a.date))]
+  ...live.flatMap(a => pairFor(a, a.date))]
   .filter(r => !have.has(r.loc))
   .map(r => `<url><loc>${r.loc}</loc>${r.lastmod ? `<lastmod>${r.lastmod}</lastmod>` : ''}${r.links || ''}</url>`).join('\n');
 if (add) writeFileSync('sitemap.xml', sm.replace('</urlset>', `${add}\n</urlset>`));
