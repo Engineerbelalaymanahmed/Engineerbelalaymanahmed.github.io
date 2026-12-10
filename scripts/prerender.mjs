@@ -5,6 +5,7 @@
 import {readFileSync, writeFileSync} from 'fs';
 import {mdToHtml, stripFm} from '../assets/js/md.mjs';
 import {SITE, abs} from './site.mjs';
+import {socPath} from '../assets/js/soc-icons.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i18n.json'),
@@ -46,8 +47,10 @@ const mdIntro = s => {
 const num = n => Number(n).toLocaleString('en-US');
 const NAV = ['home', 'services', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact'];
 
+// Real brand mark per platform, drawn inline so it inherits the card colour.
+const socSvg = (platform, cls = 'soc-ico') => { const d = socPath(platform); return d ? `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${d}"/></svg>` : ''; };
 const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
-  `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul>`;
+  `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono soc-round" aria-hidden="true">${socSvg(s.platform)}</span></a></li>`).join('')}</ul>`;
 const logoHtml = (eager) => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="${eager?'eager':'lazy'}" decoding="${eager?'sync':'async'}"${eager?' fetchpriority="high"':''}></div>`;
 
 const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}"><img src="{R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(t(P.professionalName))}</span></a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
@@ -266,7 +269,7 @@ const pages = {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
     S.forEach(s => (g[s.type === 'personal' ? 'Personal' : s.category] ??= []).push(s));
     return [head(ui('social')), ...[...order, ...Object.keys(g).filter(k => !order.includes(k))].filter(k => g[k]).map(k =>
-      sec(ui(k.toLowerCase()), `<div class="grid">${g[k].map(s => `<a class="card soc-card" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="mono" aria-hidden="true">${esc(s.icon)}</span><strong>${esc(s.platform)}</strong><span class="mut" dir="ltr">${esc(s.username)}</span>${s.description ? `<span class="small">${esc(t(s.description))}</span>` : ''}</a>`).join('')}</div>`, k === 'Personal' ? 'paper' : ''))];
+      sec(ui(k.toLowerCase()), `<div class="grid">${g[k].map(s => `<a class="card soc-card" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="soc-badge" aria-hidden="true">${socSvg(s.platform)}</span><span class="soc-txt"><strong>${esc(s.platform)}</strong><span class="mut" dir="ltr">${esc(s.username)}</span>${s.description ? `<span class="small">${esc(t(s.description))}</span>` : ''}</span><span class="soc-go" aria-hidden="true">&#8599;</span></a>`).join('')}</div>`, k === 'Personal' ? 'paper' : ''))];
   },
   contact: () => {
     const c = P.contact, row = (l, v, href) => `<li class="row"><span class="lab">${esc(ui(l))}</span><a href="${href}" dir="ltr">${esc(v)}</a></li>`,

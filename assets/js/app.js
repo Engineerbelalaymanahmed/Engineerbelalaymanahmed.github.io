@@ -1,4 +1,5 @@
 import {mdToHtml,stripFm} from './md.mjs';
+import {socPath} from './soc-icons.mjs';
 const D=document,H=D.documentElement,R=H.dataset.root,PAGE=H.dataset.page;
 const DEV=['localhost','127.0.0.1'].includes(location.hostname)&&location.search.includes('sample');
 const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.setItem(k,v)}catch{return null}};
@@ -27,7 +28,8 @@ const empty=m=>h('p',{class:'empty'},m);
 const btn=(href,txt,p)=>h('a',{class:'btn'+(p?' p':''),href},txt);
 const chips=a=>h('ul',{class:'tags'},a.map(x=>h('li',{class:'tag'},t(x))));
 const logo=(eager)=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',eager?{width:900,height:600,loading:'eager',decoding:'sync',fetchpriority:'high'}:{width:900,height:600}));
-const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono','aria-hidden':'true'},s.icon)))));
+const socIco=(platform,cls='soc-ico')=>{const d=socPath(platform);return d?h('svg',{class:cls,viewBox:'0 0 24 24','aria-hidden':'true',focusable:'false'},h('path',{d})):h('span',{class:cls});};
+const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono soc-round','aria-hidden':'true'},socIco(s.platform))))));
 const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'btn sm','aria-label':`${base} ${label}`,onclick:async()=>{try{await navigator.clipboard.writeText(txt);b.textContent=ui('copied');D.getElementById('st').textContent=ui('copied')}catch{b.textContent='!'}setTimeout(()=>{b.textContent=base;D.getElementById('st').textContent=''},1600)}},base);return b};
 const NAV=['home','services','information','portfolio','articles','certifications','social','contact'];
 const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateString(l==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch{return d}};
