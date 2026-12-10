@@ -45,6 +45,7 @@ for (const page of PAGES) {
       .replaceAll('{{SKIP}}', SKIP[lang])
       .replaceAll('{{JSMSG}}', JSMSG[lang])
       .replaceAll('{{NAVLABEL}}', LABEL[lang])
+      .replaceAll('{{PRELOAD}}', page === 'home' ? `<link rel="preload" as="image" imagesrcset="${rootOf(rel)}assets/profile/profile-400.webp 400w, ${rootOf(rel)}assets/profile/profile-640.webp 640w, ${rootOf(rel)}assets/profile/profile-800.webp 800w" imagesizes="(max-width: 760px) 270px, (max-width: 820px) 300px, (max-width: 1200px) 40vw, 470px" fetchpriority="high">` : ['information', 'certifications'].includes(page) ? `<link rel="preload" as="image" href="${rootOf(rel)}assets/profile/profile-800.webp" fetchpriority="high">` : '')
       .replaceAll('{{ROOT}}', rootOf(rel))
       .replaceAll('{{PAGE}}', page)
       .replaceAll('{{TITLE}}', esc(c.title))

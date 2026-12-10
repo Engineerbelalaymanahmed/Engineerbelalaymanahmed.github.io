@@ -83,7 +83,8 @@ const shell = (dir, root, page, title, desc, path, lang = 'en', alt = '') => {
     .replaceAll('{{LANG}}', lang).replaceAll('{{DIR}}', lang === 'ar' ? 'rtl' : 'ltr')
     .replaceAll('{{OGLOCALE}}', OG_LOCALE[lang]).replaceAll('{{SKIP}}', SKIP[lang])
     .replaceAll('{{JSMSG}}', JSMSG[lang]).replaceAll('{{NAVLABEL}}', NAVLABEL[lang])
-    .replaceAll('{{ROOT}}', root).replaceAll('{{PAGE}}', page)
+    .replaceAll('{{PRELOAD}}', '')
+      .replaceAll('{{ROOT}}', root).replaceAll('{{PAGE}}', page)
     .replaceAll('{{TITLE}}', esc(title)).replaceAll('{{DESC}}', esc(desc))
     .replaceAll('{{SITE}}', SITE).replaceAll('{{PATH}}', path).replaceAll('{{ALT}}', alt));
 };

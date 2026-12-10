@@ -64,10 +64,10 @@ const WORKGROUPS=[
 const railCard=p=>{
  const link=p.links&&p.links.length?{href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'}:{href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`};
  return h('a',{class:'rail-card',...link},
-  h('div',{class:'rail-media'},p.thumbnail?img(p.thumbnail,t(p.title),{class:'sq'}):h('div',{class:'work-tile'},h('span',{},t(p.title)))),
+  h('div',{class:'rail-media'},p.thumbnail?img(p.thumbnail.replace(/\.webp$/, '-rail.webp'),t(p.title),{class:'sq',width:156,height:156}):h('div',{class:'work-tile'},h('span',{},t(p.title)))),
   h('h3',{},t(p.title)),h('p',{class:'mut small'},t(p.shortDescription)))};
 const rail=chans=>chans.length?h('section',{class:'rail-sec','data-rail':'',id:'channels'},
- h('div',{class:'rail-sticky'},h('div',{class:'wrap rail-head'},h('h2',{'data-scramble':''},ui('railTitle')),h('p',{class:'mut small'},ui('railLead'))),
+ h('div',{class:'rail-sticky'},h('div',{class:'wrap rail-head'},h('h2',{'data-scramble':''},ui('railTitle')),h('p',{class:'mut small'},ui('railLead')),h('a',{class:'rail-jump',href:'#work-explorer'},ui('workJump'),h('span',{'aria-hidden':'true'},' ↓'))),
   h('div',{class:'rail-track'},chans.map(railCard)))):null;
 
 const toolSection=()=>sec(ui('toolTitle'),h('div',{class:'tool-wrap'},h('p',{class:'lead'},ui('toolLead')),
@@ -82,7 +82,7 @@ function dashboard(projects,st){
  const dlg=h('dialog',{class:'drawer',id:'pdlg','aria-labelledby':'drawer-title'});
  const open=p=>{dlg.replaceChildren(h('div',{class:'drawer-in'},
    h('button',{class:'btn sm drawer-x',type:'button',onclick:()=>dlg.close()},ui('close')),h('h2',{id:'drawer-title'},t(p.title)),detail(p)));dlg.showModal()};
- const stats=st?h('div',{class:'dash'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
+ const stats=st?h('div',{class:'dash',id:'work-explorer'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
   h('div',{class:'stat'},h('b',{class:'count','data-count':st[k]},Number(st[k]).toLocaleString('en-US')),h('span',{},ui(l))))):null;
  const state={q:'',group:'all',sort:'featured'};
  const count=h('p',{class:'dash-count','aria-live':'polite'});
@@ -124,7 +124,7 @@ async function home(){
  rail(chans),
  dashboard(pr||[],st),
  toolSection(),
- sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo(1))),
+ sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo())),
  sec(ui('do'),svGrid(sv||[])),
  sec(ui('learn'),skGrid(sk||[])),
  sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(rootPath('press'),ui('press')),btn(path('social'),ui('social')))))]}
@@ -295,9 +295,6 @@ async function marketingAlexandria(){
 const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 function initMotion(){
  const num=n=>n.toLocaleString('en-US');
- // First images in the main column load eagerly: they are on screen at once, and a lazy
- // logo that arrives late leaves an empty disc where a brand mark should be.
-
  D.querySelectorAll('.rv:not(.in)').forEach((e,i)=>{e.style.setProperty('--d',(i%5)*70+'ms');io?io.observe(e):e.classList.add('in')});
  const cs=D.querySelectorAll('[data-count]');
  if(cs.length){
@@ -328,12 +325,19 @@ function initMotion(){
  if(hero&&!RM()){let r=0;const up=()=>{const b=hero.getBoundingClientRect();
    hero.style.setProperty('--sp',Math.max(0,Math.min(1,-b.top/Math.max(1,b.height))).toFixed(3));r=0};
   addEventListener('scroll',()=>{if(!r)r=requestAnimationFrame(up)},{passive:true});up()}
- const pg=D.createElement('div');pg.className='prog';pg.setAttribute('aria-hidden','true');D.body.append(pg);
- const pup=()=>{const m=D.documentElement.scrollHeight-innerHeight;
-  pg.style.setProperty('--pg',String(m>0?Math.min(1,Math.max(0,scrollY/m)):0))};
- addEventListener('scroll',pup,{passive:true});addEventListener('resize',pup);pup();
+ if(!RM()){const pg=D.createElement('div');pg.className='prog';pg.setAttribute('aria-hidden','true');D.body.append(pg);
+  let frame=0;const pup=()=>{frame=0;const m=H.scrollHeight-innerHeight;pg.style.setProperty('--pg',String(m>0?Math.min(1,Math.max(0,scrollY/m)):0))};
+  const plan=()=>{if(!frame)frame=requestAnimationFrame(pup)};
+  addEventListener('scroll',plan,{passive:true});addEventListener('resize',plan,{passive:true});plan();}
  const cvs=D.querySelector('.hero-canvas');
- if(cvs)import('./hero-scene.js').then(m=>m.initHeroScene(cvs)).catch(()=>{});
+ if(cvs){
+  const scene=()=>import('./hero-scene.js').then(m=>m.initHeroScene(cvs)).catch(()=>{});
+  if(matchMedia('(max-width: 760px)').matches){
+   const launch=()=>{if('requestIdleCallback'in window)requestIdleCallback(scene,{timeout:1200});else setTimeout(scene,160)};
+   const portrait=hero.querySelector('.portrait img');
+   if(portrait?.decode)portrait.decode().catch(()=>{}).then(launch);else launch();
+  }else scene();
+ }
  const mount=D.querySelector('[data-tool]');
  if(mount)import('./security-tool.js').then(m=>m.initSecurityTool(mount,{
   label:ui('toolLab'),placeholder:ui('toolPlaceholder'),show:ui('toolShow'),hide:ui('toolHide'),
@@ -349,10 +353,10 @@ function initMotion(){
 // returning visit, and removed from the DOM when it finishes so nothing stays on top.
 function intro(){
  let seen=false;try{seen=sessionStorage.getItem('ebaa-intro')==='1'}catch{}
- if(seen||RM())return;
+ if(seen||RM()||!matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)').matches)return;
  try{sessionStorage.setItem('ebaa-intro','1')}catch{}
  const el=D.createElement('div');el.className='intro';el.setAttribute('aria-hidden','true');
- el.append(h('div',{class:'intro-mark'},img('assets/branding/logo-900.webp','',{width:900,height:600,loading:'eager'}),h('i')));
+ el.append(h('div',{class:'intro-mark'},img('assets/branding/crown.webp','',{width:100,height:68,loading:'eager'}),h('i')));
  D.body.append(el);
  requestAnimationFrame(()=>el.classList.add('go'));
  setTimeout(()=>el.remove(),1500);
@@ -463,8 +467,8 @@ async function render(){
  const hero=PAGE==='home'&&main.querySelector(':scope > .hero');
  if(hero){
   hero.prepend(...parts[0].querySelectorAll('.hero-canvas,.grain'));
-  [...main.children].filter(el=>el!==hero).forEach(el=>el.remove());
-  main.append(...parts.slice(1),cta());
+  const replacement=new Map([['.rail-sec',parts[1]],['.work-explorer',parts[2]],['.local-tool',parts[3]]]);
+  for(const [selector,part] of replacement){const current=main.querySelector(selector);if(current&&part)current.replaceWith(part);else if(part)main.append(part);}
  }else{
   $('hdr').replaceChildren(header());main.replaceChildren(...parts,cta());$('ftr').replaceChildren(footer());
  }}
@@ -473,5 +477,4 @@ async function render(){
  site=await fetch(R+'data/site.json').then(r=>r.json());api=site.apiBase;
  [P,S,I]=await Promise.all(['profile','social-links','i18n'].map(n=>get(n)));S??=[];if(!P)throw 0;
  if(!site.languages.includes(lang))lang=site.defaultLang;await render();initMotion();
- if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let r=0;addEventListener('pointermove',e=>{if(r)return;r=requestAnimationFrame(()=>{H.style.setProperty('--mx',e.clientX+'px');H.style.setProperty('--my',e.clientY+'px');r=0})},{passive:true})}
 }catch{/* Keep the prerendered page if enhancement fails. */}})();

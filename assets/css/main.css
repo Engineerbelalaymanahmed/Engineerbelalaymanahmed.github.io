@@ -90,8 +90,8 @@ footer{border-top:1px solid var(--line);padding:48px 0;margin-top:0}.foot{displa
 .sec:has(.pk) .grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 
 /* Arabic typography (proposed: Cairo variable, SIL OFL 1.1, self-hosted) */
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:swap;src:url('../fonts/Cairo-arabic.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:swap;src:url('../fonts/Cairo-latin.woff2') format('woff2')}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;src:url('../fonts/Cairo-arabic.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;src:url('../fonts/Cairo-latin.woff2') format('woff2')}
 html[lang=ar] body{font-family:'Cairo',system-ui,Tahoma,sans-serif}
 html[lang=ar] h1{line-height:1.35;letter-spacing:0}
 html[lang=ar] .lead,html[lang=ar] .big{line-height:1.9}
@@ -460,3 +460,14 @@ h2[data-scramble]{position:relative}h2.scrambling>span:first-child{opacity:0}.sc
 .drawer{margin:0 0 0 auto;inset:0 0 0 auto;height:100dvh;max-height:none;width:min(760px,100vw);max-width:100%;border-radius:0}.drawer[open]{animation:drawer-open .24s var(--ease-out)}[dir=rtl] .drawer{margin:0 auto 0 0;inset:0 auto 0 0}@keyframes drawer-open{from{opacity:0;translate:0 12px}}
 @media(max-width:760px){.bar{row-gap:0;padding-block:4px}.bar .brand{flex:1;min-width:0;margin:0;line-height:1.2;font-size:.84rem}.bar .brand img{width:32px}.bar #lt{flex:none;padding-inline:10px}.bar>nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;gap:4px}.bar>nav a{padding-block:10px;padding-inline:8px}.hero{padding-block:36px}.hero .wrap{gap:20px}.hero .portrait{order:0;width:min(100%,270px)}.hero h1{font-size:clamp(1.92rem,8vw,2.5rem)}.hero .lead{margin-bottom:20px}.hero .cta{margin-bottom:14px}}
 @media(max-width:355px){.dash{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.rail-track{grid-template-columns:1fr}}
+/* Focus the first screen on the title and reserve movement for transitions. */
+[data-page=home] .hero .wrap>div:first-child{min-width:0}
+[data-page=home] .hero .gold{max-width:56ch;font-size:clamp(.82rem,1.25vw,.94rem)}
+[data-page=home] .hero .portrait img{border-color:#6f5730;box-shadow:0 16px 42px #08070666}
+.rail-head{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px}
+.rail-head h2{grid-column:1;margin-bottom:8px}.rail-head p{grid-column:1}.rail-jump{grid-area:1/2/3/3;color:var(--gold2);text-underline-offset:4px;padding-block:10px;font-size:.88rem}
+#work-explorer{scroll-margin-block-start:clamp(110px,16vh,160px)}
+.work-explorer .dash .stat b{color:var(--gold2)}
+.dash-tools{padding:12px;border:1px solid var(--line);border-radius:var(--r-lg);background:#151514}
+.work-foot .work-link{padding:7px 0}.work-more{min-height:44px;color:var(--fg)}
+@media(max-width:760px){.rail-head{display:block}.rail-jump{display:inline-block}.hero .portrait{max-width:270px}.hero .wrap .gold{line-height:1.5}}

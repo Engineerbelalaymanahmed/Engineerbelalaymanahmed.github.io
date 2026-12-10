@@ -154,7 +154,8 @@
     "hCommon": "This is a well-known password.",
     "hRepeat": "Repeated characters make it easier.",
     "hSeq": "It follows a keyboard or number sequence.",
-    "hShort": "Short passwords fall fast."
+    "hShort": "Short passwords fall fast.",
+    "workJump": "Jump to work explorer"
   },
   "ar": {
     "home": "الرئيسية",
@@ -311,6 +312,7 @@
     "hCommon": "دي كلمة سر معروفة ومتكررة.",
     "hRepeat": "تكرار الحروف بيسهّل التخمين.",
     "hSeq": "فيها تسلسل لوحة مفاتيح أو أرقام.",
-    "hShort": "الكلمات القصيرة بتتكسر بسرعة."
+    "hShort": "الكلمات القصيرة بتتكسر بسرعة.",
+    "workJump": "انتقل لاستكشاف الأعمال"
   }
 }

@@ -102,17 +102,17 @@ const railHtml = () => {
   const card = p => {
     const href = p.links && p.links.length ? esc(p.links[0].url) : `{R}portfolio/?p=${encodeURIComponent(p.slug)}`;
     const attrs = p.links && p.links.length ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return `<a class="rail-card" href="${href}"${attrs}><div class="rail-media">${p.thumbnail ? `<img class="sq" src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : `<span>${esc(t(p.title))}</span>`}</div><h3>${esc(t(p.title))}</h3><p class="mut small">${esc(t(p.shortDescription))}</p></a>`;
+    return `<a class="rail-card" href="${href}"${attrs}><div class="rail-media">${p.thumbnail ? `<img class="sq" src="{R}${esc(p.thumbnail.replace(/\.webp$/, '-rail.webp'))}" width="156" height="156" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : `<span>${esc(t(p.title))}</span>`}</div><h3>${esc(t(p.title))}</h3><p class="mut small">${esc(t(p.shortDescription))}</p></a>`;
   };
-  return `<section class="rail-sec" data-rail id="channels"><div class="rail-sticky"><div class="wrap rail-head"><h2 data-scramble>${esc(ui('railTitle'))}</h2><p class="mut small">${esc(ui('railLead'))}</p></div><div class="rail-track">${ch.map(card).join('')}</div></div></section>`;
+  return `<section class="rail-sec" data-rail id="channels"><div class="rail-sticky"><div class="wrap rail-head"><h2 data-scramble>${esc(ui('railTitle'))}</h2><p class="mut small">${esc(ui('railLead'))}</p><a class="rail-jump" href="#work-explorer">${esc(ui('workJump'))} <span aria-hidden="true">↓</span></a></div><div class="rail-track">${ch.map(card).join('')}</div></div></section>`;
 };
-const toolHtml = () => sec(ui('toolTitle'), `<div class="tool-wrap"><p class="lead">${esc(ui('toolLead'))}</p><div class="tool-mount" data-tool><p class="small mut">${esc(ui('toolNote'))}</p></div></div>`);
+const toolHtml = () => sec(ui('toolTitle'), `<div class="tool-wrap"><p class="lead">${esc(ui('toolLead'))}</p><div class="tool-mount" data-tool><p class="small mut">${esc(ui('toolNote'))}</p></div></div>`, 'local-tool');
 const STATROWS = [['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 const dashHtml = () => {
   if (!ST) return '';
   const groups = WG.map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length);
   if (!groups.length) return '';
-  const stats = `<div class="dash">${STATROWS.filter(([k]) => ST[k] != null).map(([k, l]) =>
+  const stats = `<div class="dash" id="work-explorer">${STATROWS.filter(([k]) => ST[k] != null).map(([k, l]) =>
     `<div class="stat"><b class="count" data-count="${ST[k]}">${num(ST[k])}</b><span>${esc(ui(l))}</span></div>`).join('')}</div>`;
   const cards = groups.map(g => `<div class="grid work-grid">${g.items.map(p => {
     const media = p.thumbnail
@@ -124,16 +124,16 @@ const dashHtml = () => {
       : p.type === 'project' ? `<a class="work-link" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${esc(ui('overview'))}</a>` : '';
     return `<article class="card work">${media}${body}<div class="work-foot">${link}</div></article>`;
   }).join('')}</div>`).join('');
-  return sec(ui('dashTitle'), `<p class="lead">${esc(ui('dashLead'))}</p>${stats}${cards}<p class="small mut mt">${esc(ui('dashNote'))}</p><p class="mt"><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></p>`);
+  return sec(ui('dashTitle'), `<p class="lead">${esc(ui('dashLead'))}</p>${stats}${cards}<p class="small mut mt">${esc(ui('dashNote'))}</p><p class="mt"><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></p>`, 'work-explorer');
 };
 
 const pages = {
   home: () => [
-    `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
+    `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high" srcset="{R}assets/profile/profile-400.webp 400w, {R}assets/profile/profile-640.webp 640w, {R}assets/profile/profile-800.webp 800w" sizes="(max-width: 760px) 270px, (max-width: 820px) 300px, (max-width: 1200px) 40vw, 470px">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
     railHtml(),
     dashHtml(),
     toolHtml(),
-    sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml(1)}</div>`),
+    sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml()}</div>`),
     sec(ui('do'), svGrid()),
     sec(ui('learn'), skGrid()),
     sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
