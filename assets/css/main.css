@@ -89,12 +89,15 @@ footer{border-top:1px solid var(--line);padding:48px 0;margin-top:0}.foot{displa
 
 .sec:has(.pk) .grid{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
 
-/* Arabic typography (proposed: Cairo variable, SIL OFL 1.1, self-hosted) */
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;src:url('../fonts/Cairo-arabic.woff2') format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
-@font-face{font-family:'Cairo';font-style:normal;font-weight:200 1000;font-display:optional;src:url('../fonts/Cairo-latin.woff2') format('woff2')}
-html[lang=ar] body{font-family:'Cairo',system-ui,Tahoma,sans-serif}
-html[lang=ar] h1{line-height:1.35;letter-spacing:0}
-html[lang=ar] .lead,html[lang=ar] .big{line-height:1.9}
+/* Tajawal, Boutros International. SIL OFL 1.1; license in assets/fonts. */
+@font-face{font-family:Tajawal;src:url('../fonts/tajawal-400.woff2') format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:Tajawal;src:url('../fonts/tajawal-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
+html[lang=ar] body,html[data-page=press] [lang=ar]{font-family:Tajawal,system-ui,Tahoma,sans-serif;font-synthesis:none}
+html[lang=ar] :is(h1,h2,h3,.brand,.btn,.tag strong),html[data-page=press] [lang=ar] :is(h1,h2,h3){font-weight:700}
+html[lang=ar] h1{line-height:1.28;text-wrap:balance}
+html[lang=ar] h2{line-height:1.35}
+html[lang=ar] .lead,html[lang=ar] .big{line-height:1.82}
+html[lang=ar] .hero .lead{font-size:clamp(1.03rem,2vw,1.15rem)}
 .clamp3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 
 /* Articles */
@@ -131,7 +134,9 @@ html[data-page=article] .phead h1{font-size:clamp(1.45rem,3vw,2.25rem);line-heig
 .prose hr{border:0;border-top:1px solid var(--line);margin:32px 0}
 .prose a{color:var(--gold2);text-underline-offset:3px}
 .prose figure{margin:0 0 22px}.prose figure img{border-radius:8px;width:100%}
-html[lang=ar] .prose{line-height:2.05;font-size:1.08rem}
+html[lang=ar] .prose{line-height:1.88;font-size:clamp(1.075rem,1.8vw,1.2rem);max-inline-size:68ch}
+html[lang=ar] .prose :is(h2,h3){line-height:1.4;text-wrap:pretty}
+html[lang=ar] .prose p{margin-block-end:1em}
 .art-lang{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:40px;padding-top:22px;border-top:1px solid var(--line)}
 
 /* Article byline, author card, share row */
