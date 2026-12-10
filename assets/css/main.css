@@ -94,6 +94,9 @@ footer{border-top:1px solid var(--line);padding:48px 0;margin-top:0}.foot{displa
 @font-face{font-family:Tajawal;src:url('../fonts/tajawal-700.woff2') format('woff2');font-weight:700;font-style:normal;font-display:block}
 html[lang=ar] body,html[data-page=press] [lang=ar]{font-family:Tajawal,system-ui,Tahoma,sans-serif;font-synthesis:none}
 html[lang=ar] :is(h1,h2,h3,.brand,.btn,.tag strong),html[data-page=press] [lang=ar] :is(h1,h2,h3){font-weight:700}
+html[lang=ar] :is(#lt,[lang=en]){font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif}
+html[lang=ar] #lt{font-weight:600;direction:ltr}
+html[lang=ar] .hero .portrait .tag{background:var(--bg2);color:#d6d2c7;font-size:.94rem;line-height:1.55;padding:3px 9px}
 html[lang=ar] h1{line-height:1.28;text-wrap:balance}
 html[lang=ar] h2{line-height:1.35}
 html[lang=ar] .lead,html[lang=ar] .big{line-height:1.82}
