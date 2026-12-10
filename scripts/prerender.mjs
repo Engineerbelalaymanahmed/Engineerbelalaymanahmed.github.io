@@ -269,7 +269,7 @@ const pages = {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
     S.forEach(s => (g[s.type === 'personal' ? 'Personal' : s.category] ??= []).push(s));
     return [head(ui('social')), ...[...order, ...Object.keys(g).filter(k => !order.includes(k))].filter(k => g[k]).map(k =>
-      sec(ui(k.toLowerCase()), `<div class="grid">${g[k].map(s => `<a class="card soc-card" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="soc-badge" aria-hidden="true">${socSvg(s.platform)}</span><span class="soc-txt"><strong>${esc(s.platform)}</strong><span class="mut" dir="ltr">${esc(s.username)}</span>${s.description ? `<span class="small">${esc(t(s.description))}</span>` : ''}</span><span class="soc-go" aria-hidden="true">&#8599;</span></a>`).join('')}</div>`, k === 'Personal' ? 'paper' : ''))];
+      sec(ui(k.toLowerCase()), `<div class="grid">${g[k].map(s => `<a class="card soc-card" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="soc-badge" aria-hidden="true">${socSvg(s.platform)}</span><span class="soc-txt"><span class="soc-top"><strong>${esc(s.platform)}</strong><span class="soc-go" aria-hidden="true">&#8599;</span></span><span class="mut" dir="ltr">${esc(s.username)}</span>${s.description ? `<span class="small">${esc(t(s.description))}</span>` : ''}</span></a>`).join('')}</div>`, k === 'Personal' ? 'paper' : ''))];
   },
   contact: () => {
     const c = P.contact, row = (l, v, href) => `<li class="row"><span class="lab">${esc(ui(l))}</span><a href="${href}" dir="ltr">${esc(v)}</a></li>`,
