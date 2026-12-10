@@ -490,4 +490,7 @@ h2[data-scramble]{position:relative}h2.scrambling>span:first-child{opacity:0}.sc
 .cert-kind .cert-kind-title::after{content:"";flex:1;height:1px;background:var(--line)}
 .cert-kind .lead,.cert-kind-block .lead{max-width:62ch;margin-top:var(--s3);color:var(--mut)}
 .cert-kind-block{padding-bottom:var(--s6)}
+.cert-kind-block .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cert-kind-block .cert-card{height:100%}
+@media(max-width:760px){.cert-kind-block .grid{grid-template-columns:1fr}}
 .cert-kind + .cert-group{padding-top:0}
