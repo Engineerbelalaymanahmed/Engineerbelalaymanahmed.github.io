@@ -1,5 +1,37 @@
 [
  {
+  "slug": "jlila51-v0-1-1",
+  "date": "2026-12-10",
+  "tags": [
+   "الأمن السيبراني",
+   "OSINT",
+   "بايثون",
+   "مفتوح المصدر"
+  ],
+  "cover": "assets/articles/jlila51-v0-1-1/cover.svg",
+  "og": "assets/articles/jlila51-v0-1-1/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "Jlila51 v0.1.1: إطار بايثون للتحليل الأمني المصرّح به، من التدقيق إلى أول إصدار عام",
+    "summary": "أول إصدار عام من Jlila51 على GitHub: إطار بايثون للـOSINT والتحليل الأمني المصرّح به، ست وحدات ونواة واحدة تخدم سطر الأوامر وواجهة REST وواجهة سطح المكتب. 157 اختبارًا تمر على Python 3.11 و3.12، وتدقيق قبل النشر أصلح 11 عيبًا، والحدود المعروفة مكتوبة صريحة.",
+    "lang": "ar",
+    "file": "content/articles/jlila51-v0-1-1.ar.md",
+    "words": 1081,
+    "tags": [
+     "الأمن السيبراني",
+     "OSINT",
+     "بايثون",
+     "مفتوح المصدر"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 6
+   }
+  }
+ },
+ {
   "slug": "ask-advisor-google-ads",
   "date": "2026-12-08",
   "tags": [
