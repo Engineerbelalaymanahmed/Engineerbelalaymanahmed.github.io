@@ -50,13 +50,13 @@ const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
   `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul>`;
 const logoHtml = (eager) => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="${eager?'eager':'lazy'}" decoding="${eager?'sync':'async'}"${eager?' fetchpriority="high"':''}></div>`;
 
-const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}">${esc(t(P.professionalName))}</a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
+const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}"><img src="{R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(t(P.professionalName))}</span></a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
 
 const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc(t(P.professionalName))}</strong><p class="mut small">${esc(t(P.bio.short))}</p><p class="small">${esc(tl(P.contact.address.line1, lang))} · ${esc(tl(P.contact.address.line2, lang))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name))}. ${esc(ui('rights'))}.</p></div><nav aria-label="Footer">${[...NAV, 'privacy'].map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}">${esc(ui(p))}</a>`).join('')}</nav><div>${socialsHtml()}<p class="small"><a href="mailto:${esc(P.contact.professional.email)}" dir="ltr">${esc(P.contact.professional.email)}</a></p></div></div>`;
 
-const sec = (title, body, cls = '') => `<section class="sec rv in${cls ? ' ' + cls : ''}"><div class="wrap">${title ? `<h2>${esc(title)}</h2>` : ''}${body}</div></section>`;
+const sec = (title, body, cls = '') => `<section class="sec rv in${cls ? ' ' + cls : ''}"><div class="wrap">${title ? `<h2 data-scramble>${esc(title)}</h2>` : ''}${body}</div></section>`;
 const head = x => `<section class="phead"><div class="wrap"><h1>${esc(x)}</h1></div></section>`;
 const cta = () => sec(ui('ctaTitle'), `<div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div>`, 'center');
 const svGrid = () => `<div class="grid">${SV.map(s => `<article class="card"><h3>${esc(t(s.title))}</h3><p class="mut">${esc(t(s.text))}</p></article>`).join('')}</div>`;
@@ -96,12 +96,17 @@ const WG = [
   {id:'client-work', type:'project', h:{en:'Client work', ar:'شغل لعملاء'}},
   {id:'platform', type:'platform', h:{en:'Own platform', ar:'منصة خاصة'}}
 ];
-const marqueeHtml = () => {
+const railHtml = () => {
   const ch = PR.filter(p => p.type === 'channel');
   if (!ch.length) return '';
-  const item = p => `<span class="mq-item">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="" loading="lazy" decoding="async">` : ''}<b>${esc(t(p.title))}</b></span>`;
-  return `<div class="marquee" aria-hidden="true"><div class="mq-track">${[...ch, ...ch].map(item).join('')}</div></div>`;
+  const card = p => {
+    const href = p.links && p.links.length ? esc(p.links[0].url) : `{R}portfolio/?p=${encodeURIComponent(p.slug)}`;
+    const attrs = p.links && p.links.length ? ' target="_blank" rel="noopener noreferrer"' : '';
+    return `<a class="rail-card" href="${href}"${attrs}><div class="rail-media">${p.thumbnail ? `<img class="sq" src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : `<span>${esc(t(p.title))}</span>`}</div><h3>${esc(t(p.title))}</h3><p class="mut small">${esc(t(p.shortDescription))}</p></a>`;
+  };
+  return `<section class="rail-sec" data-rail id="channels"><div class="rail-sticky"><div class="wrap rail-head"><h2 data-scramble>${esc(ui('railTitle'))}</h2><p class="mut small">${esc(ui('railLead'))}</p></div><div class="rail-track">${ch.map(card).join('')}</div></div></section>`;
 };
+const toolHtml = () => sec(ui('toolTitle'), `<div class="tool-wrap"><p class="lead">${esc(ui('toolLead'))}</p><div class="tool-mount" data-tool><p class="small mut">${esc(ui('toolNote'))}</p></div></div>`);
 const STATROWS = [['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 const dashHtml = () => {
   if (!ST) return '';
@@ -114,9 +119,10 @@ const dashHtml = () => {
       ? `<div class="work-media"><img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"${p.type === 'channel' ? ' class="sq"' : ''}></div>`
       : `<div class="work-media"><div class="work-tile" aria-hidden="true"><span>${esc(t(p.title))}</span></div></div>`;
     const body = `<div class="work-body"><h3>${esc(t(p.title))}</h3><p class="work-meta">${esc([p.role, p.year].filter(Boolean).join(' · '))}</p><p class="mut">${esc(t(p.shortDescription))}</p></div>`;
-    return p.links && p.links.length
-      ? `<a class="card work" href="${esc(p.links[0].url)}" target="_blank" rel="noopener noreferrer">${media}${body}<span class="work-link">${esc(t(p.links[0].label))}</span></a>`
-      : `<article class="card work">${media}${body}</article>`;
+    const link = p.links && p.links.length
+      ? `<a class="work-link" href="${esc(p.links[0].url)}" target="_blank" rel="noopener noreferrer">${esc(t(p.links[0].label))}</a>`
+      : p.type === 'project' ? `<a class="work-link" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${esc(ui('overview'))}</a>` : '';
+    return `<article class="card work">${media}${body}<div class="work-foot">${link}</div></article>`;
   }).join('')}</div>`).join('');
   return sec(ui('dashTitle'), `<p class="lead">${esc(ui('dashLead'))}</p>${stats}${cards}<p class="small mut mt">${esc(ui('dashNote'))}</p><p class="mt"><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></p>`);
 };
@@ -124,8 +130,9 @@ const dashHtml = () => {
 const pages = {
   home: () => [
     `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
-    marqueeHtml(),
+    railHtml(),
     dashHtml(),
+    toolHtml(),
     sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml(1)}</div>`),
     sec(ui('do'), svGrid()),
     sec(ui('learn'), skGrid()),

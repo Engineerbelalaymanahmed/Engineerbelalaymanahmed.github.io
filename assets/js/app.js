@@ -21,7 +21,7 @@ const ph=alt=>h('div',{class:'ph',role:'img','aria-label':alt},ui('imgMissing'))
 const img=(p,alt,a={})=>p?h('img',{src:asset(p),alt,loading:'lazy',decoding:'async',...a,onerror(){this.replaceWith(ph(alt))}}):ph(alt);
 const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -40px 0px'}):null;
 const rv=e=>{e.classList.add('rv');io?io.observe(e):e.classList.add('in');return e};
-const sec=(title,body,cls='')=>rv(h('section',{class:'sec '+cls},h('div',{class:'wrap'},title&&h('h2',{},title),body)));
+const sec=(title,body,cls='')=>rv(h('section',{class:'sec '+cls},h('div',{class:'wrap'},title&&h('h2',{'data-scramble':''},title),body)));
 const head=x=>h('section',{class:'phead'},h('div',{class:'wrap'},h('h1',{},x)));
 const empty=m=>h('p',{class:'empty'},m);
 const btn=(href,txt,p)=>h('a',{class:'btn'+(p?' p':''),href},txt);
@@ -32,7 +32,7 @@ const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'b
 const NAV=['home','services','information','portfolio','articles','certifications','social','contact'];
 const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateString(l==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch{return d}};
 const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
-const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},t(P.professionalName)),
+const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},img('assets/branding/crown.webp','',{width:100,height:68,loading:'eager'}),h('span',{},t(P.professionalName))),
  h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
  h('a',{id:'lt',class:'btn sm',href:otherLangPath(PAGE),hreflang:lang==='ar'?'en':'ar',lang:lang==='ar'?'en':'ar'},lang==='ar'?'English':'العربية'));
 const footer=()=>h('div',{class:'wrap foot'},logo(),h('div',{},h('strong',{},t(P.professionalName)),h('p',{class:'mut small'},t(P.bio.short)),h('p',{class:'mut small'},`© ${new Date().getFullYear()} ${t(P.name)}. ${ui('rights')}.`),h('p',{class:'small'},`${t(P.contact.address.line1)} · ${t(P.contact.address.line2)}`)),
@@ -47,51 +47,83 @@ const paged=(a,card,el,n=24)=>{const go=()=>el.replaceChildren(...a.slice(0,n).m
 const pcard=p=>h('a',{class:'card',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}),h('h3',{},t(p.title)),h('p',{class:'mut'},t(p.shortDescription)),p.technologies?.length?chips(p.technologies.slice(0,4)):null);
 // Work card: the shape that makes the previous-work section read as real work - media, title,
 // role and year as metadata, one sentence, and the one link that exists for that item.
-const wcard=p=>{
+const wcard=(p,onDetails)=>{
  const media=p.thumbnail?img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}):h('div',{class:'work-tile','aria-hidden':'true'},h('span',{},t(p.title)));
  const body=h('div',{class:'work-body'},h('h3',{},t(p.title)),h('p',{class:'work-meta'},[p.role,p.year].filter(Boolean).join(' · ')),h('p',{class:'mut'},t(p.shortDescription)));
- const inner=[h('div',{class:'work-media'},media),body];
- if(p.links&&p.links.length)return h('a',{class:'card work',href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'},...inner,h('span',{class:'work-link'},t(p.links[0].label)));
- if(p.type==='project')return h('a',{class:'card work',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},...inner,h('span',{class:'work-link'},ui('overview')));
- return h('article',{class:'card work'},...inner)};
+ const link=p.links&&p.links.length
+  ?h('a',{class:'work-link',href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'},t(p.links[0].label))
+  :p.type==='project'?h('a',{class:'work-link',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},ui('overview')):null;
+ return h('article',{class:'card work'},h('div',{class:'work-media'},media),body,
+  h('div',{class:'work-foot'},link,onDetails?h('button',{class:'work-more',type:'button',onclick:()=>onDetails(p)},ui('details')):null))};
 const WORKGROUPS=[
  {id:'channels',type:'channel',h:{en:'Nine Arabic YouTube channels',ar:'تسع قنوات يوتيوب عربية'},n:{en:'Owned and produced inside the EBAA network: idea, script, voice, illustration and publishing.',ar:'ملكي ومن إنتاج شبكة EBAA: الفكرة والكتابة والصوت والرسم والنشر.'}},
  {id:'client-work',type:'project',h:{en:'Client work',ar:'شغل لعملاء'},n:{en:'Brand identity design, delivered and published for the client.',ar:'تصميم هوية بصرية، اتسلّم واتنشر للعميل.'}},
  {id:'platform',type:'platform',h:{en:'Own platform',ar:'منصة خاصة'},n:{en:'Built and run for my own work.',ar:'بناها وبدير عليها شغله.'}}];
 
-// ---------- second pass: graphic layers, live dashboard, motion ----------
-// Marquee of the channels actually in data/projects.json (duplicated once so the loop is
-// seamless). It is decoration: aria-hidden, the same names are read out in the work grid.
-const marquee=items=>items.length?h('div',{class:'marquee','aria-hidden':'true'},h('div',{class:'mq-track'},
- [...items,...items].map(p=>h('span',{class:'mq-item'},p.thumbnail?img(p.thumbnail,'',{class:'mq-logo',loading:'lazy'}):null,h('b',{},t(p.title)))))):null;
+// ---------- third pass: scene, rail, live dashboard, local security tool ----------
+const railCard=p=>{
+ const link=p.links&&p.links.length?{href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'}:{href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`};
+ return h('a',{class:'rail-card',...link},
+  h('div',{class:'rail-media'},p.thumbnail?img(p.thumbnail,t(p.title),{class:'sq'}):h('div',{class:'work-tile'},h('span',{},t(p.title)))),
+  h('h3',{},t(p.title)),h('p',{class:'mut small'},t(p.shortDescription)))};
+const rail=chans=>chans.length?h('section',{class:'rail-sec','data-rail':'',id:'channels'},
+ h('div',{class:'rail-sticky'},h('div',{class:'wrap rail-head'},h('h2',{'data-scramble':''},ui('railTitle')),h('p',{class:'mut small'},ui('railLead'))),
+  h('div',{class:'rail-track'},chans.map(railCard)))):null;
 
-const tabBar=(groups,prefix,all)=>h('div',{class:'tabs',role:'tablist','data-tabs':''},
- all?h('button',{class:'tab',type:'button',role:'tab','data-all':'','aria-selected':'true'},ui('tabAll')):null,
- groups.map((g,i)=>h('button',{class:'tab',type:'button',role:'tab',id:'tab-'+g.id,'aria-controls':prefix+'-'+g.id,'aria-selected':(!all&&i===0)?'true':'false'},t(g.h))));
+const toolSection=()=>sec(ui('toolTitle'),h('div',{class:'tool-wrap'},h('p',{class:'lead'},ui('toolLead')),
+ h('div',{class:'tool-mount','data-tool':''},h('p',{class:'small mut'},ui('toolNote')))),'local-tool');
 
 // Counts come from data/stats.json, which scripts/stats.mjs generates by counting the real
 // data files and the pages actually built. No figure on the page is typed by hand.
 const STATROWS=[['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 function dashboard(projects,st){
+ if(!projects||!projects.length)return null;
  const groups=WORKGROUPS.map(g=>({...g,items:projects.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
- if(!groups.length||!st)return null;
- const stats=h('div',{class:'dash'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
-  h('div',{class:'stat'},h('b',{class:'count','data-count':st[k]},Number(st[k]).toLocaleString('en-US')),h('span',{},ui(l)))));
- return sec(ui('dashTitle'),h('div',{},h('p',{class:'lead'},ui('dashLead')),stats,tabBar(groups,'work',1),
-  groups.map((g,i)=>h('div',{class:'grid work-grid',id:'work-'+g.id,role:'tabpanel','aria-labelledby':'tab-'+g.id,hidden:i>0},g.items.map(wcard))),
+ const dlg=h('dialog',{class:'drawer',id:'pdlg','aria-labelledby':'drawer-title'});
+ const open=p=>{dlg.replaceChildren(h('div',{class:'drawer-in'},
+   h('button',{class:'btn sm drawer-x',type:'button',onclick:()=>dlg.close()},ui('close')),h('h2',{id:'drawer-title'},t(p.title)),detail(p)));dlg.showModal()};
+ const stats=st?h('div',{class:'dash'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
+  h('div',{class:'stat'},h('b',{class:'count','data-count':st[k]},Number(st[k]).toLocaleString('en-US')),h('span',{},ui(l))))):null;
+ const state={q:'',group:'all',sort:'featured'};
+ const count=h('p',{class:'dash-count','aria-live':'polite'});
+ const grid=h('div',{class:'grid work-grid',id:'work-grid'});
+ const chips=h('div',{class:'tabs','data-filter':''},[{id:'all',l:ui('tabAll')},...groups.map(g=>({id:g.id,l:t(g.h)}))]
+  .map((c,i)=>h('button',{class:'tab',type:'button','data-group':c.id,'aria-pressed':i===0?'true':'false'},c.l)));
+ const q=h('input',{type:'search',id:'wq',placeholder:ui('searchPlaceholder'),'aria-label':ui('searchPlaceholder'),autocomplete:'off'});
+ const sel=h('select',{'aria-label':ui('sortBy')},[['featured',ui('featured')],['new',ui('newest')],['old',ui('oldest')],['title',ui('title')]]
+  .map(([v,l])=>h('option',{value:v},l)));
+ const match=p=>{
+  if(state.group!=='all'){const g=WORKGROUPS.find(x=>x.id===state.group);if(!g||p.type!==g.type)return false}
+  if(!state.q)return true;
+  const hay=[t(p.title),t(p.shortDescription),p.role,p.year,(p.technologies||[]).join(' ')].join(' ').toLowerCase();
+  return state.q.split(/\s+/).filter(Boolean).every(w=>hay.includes(w))};
+ const order=(a,b)=>state.sort==='featured'?Number(!!b.featured)-Number(!!a.featured):state.sort==='new'?(b.year||0)-(a.year||0):state.sort==='old'?((a.year||0)-(b.year||0)):state.sort==='title'?t(a.title).localeCompare(t(b.title)):0;
+ const draw=()=>{const items=projects.filter(match).sort(order);
+  grid.replaceChildren(...items.map(p=>wcard(p,open)),...(items.length?[]:[h('p',{class:'empty'},ui('noResults'))]));
+  count.textContent=items.length+' '+ui('resultsLbl');
+  grid.classList.remove('panel-in');void grid.offsetWidth;grid.classList.add('panel-in');
+  if(typeof tilt==='function')tilt()};
+ q.addEventListener('input',()=>{state.q=q.value.trim().toLowerCase();draw()});
+ chips.addEventListener('click',e=>{const b=e.target.closest('[data-group]');if(!b)return;
+  state.group=b.dataset.group;[...chips.children].forEach(x=>x.setAttribute('aria-pressed',String(x===b)));draw()});
+ sel.addEventListener('change',()=>{state.sort=sel.value;draw()});
+ draw();
+ return sec(ui('dashTitle'),h('div',{},h('p',{class:'lead'},ui('dashLead')),stats,
+  h('div',{class:'dash-tools'},q,chips,sel),count,grid,
   h('p',{class:'small mut mt'},ui('dashNote')),
-  h('p',{class:'mt'},btn(path('portfolio'),ui('portfolio')))))
+  h('p',{class:'mt'},btn(path('portfolio'),ui('portfolio'))),dlg),'work-explorer')
 }
 
 async function home(){
  const [pr,sv,sk,st]=await Promise.all([get('projects'),get('services'),get('skills'),get('stats')]),
   tg=P.tagline[lang]||P.tagline.en, chans=(pr||[]).filter(p=>p.type==='channel');
- return[h('section',{class:'hero'},h('div',{class:'grain','aria-hidden':'true'}),h('div',{class:'wrap'},
+ return[h('section',{class:'hero'},h('canvas',{class:'hero-canvas','aria-hidden':'true'}),h('div',{class:'grain','aria-hidden':'true'}),h('div',{class:'wrap'},
   h('div',{},h('p',{class:'gold'},t(P.bio.short)),h('h1',{},tg[0],h('br'),tg[1]),h('p',{class:'lead'},t(P.bio.medium)),
    h('div',{class:'cta'},btn(path('contact'),ui('contactCta'),1),btn(path('portfolio'),ui('portfolio'))),socials()),
   h('div',{class:'portrait'},img('assets/profile/profile-800.webp',t(P.professionalName),{loading:'eager',fetchpriority:'high',width:800,height:800}),chips(['p1','p2','p3'].map(ui))))),
-  marquee(chans),
-  dashboard(pr||[],st),
+ rail(chans),
+ dashboard(pr||[],st),
+ toolSection(),
  sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo(1))),
  sec(ui('do'),svGrid(sv||[])),
  sec(ui('learn'),skGrid(sk||[])),
@@ -265,7 +297,7 @@ function initMotion(){
  const num=n=>n.toLocaleString('en-US');
  // First images in the main column load eagerly: they are on screen at once, and a lazy
  // logo that arrives late leaves an empty disc where a brand mark should be.
- [...D.querySelectorAll('#main .work-media img')].forEach(im=>{im.loading='eager'})
+
  D.querySelectorAll('.rv:not(.in)').forEach((e,i)=>{e.style.setProperty('--d',(i%5)*70+'ms');io?io.observe(e):e.classList.add('in')});
  const cs=D.querySelectorAll('[data-count]');
  if(cs.length){
@@ -287,7 +319,7 @@ function initMotion(){
   btns.forEach(b=>b.addEventListener('click',()=>{const id=b.hasAttribute('data-all')?'*':b.getAttribute('aria-controls');show(id);try{history.replaceState(null,'','#'+(id==='*'?'work':id))}catch{}}));
   const h0=location.hash.slice(1);if(h0&&ids.includes(h0))show(h0)});
  if(!RM()&&matchMedia('(hover:hover) and (pointer:fine)').matches){
-  D.querySelectorAll('.btn,.card.work,.stat').forEach(el=>{el.classList.add('mag');
+  D.querySelectorAll('.btn').forEach(el=>{el.classList.add('mag');
    el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),
     x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
     el.style.setProperty('--tx',(x*6).toFixed(1)+'px');el.style.setProperty('--ty',(y*6).toFixed(1)+'px')},{passive:true});
@@ -300,6 +332,125 @@ function initMotion(){
  const pup=()=>{const m=D.documentElement.scrollHeight-innerHeight;
   pg.style.setProperty('--pg',String(m>0?Math.min(1,Math.max(0,scrollY/m)):0))};
  addEventListener('scroll',pup,{passive:true});addEventListener('resize',pup);pup();
+ const cvs=D.querySelector('.hero-canvas');
+ if(cvs)import('./hero-scene.js').then(m=>m.initHeroScene(cvs)).catch(()=>{});
+ const mount=D.querySelector('[data-tool]');
+ if(mount)import('./security-tool.js').then(m=>m.initSecurityTool(mount,{
+  label:ui('toolLab'),placeholder:ui('toolPlaceholder'),show:ui('toolShow'),hide:ui('toolHide'),
+  note:ui('toolNote'),
+  labels:[ui('lbl0'),ui('lbl1'),ui('lbl2'),ui('lbl3'),ui('lbl4')],
+  hCommon:ui('hCommon'),hRepeat:ui('hRepeat'),hSeq:ui('hSeq'),hShort:ui('hShort')})).catch(()=>{});
+ initRail();scramble();tilt();cursor();smoothScroll();
+}
+
+
+// ---------- third pass: opening, cursor, decrypt headings, tilt, lerp, rail ----------
+// Opening curtain: drawn once per session, skipped for reduced motion and for a
+// returning visit, and removed from the DOM when it finishes so nothing stays on top.
+function intro(){
+ let seen=false;try{seen=sessionStorage.getItem('ebaa-intro')==='1'}catch{}
+ if(seen||RM())return;
+ try{sessionStorage.setItem('ebaa-intro','1')}catch{}
+ const el=D.createElement('div');el.className='intro';el.setAttribute('aria-hidden','true');
+ el.append(h('div',{class:'intro-mark'},img('assets/branding/logo-900.webp','',{width:900,height:600,loading:'eager'}),h('i')));
+ D.body.append(el);
+ requestAnimationFrame(()=>el.classList.add('go'));
+ setTimeout(()=>el.remove(),1500);
+}
+
+// Custom pointer: a dot that follows exactly and a ring that trails it.
+// Fine pointers only; touch and reduced motion keep the native cursor.
+function cursor(){
+ if(RM()||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+ const dot=D.createElement('div'),ring=D.createElement('div');
+ dot.className='cur-dot';ring.className='cur-ring';
+ dot.setAttribute('aria-hidden','true');ring.setAttribute('aria-hidden','true');
+ D.body.append(dot,ring);H.classList.add('has-cur');
+ D.addEventListener('pointerleave',()=>H.classList.remove('cur-live'));
+ addEventListener('blur',()=>H.classList.remove('cur-live'));
+ let x=innerWidth/2,y=innerHeight/2,rx=x,ry=y,raf=0;
+ const loop=()=>{rx+=(x-rx)*.18;ry+=(y-ry)*.18;
+  ring.style.transform='translate3d('+rx.toFixed(1)+'px,'+ry.toFixed(1)+'px,0)';
+  if(Math.abs(x-rx)>.3||Math.abs(y-ry)>.3)raf=requestAnimationFrame(loop);else raf=0};
+ addEventListener('pointermove',e=>{x=e.clientX;y=e.clientY;H.classList.add('cur-live');
+  dot.style.transform='translate3d('+x+'px,'+y+'px,0)';if(!raf)raf=requestAnimationFrame(loop)},{passive:true});
+ D.addEventListener('pointerover',e=>{const hot=e.target.closest('a,button,.card,.stat,input,select,summary,.rail-card');
+  ring.classList.toggle('hot',!!hot)},{passive:true});
+ D.addEventListener('pointerdown',()=>ring.classList.add('down'),{passive:true});
+ D.addEventListener('pointerup',()=>ring.classList.remove('down'),{passive:true});
+}
+
+// Section headings decode into place when they arrive. The real text stays in the
+// markup for crawlers and for anyone without JS.
+function scramble(){
+ const els=D.querySelectorAll('[data-scramble]');
+ if(!els.length||RM())return;
+ const G=lang==='ar'?'٠١٢٣٤٥٦٧٨٩#*+=':'▚▞░▒▓#%&@$*+=<>/|01';
+ const run=el=>{
+  if(el.dataset.done)return;el.dataset.done='1';
+  const final=el.textContent,t0=performance.now(),dur=480;
+  const real=h('span',{},final),fx=h('span',{class:'scramble-fx','aria-hidden':'true'});
+  el.replaceChildren(real,fx);el.classList.add('scrambling');
+  const tick=n=>{const p=Math.min(1,(n-t0)/dur),keep=Math.floor(final.length*p);
+   fx.textContent=final.slice(0,keep)+[...final.slice(keep)].map(ch=>ch===' '?' ':G[Math.random()*G.length|0]).join('');
+   if(p<1)requestAnimationFrame(tick);else {el.classList.remove('scrambling');el.textContent=final}};
+  requestAnimationFrame(tick)};
+ const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);ob.unobserve(e.target)}}),{threshold:.4});
+ els.forEach(e=>ob.observe(e));
+}
+
+// Cards tilt toward the pointer (max 6deg) and carry a gold sheen at the same spot.
+function tilt(){
+ if(RM()||!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+ D.querySelectorAll('.card.work:not([data-tilt]),.stat:not([data-tilt]),.rail-card:not([data-tilt])').forEach(el=>{
+  el.dataset.tilt='1';
+  el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),
+   px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+   el.style.setProperty('--ry',(Math.max(-6,Math.min(6,(px-.5)*12))).toFixed(2)+'deg');
+   el.style.setProperty('--rx',(Math.max(-6,Math.min(6,(.5-py)*12))).toFixed(2)+'deg');
+   el.style.setProperty('--mx',(px*100).toFixed(1)+'%');
+   el.style.setProperty('--my',(py*100).toFixed(1)+'%');
+   el.classList.add('tilting')},{passive:true});
+  el.addEventListener('pointerleave',()=>{el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg');el.classList.remove('tilting')},{passive:true})})}
+
+// Wheel smoothing: the page eases toward the wheel target instead of jumping.
+// Native scrolling, keyboard and touch are untouched, and reduced motion opts out.
+function smoothScroll(){
+ if(RM()||matchMedia('(pointer:coarse)').matches)return;
+ let target=scrollY,cur=scrollY,raf=0;
+ const maxY=()=>Math.max(0,D.documentElement.scrollHeight-innerHeight);
+ const loop=()=>{cur+=(target-cur)*.16;
+  if(Math.abs(target-cur)<.6){cur=target;scrollTo({top:cur,behavior:'instant'});raf=0;return}
+  scrollTo({top:cur,behavior:'instant'});raf=requestAnimationFrame(loop)};
+ addEventListener('wheel',e=>{
+  if(RM()||e.ctrlKey||e.metaKey||e.shiftKey||Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.target.closest('dialog,select,input,textarea'))return;
+  e.preventDefault();
+  const d=e.deltaMode===1?e.deltaY*18:e.deltaMode===2?e.deltaY*innerHeight:e.deltaY;
+  const base=raf?target:scrollY;
+  target=Math.max(0,Math.min(maxY(),base+d));
+  if(!raf)raf=requestAnimationFrame(loop)},{passive:false});
+ addEventListener('scroll',()=>{if(!raf)target=cur=scrollY},{passive:true});
+}
+
+// Pinned rail: the nine channels travel horizontally while the section is held.
+// Below 900px, under reduced motion, or without JS it stays a normal stacked grid.
+function initRail(){
+ const host=D.querySelector('[data-rail]');if(!host)return;
+ const track=host.querySelector('.rail-track');if(!track)return;
+ const off=()=>{host.classList.remove('rail-on');host.style.height='';track.style.transform=''};
+ host.classList.add('rail-on');
+ const sticky=host.querySelector('.rail-sticky');let total=0;
+ const dist=()=>Math.max(0,track.offsetWidth-host.clientWidth);
+ const size=()=>{total=Math.max(1,dist()*.72);host.style.height=(total+sticky.offsetHeight)+'px'};
+ const upd=()=>{if(!host.classList.contains('rail-on'))return;const r=host.getBoundingClientRect();
+  const p=Math.min(1,Math.max(0,-r.top/total));
+  track.style.transform='translate3d('+((lang==='ar'?1:-1)*p*dist()).toFixed(1)+'px,0,0)'};
+ const resize=()=>{if(innerWidth<900||innerHeight<520||RM()){off();return}host.classList.add('rail-on');size();upd()};
+ resize();addEventListener('resize',resize,{passive:true});matchMedia('(prefers-reduced-motion:reduce)').addEventListener('change',resize);
+ addEventListener('scroll',upd,{passive:true});
+ track.addEventListener('focusin',e=>{const card=e.target.closest('.rail-card');if(!card||!host.classList.contains('rail-on'))return;
+  const kids=[...track.children],i=kids.indexOf(card);
+  scrollTo({top:host.getBoundingClientRect().top+scrollY+(i/Math.max(1,kids.length-1))*total,behavior:'instant'});upd()});
 }
 
 // Only pages with a client renderer live here. The rest keep the HTML prerendered at build
@@ -308,12 +459,19 @@ const pages={home,information,portfolio,certifications,'marketing-alexandria':ma
 async function render(){
  H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';const $=i=>D.getElementById(i);
  if(!pages[PAGE])return;
- $('hdr').replaceChildren(header());
- try{$('main').replaceChildren(...(await pages[PAGE]()).filter(Boolean),...(PAGE==='contact'?[]:[cta()]))}catch{$('main').replaceChildren(empty(ui('loadErr')))}
- $('ftr').replaceChildren(footer())}
+ const main=$('main'), parts=(await pages[PAGE]()).filter(Boolean);
+ const hero=PAGE==='home'&&main.querySelector(':scope > .hero');
+ if(hero){
+  hero.prepend(...parts[0].querySelectorAll('.hero-canvas,.grain'));
+  [...main.children].filter(el=>el!==hero).forEach(el=>el.remove());
+  main.append(...parts.slice(1),cta());
+ }else{
+  $('hdr').replaceChildren(header());main.replaceChildren(...parts,cta());$('ftr').replaceChildren(footer());
+ }}
 (async()=>{try{
+ intro();
  site=await fetch(R+'data/site.json').then(r=>r.json());api=site.apiBase;
  [P,S,I]=await Promise.all(['profile','social-links','i18n'].map(n=>get(n)));S??=[];if(!P)throw 0;
  if(!site.languages.includes(lang))lang=site.defaultLang;await render();initMotion();
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let r=0;addEventListener('pointermove',e=>{if(r)return;r=requestAnimationFrame(()=>{H.style.setProperty('--mx',e.clientX+'px');H.style.setProperty('--my',e.clientY+'px');r=0})},{passive:true})}
-}catch{D.getElementById('main').textContent='Content failed to load. Refresh the page to try again.'}})();
+}catch{/* Keep the prerendered page if enhancement fails. */}})();

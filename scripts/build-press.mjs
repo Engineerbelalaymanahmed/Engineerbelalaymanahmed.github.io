@@ -20,7 +20,7 @@ const MAIL = P.contact.professional.email, WA = P.contact.professional.whatsappU
 const NAV = [['', 'Home'], ['services/', 'Services'], ['information/', 'Information'], ['portfolio/', 'Portfolio'],
   ['articles/', 'Articles'], ['certifications/', 'Certifications'], ['social/', 'Social Hub'], ['contact/', 'Contact']];
 const navHtml = () => NAV.map(([href, label]) => `<a href="${R}${href}">${label}</a>`).join('');
-const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}">${esc(NAME_EN)}</a><nav aria-label="Main">${navHtml()}</nav></div></header>`;
+const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav></div></header>`;
 const footer = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="${R}assets/branding/logo-900.webp" alt="${esc(NAME_EN)} logo" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_EN)}</strong><p class="mut small">${esc(t(P.bio.short, 'en'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'en'))}. All rights reserved.</p></div><nav aria-label="Footer">${navHtml()}</nav><div><ul class="soc">${S.filter(s => s.featured).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul><p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
 
 const row = (label, value, href) => `<li class="row"><span class="lab">${esc(label)}</span>${href ? `<a href="${esc(href)}" dir="ltr">${esc(value)}</a>` : `<span>${esc(value)}</span>`}</li>`;
@@ -107,7 +107,6 @@ ${sec('أصول للاستخدام الصحفي · Press assets', `
     ${asset('صورة شخصية — أصلية / Headshot (original)', 'JPEG · 1600×1600', 'assets/profile/profile-800.webp')}
     ${asset('صورة شخصية — ويب / Headshot (web)', 'WebP · 800×800', 'assets/profile/profile-800.webp')}
     ${asset('شعار EBAA / Logo', 'WebP · 900×600', 'assets/branding/logo-900.webp')}
-    ${asset('الشعار — أصلي / Logo (original)', 'JPEG · 1536×1024', 'assets/branding/logo-900.webp')}
     ${asset('صورة المشاركة / Social image', 'JPEG · 1200×630', 'assets/branding/og-identity.jpg')}
   </div>
   <div class="two mt">
@@ -164,7 +163,8 @@ const html = `<!doctype html>
 <meta name="twitter:title" content="${esc(TITLE)}">
 <meta name="twitter:description" content="${esc(DESC)}">
 <meta name="twitter:image" content="${esc(SITE)}assets/branding/og-identity.jpg">
-<link rel="icon" href="${R}assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${R}assets/icons/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="${R}assets/icons/apple-touch-icon.png" sizes="180x180">
 <link rel="manifest" href="${R}site.webmanifest">
 <link rel="stylesheet" href="${R}assets/css/main.css">
 <script type="application/ld+json">${JSON.stringify(ld)}</script>

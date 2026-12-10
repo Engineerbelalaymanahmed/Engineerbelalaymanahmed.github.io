@@ -19,8 +19,9 @@ jobs:
       - run: bash scripts/generate-pages.sh
       - run: node scripts/build-articles.mjs
       - run: node scripts/build-certs.mjs
-      - run: node scripts/prerender.mjs
       - run: node scripts/build-press.mjs
+      - run: node scripts/stats.mjs
+      - run: node scripts/prerender.mjs
       # Social previews: rasterise each article cover to a 1200x630 PNG in the deployed
       # output. Nothing binary is committed; the PNGs are generated here and served.
       - run: node scripts/build-og-site.mjs
