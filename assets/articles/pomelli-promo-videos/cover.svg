@@ -28,20 +28,17 @@
     <path d="M108 108 h44" stroke="#d98cc4" stroke-width="3" stroke-dasharray="7 7"/>
     <path d="M146 100 l10 8 -10 8" fill="none" stroke="#d98cc4" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <g>
-    <text x="760" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="32" font-weight="700" fill="#c8973a" letter-spacing="1" text-anchor="start" direction="rtl">Google Labs · Pomelli</text>
-    <text x="760" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">صورك وكليباتك</text>
-  <text x="760" y="498.64" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="66" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">بقت إعلان فيديو</text>
-    <text x="760" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="31" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">فيديو رأسي من غير فريق تصوير</text>
-    <text x="760" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="29" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">تجريبي ومجاني، وبالإنجليزي بس</text>
-  </g>
   
-  <text x="760" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
-  <text x="760" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 14</text>
-  <rect x="786" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
-  
-  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
-  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
-  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE · POMELLI</text>
-
+<g>
+<text x="130" y="296" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#C8A44D" text-anchor="start" letter-spacing="1">Google Labs · Pomelli</text>
+<text x="130" y="400" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="64" font-weight="700" fill="#f4f1ea" text-anchor="start">صورك وكليباتك</text>
+<text x="130" y="471" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="64" font-weight="700" fill="#f4f1ea" text-anchor="start">بقت إعلان فيديو</text>
+<text x="130" y="596" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#b9b9c0" text-anchor="start">فيديو رأسي من غير فريق تصوير</text>
+<text x="130" y="641" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#b9b9c0" text-anchor="start">تجريبي ومجاني، وبالإنجليزي بس</text>
+</g>
+<rect x="90" y="800" width="1420" height="1" fill="#2b2b33"/>
+<text x="130" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" fill="#C8A44D" text-anchor="start" letter-spacing="6">EBAA</text>
+<text x="130" y="150" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8a8a93" text-anchor="start" letter-spacing="3">ARTICLE 14</text>
+<text x="130" y="848" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8a8a93" letter-spacing="3">GOOGLE · POMELLI</text>
+<text x="1470" y="848" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="24" fill="#8a8a93" text-anchor="end">مهندس بلال أيمن أحمد</text>
 </svg>

@@ -28,7 +28,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/egyptian-stories-banner.svg"
   },
   {
     "id": "gameverse-arabia",
@@ -59,7 +60,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/gameverse-arabia-banner.svg"
   },
   {
     "id": "future-byte",
@@ -90,7 +92,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/future-byte-banner.svg"
   },
   {
     "id": "dahka-bel-arabi",
@@ -121,7 +124,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/dahka-bel-arabi-banner.svg"
   },
   {
     "id": "sofra-we-hekaya",
@@ -152,7 +156,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/sofra-we-hekaya-banner.svg"
   },
   {
     "id": "beit-we-hayah",
@@ -183,7 +188,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/beit-we-hayah-banner.svg"
   },
   {
     "id": "eraf-akthar",
@@ -214,7 +220,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/eraf-akthar-banner.svg"
   },
   {
     "id": "waraa-el-tarikh",
@@ -245,7 +252,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/waraa-el-tarikh-banner.svg"
   },
   {
     "id": "rahhal-arabi",
@@ -276,7 +284,8 @@
         }
       }
     ],
-    "type": "channel"
+    "type": "channel",
+    "banner": "assets/projects/rahhal-arabi-banner.svg"
   },
   {
     "id": "basma-beauty-center",

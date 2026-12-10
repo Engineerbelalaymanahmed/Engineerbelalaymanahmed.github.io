@@ -4,14 +4,46 @@
   "en": "Certificates are grouped by training area, each with what it actually covers. Where the issuer runs a public verification page, the card carries the verification link and the credential id; where there is no public verification, the card says so plainly."
  },
  "verifyNote": {
-  "ar": "50 من 60 شهادة لها صفحة تحقق عامة على منصة الجهة المانحة (HP LIFE وإدراك). شهادة المعهد القومي للاتصالات وشهادات رواد 2030 التسع ليس لها رابط تحقق عام، وصورة الشهادة هي المرجع.",
-  "en": "50 of the 60 certificates have a public verification page on the issuer's platform (HP LIFE and Edraak). The National Telecommunication Institute certificate and the nine Rowad 2030 certificates have no public verification link; the certificate scan is the record."
+  "ar": "54 من 64 شهادة لها صفحة تحقق عامة على منصة الجهة المانحة (HP LIFE وإدراك). شهادة المعهد القومي للاتصالات وشهادات رواد 2030 التسع ليس لها رابط تحقق عام، وصورة الشهادة هي المرجع.",
+  "en": "54 of the 64 certificates have a public verification page on the issuer's platform (HP LIFE and Edraak). The National Telecommunication Institute certificate and the nine Rowad 2030 certificates have no public verification link; the certificate scan is the record."
  },
+ "kinds": [
+  {
+   "id": "specialisation",
+   "grouped": false,
+   "title": {
+    "en": "Specialisations",
+    "ar": "تخصصات"
+   },
+   "lead": {
+    "en": "Specialisations completed in full: every course in the track finished, and a specialisation completion certificate issued for the track.",
+    "ar": "تخصصات اكتملت بالكامل: كل مساق في المسار اتخلص، واتصدرت شهادة إتمام تخصص للمسار."
+   }
+  },
+  {
+   "id": "course",
+   "grouped": true,
+   "title": {
+    "en": "Courses",
+    "ar": "مساقات"
+   },
+   "lead": {
+    "en": "Single course-completion certificates, grouped by the area of training.",
+    "ar": "شهادات إتمام مساقات منفردة، مرتبة حسب مجال التدريب."
+   }
+  }
+ ],
  "groups": [
   {
    "id": "cybersecurity",
-   "title": { "en": "Cybersecurity", "ar": "الأمن السيبراني" },
-   "level": { "en": "highest level", "ar": "المستوى الأعلى" },
+   "title": {
+    "en": "Cybersecurity",
+    "ar": "الأمن السيبراني"
+   },
+   "level": {
+    "en": "highest level",
+    "ar": "المستوى الأعلى"
+   },
    "lead": {
     "en": "The Digital Egypt Youth HireReady track at the National Telecommunication Institute: four months, 540 hours, including a month of on-the-job training with an industry partner.",
     "ar": "مسار شباب مصر الرقمية – الجاهز للتوظيف في المعهد القومي للاتصالات: أربعة أشهر، 540 ساعة، منها شهر تدريب عملي لدى شريك صناعي."
@@ -23,8 +55,14 @@
   },
   {
    "id": "rowad",
-   "title": { "en": "Business and entrepreneurship", "ar": "ريادة الأعمال وإدارة الأعمال" },
-   "level": { "en": "distinguished", "ar": "المستوى متميز" },
+   "title": {
+    "en": "Business and entrepreneurship",
+    "ar": "ريادة الأعمال وإدارة الأعمال"
+   },
+   "level": {
+    "en": "distinguished",
+    "ar": "المستوى متميز"
+   },
    "lead": {
     "en": "Nine certificates of completion from the Million Riyada campaign, run by the Rowad 2030 project at Egypt's Ministry of Planning and Economic Development. None of them prints a date.",
     "ar": "تسع شهادات إتمام من حملة «المليون ريادي» التي ينفذها مشروع رواد 2030 بوزارة التخطيط والتنمية الاقتصادية. ولا تاريخ مطبوع على أي منها."
@@ -36,8 +74,14 @@
   },
   {
    "id": "digital-marketing",
-   "title": { "en": "Digital marketing and work skills", "ar": "التسويق الرقمي ومهارات العمل" },
-   "level": { "en": "foundational", "ar": "المستوى تأسيسي" },
+   "title": {
+    "en": "Digital marketing and work skills",
+    "ar": "التسويق الرقمي ومهارات العمل"
+   },
+   "level": {
+    "en": "foundational",
+    "ar": "المستوى تأسيسي"
+   },
    "lead": {
     "en": "Eleven HP LIFE certificates, all from October 2021, each written from the course's own description.",
     "ar": "إحدى عشرة شهادة من دورات HP LIFE، كلها من أكتوبر 2021، وكل وصف منها مأخوذ من وصف الدورة نفسها."
@@ -49,11 +93,17 @@
   },
   {
    "id": "edraak",
-   "title": { "en": "Edraak", "ar": "إدراك" },
-   "level": { "en": "open online platform", "ar": "منصة تعليم مفتوح" },
+   "title": {
+    "en": "Edraak",
+    "ar": "إدراك"
+   },
+   "level": {
+    "en": "open online platform",
+    "ar": "منصة تعليم مفتوح"
+   },
    "lead": {
     "en": "Thirty-nine course-completion certificates from Edraak, all from 2021. Each has its own verification page, and the credential id printed on it is the same id in the link.",
-    "ar": "تسع وثلاثون شهادة إتمام دورات من إدراك، جميعها من عام 2021. ولكل شهادة صفحة تحقق خاصة بها، ومعرّف الشهادة المطبوع عليها هو نفسه الموجود في الرابط."
+    "ar": "تسع وثلاثون شهادة إتمام مساقات من إدراك، جميعها من عام 2021. ولكل شهادة صفحة تحقق خاصة بها، ومعرّف الشهادة المطبوع عليها هو نفسه الموجود في الرابط."
    },
    "details": {
     "en": "Edraak is the Arabic open online-course platform founded by the Queen Rania Foundation, working in partnership with edX. Courses here were delivered with content partners including Microsoft, the Queen Rania Teacher Academy, Specto, Google's Maharat, Arab Reporters for Investigative Journalism, delftx and Bayt.com. Each card shows the course's own summary as Edraak publishes it on the certificate's verification page, and the training hours where the page states them.",

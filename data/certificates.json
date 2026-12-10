@@ -1046,22 +1046,23 @@
    "ar": "Training of Trainers (TOT) - Introductory Crash Course"
   },
   "issuer": {
-   "en": "",
-   "ar": ""
+   "en": "International Board of Certified Trainers (IBCT)",
+   "ar": "المجلس الدولي للمدربين المعتمدين (IBCT)"
   },
   "organizer": {
    "en": "Edraak",
    "ar": "إدراك"
   },
-  "date": "",
+  "date": "2021-10-29",
   "category": "Edraak",
   "featured": false,
   "description": {
-   "ar": "شهادة إتمام دورة صادرة عبر منصة إدراك.",
-   "en": "An introductory crash course in training of trainers (TOT), completed through Edraak."
+   "ar": "دورة تأسيسية في مجال تدريب المدربين (TOT) من المجلس الدولي للمدربين المعتمدين، وهي جزء من برنامج المستوى المبتدئ لمدربي IBCT، وتعادل عشر ساعات تدريب تفاعلية. تغطي مقدمة في مجال تدريب المدربين، وكفايات المدرب المحترف، ومكونات التعلم الأساسية، ومبادئ تعلم الكبار، وأنماط التعلم VAK، وكتابة أهداف التدريب، وأنشطة كسر الجمود، ومقدمة في تطوير أنشطة التدريب.",
+   "en": "An introductory crash course in training of trainers from the International Board of Certified Trainers, part of the IBCT TOT Novice Trainer level program and equivalent to ten interactive training hours: intro to the training field, competencies of a professional trainer, key ingredients of learning, adult learning principles, VAK learning styles, writing training objectives, icebreakers and energizers, and intro to developing training activities."
   },
   "credentialUrl": "https://courses.edraak.org/certificates/555e83d889f342f9b0e5515bb7109ad5",
-  "image": "assets/certificates/edraak/edraak-20.svg"
+  "image": "assets/certificates/edraak/edraak-20.svg",
+  "credentialId": "555e83d889f342f9b0e5515bb7109ad5"
  },
  {
   "id": "edraak-21",
@@ -1570,5 +1571,113 @@
   "credentialId": "fa3b728adfa8439caa5a6004064e5cf5",
   "credentialUrl": "https://courses.edraak.org/certificates/fa3b728adfa8439caa5a6004064e5cf5",
   "image": "assets/certificates/edraak/edraak-39.svg"
+ },
+ {
+  "id": "edraak-spec-cybersecurity",
+  "group": "edraak",
+  "kind": "specialisation",
+  "title": {
+   "en": "تخصص الأمن السيبراني",
+   "ar": "تخصص الأمن السيبراني"
+  },
+  "issuer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "ar": "شهادة إتمام تخصص الأمن السيبراني من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مقدمة في الأمن السيبراني، وأساسيات في الأمن السيبراني، وحماية الأنظمة من الاختراقات، وتقنيات الهجوم والاختراق السيبراني، ومجالات العمل والمسار الوظيفي في الأمن السيبراني.",
+   "en": "Edraak's cyber security specialisation, completed in full: introduction to cyber security, cyber security fundamentals, protecting systems from breaches, cyber attack techniques, and careers and job paths in cyber security."
+  },
+  "credentialId": "b0bb559164e64d7fada7df48215b3158",
+  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/b0bb559164e64d7fada7df48215b3158/?lang=ar",
+  "image": "assets/certificates/edraak/spec-cybersecurity.svg"
+ },
+ {
+  "id": "edraak-spec-creativity",
+  "group": "edraak",
+  "kind": "specialisation",
+  "title": {
+   "en": "تخصص الإبداع في العمل",
+   "ar": "تخصص الإبداع في العمل"
+  },
+  "issuer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-11-03",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "ar": "شهادة إتمام تخصص الإبداع في العمل من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مهارات حل المشكلات واتخاذ القرارات، والذكاء العاطفي، والتفكير الناقد، والتفكير الإبداعي والتجديد.",
+   "en": "Edraak's creativity at work specialisation, completed in full: problem solving and decision making, emotional intelligence, critical thinking, and creative thinking and innovation."
+  },
+  "credentialId": "1566af7137ed46379487c1fd03c33765",
+  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/1566af7137ed46379487c1fd03c33765/?lang=ar",
+  "image": "assets/certificates/edraak/spec-creativity.svg"
+ },
+ {
+  "id": "edraak-spec-edtech",
+  "group": "edraak",
+  "kind": "specialisation",
+  "title": {
+   "en": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات",
+   "ar": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات"
+  },
+  "issuer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "ar": "شهادة إتمام تخصص تكنولوجيا التعليم من إدراك بالتعاون مع أكاديمية الملكة رانيا للمعلمين، أتمّ فيها المتعلم مساقات التخصص كاملة: مبادئ تكنولوجية ووسائل تواصل مهنية، ونماذج وتطبيقات تكنولوجيا التعليم، والتعلم والتقييم والتفاعل الرقمي، ومهارات متقدمة في تكنولوجيا التعليم.",
+   "en": "Edraak's education technology specialisation, run with the Queen Rania Teacher Academy: technology principles and professional communication tools, education technology models and applications, digital learning, assessment and interaction, and advanced education technology skills."
+  },
+  "credentialId": "0ed480bee49e406c930a0bf7b7a35eef",
+  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/0ed480bee49e406c930a0bf7b7a35eef/?lang=ar",
+  "image": "assets/certificates/edraak/spec-edtech.svg"
+ },
+ {
+  "id": "edraak-spec-icdl-base",
+  "group": "edraak",
+  "kind": "specialisation",
+  "title": {
+   "en": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية",
+   "ar": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية"
+  },
+  "issuer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "organizer": {
+   "en": "Edraak",
+   "ar": "إدراك"
+  },
+  "date": "2021-10-29",
+  "category": "Edraak",
+  "featured": false,
+  "description": {
+   "ar": "شهادة إتمام مسار «الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية» (ICDL-Base) من إدراك بالتعاون مع Specto، أتمّ فيها المتعلم مساقات المسار كاملة: أساسيات الحاسوب، ومعالجة النصوص، وجداول البيانات، وأساسيات الإنترنت. الشهادة تخص إتمام مساقات المسار على إدراك، وليست شهادة ICDL من مؤسسة ICDL.",
+   "en": "Completion of the ICDL-Base track on Edraak with Specto, covering computer essentials, word processing, spreadsheets and internet essentials in full. This certifies finishing the track's courses on Edraak; it is not an ICDL certificate from the ICDL Foundation."
+  },
+  "credentialId": "bd6021203174461b88e4b2991ad43e0a",
+  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/bd6021203174461b88e4b2991ad43e0a/?lang=ar",
+  "image": "assets/certificates/edraak/spec-icdl-base.svg"
  }
 ]

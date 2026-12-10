@@ -48,12 +48,12 @@ const pcard=p=>h('a',{class:'card',href:`${path('portfolio')}?p=${encodeURICompo
 // Work card: the shape that makes the previous-work section read as real work - media, title,
 // role and year as metadata, one sentence, and the one link that exists for that item.
 const wcard=(p,onDetails)=>{
- const media=p.thumbnail?img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}):h('div',{class:'work-tile','aria-hidden':'true'},h('span',{},t(p.title)));
+ const media=p.banner?h('div',{class:'work-media chan'},img(p.banner,t(p.title),{class:'chan-banner'})):p.thumbnail?img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}):h('div',{class:'work-tile','aria-hidden':'true'},h('span',{},t(p.title)));
  const body=h('div',{class:'work-body'},h('h3',{},t(p.title)),h('p',{class:'work-meta'},[p.role,p.year].filter(Boolean).join(' · ')),h('p',{class:'mut'},t(p.shortDescription)));
  const link=p.links&&p.links.length
   ?h('a',{class:'work-link',href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'},t(p.links[0].label))
   :p.type==='project'?h('a',{class:'work-link',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},ui('overview')):null;
- return h('article',{class:'card work'},h('div',{class:'work-media'},media),body,
+ return h('article',{class:'card work'},p.banner?media:h('div',{class:'work-media'},media),body,
   h('div',{class:'work-foot'},link,onDetails?h('button',{class:'work-more',type:'button',onclick:()=>onDetails(p)},ui('details')):null))};
 const WORKGROUPS=[
  {id:'channels',type:'channel',h:{en:'Nine Arabic YouTube channels',ar:'تسع قنوات يوتيوب عربية'},n:{en:'Owned and produced inside the EBAA network: idea, script, voice, illustration and publishing.',ar:'ملكي ومن إنتاج شبكة EBAA: الفكرة والكتابة والصوت والرسم والنشر.'}},
@@ -64,7 +64,7 @@ const WORKGROUPS=[
 const railCard=p=>{
  const link=p.links&&p.links.length?{href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'}:{href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`};
  return h('a',{class:'rail-card',...link},
-  h('div',{class:'rail-media'},p.thumbnail?img(p.thumbnail.replace(/\.webp$/, '-rail.webp'),t(p.title),{class:'sq',width:156,height:156}):h('div',{class:'work-tile'},h('span',{},t(p.title)))),
+  h('div',{class:'rail-media'+(p.banner?' chan':'')},p.banner?img(p.banner,t(p.title),{class:'chan-banner'}):p.thumbnail?img(p.thumbnail.replace(/\.webp$/, '-rail.webp'),t(p.title),{class:'sq',width:156,height:156}):h('div',{class:'work-tile'},h('span',{},t(p.title)))),
   h('h3',{},t(p.title)),h('p',{class:'mut small'},t(p.shortDescription)))};
 const rail=chans=>chans.length?h('section',{class:'rail-sec','data-rail':'',id:'channels'},
  h('div',{class:'rail-sticky'},h('div',{class:'wrap rail-head'},h('h2',{'data-scramble':''},ui('railTitle')),h('p',{class:'mut small'},ui('railLead')),h('a',{class:'rail-jump',href:'#work-explorer'},ui('workJump'),h('span',{'aria-hidden':'true'},' ↓'))),
@@ -248,13 +248,27 @@ async function certifications(){
      link(c)?h('span',{class:'pill ok'},ui('certVerifyShort')):h('span',{class:'pill dim'},ui('certVerifyNo')))));return el};
 
  const groups=(CG?.groups)||[];
- const boxes=groups.map(gr=>{const g=h('div',{class:'cert-grid'}),cnt=h('p',{class:'mut small cert-count'});
-  const s=rv(h('section',{class:'sec cert-group'},h('div',{class:'wrap'},
-   h('div',{class:'cert-group-head'},h('h2',{},t(gr.title)),h('p',{class:'gold small'},t(gr.level)),cnt),
-   gr.lead?h('p',{class:'lead'},t(gr.lead)):null,
-   gr.details?h('details',{class:'cert-details'},h('summary',{},ui('certAboutIssuer')),h('p',{class:'small mut'},t(gr.details))):null,
-   g)));
-  s.classList.add('in');return{id:gr.id,g,s,cnt}});
+ // Specialisations and courses are two separate blocks on the page, never one list
+ // with a label: a finished track is a different claim from a finished course.
+ const kindOf=c=>c.kind||'course';
+ const boxes=[],sections=[];
+ const kinds=(CG?.kinds&&CG.kinds.length)?CG.kinds:[{id:null,grouped:true}];
+ kinds.forEach(k=>{
+  if(k.grouped){
+   if(k.title){const hd=rv(h('section',{class:'sec cert-kind'},h('div',{class:'wrap'},h('h2',{class:'cert-kind-title'},t(k.title)),k.lead?h('p',{class:'lead'},t(k.lead)):null)));hd.classList.add('in');sections.push(hd)}
+   groups.forEach(gr=>{const g=h('div',{class:'cert-grid'}),cnt=h('p',{class:'mut small cert-count'});
+    const s=rv(h('section',{class:'sec cert-group'},h('div',{class:'wrap'},
+     h('div',{class:'cert-group-head'},h('h2',{},t(gr.title)),h('p',{class:'gold small'},t(gr.level)),cnt),
+     gr.lead?h('p',{class:'lead'},t(gr.lead)):null,
+     gr.details?h('details',{class:'cert-details'},h('summary',{},ui('certAboutIssuer')),h('p',{class:'small mut'},t(gr.details))):null,
+     g)));
+    s.classList.add('in');sections.push(s);boxes.push({kind:k.id,group:gr.id,g,s,cnt})});
+  }else{
+   const g=h('div',{class:'cert-grid'});
+   const s=rv(h('section',{class:'sec cert-kind-block'},h('div',{class:'wrap'},h('h2',{class:'cert-kind-title'},t(k.title)),k.lead?h('p',{class:'lead'},t(k.lead)):null,g)));
+   s.classList.add('in');sections.push(s);boxes.push({kind:k.id,group:null,g,s,cnt:null});
+  }
+ });
 
  const st={q:'',cat:'',sort:'featured'};
  const d=(x,y)=>String(y.date||'').localeCompare(String(x.date||''));
@@ -264,8 +278,8 @@ async function certifications(){
  const draw=()=>{const q=st.q.toLowerCase(),a=all.filter(c=>(!st.cat||c.category===st.cat)&&(!q||[t(c.title),t(c.issuer),t(c.organizer),catLabel(c.category),c.credentialId,...(c.skills||[])].map(t).join(' ').toLowerCase().includes(q))).sort(srt[st.sort]);
   n.textContent=all.length?`${a.length} / ${all.length}`:'';
   let shown=0;
-  boxes.forEach(b=>{const items=a.filter(c=>c.group===b.id);shown+=items.length;b.s.style.display=items.length?'':'none';
-   b.cnt.textContent=items.length?(lang==='ar'?`${num(items.length)} شهادة`:`${num(items.length)} certificate${items.length>1?'s':''}`):'';
+  boxes.forEach(b=>{const items=a.filter(c=>(b.kind===null||kindOf(c)===b.kind)&&(!b.group||c.group===b.group));shown+=items.length;b.s.style.display=items.length?'':'none';
+   if(b.cnt)b.cnt.textContent=items.length?(lang==='ar'?`${num(items.length)} شهادة`:`${num(items.length)} certificate${items.length>1?'s':''}`):'';
    if(items.length)paged(items,card,b.g,12);else b.g.replaceChildren()});
   msg.replaceChildren(...(all.length&&!shown?[empty(ui('noResults'))]:[]))};
  const cats=[...new Set(all.map(c=>c.category).filter(Boolean))];
@@ -274,7 +288,7 @@ async function certifications(){
   h('select',{'aria-label':ui('sortBy'),onchange:e=>{st.sort=e.target.value;draw()}},[['featured','featured'],['new','newest'],['old','oldest'],['title','title']].map(([v,k])=>h('option',{value:v},ui(k)))));
  draw();
 
- return[hero,flag,sec(null,h('div',{class:'cert-tools-row'},bar,n)),...boxes.map(b=>b.s),msg,
+ return[hero,flag,sec(null,h('div',{class:'cert-tools-row'},bar,n)),...sections,msg,
   CG?.outro?sec(null,h('p',{class:'mut small'},t(CG.outro))):null,dlg]}
 
 

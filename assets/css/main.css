@@ -479,3 +479,15 @@ h2[data-scramble]{position:relative}h2.scrambling>span:first-child{opacity:0}.sc
 .dash-tools{padding:12px;border:1px solid var(--line);border-radius:var(--r-lg);background:#151514}
 .work-foot .work-link{padding:7px 0}.work-more{min-height:44px;color:var(--fg)}
 @media(max-width:760px){.rail-head{display:block}.rail-jump{display:inline-block}.hero .portrait{max-width:270px}.hero .wrap .gold{line-height:1.5}}
+
+/* ---- channel banners: every channel carries its own cover, not a lone icon ---- */
+.work-media.chan{aspect-ratio:16/9;overflow:hidden;background:#0f0f0f}
+.work-media img.chan-banner{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;margin:0;display:block}
+.rail-card .rail-media.chan{aspect-ratio:16/9;overflow:hidden;display:block}
+.rail-card .rail-media img.chan-banner{width:100%;height:100%;object-fit:cover;border-radius:var(--r);display:block}
+/* ---- certificates: specialisations and courses as two separate blocks ---- */
+.cert-kind .cert-kind-title,.cert-kind-block .cert-kind-title{display:flex;align-items:center;gap:var(--s4);font-size:var(--fs-32);line-height:1.2}
+.cert-kind .cert-kind-title::after{content:"";flex:1;height:1px;background:var(--line)}
+.cert-kind .lead,.cert-kind-block .lead{max-width:62ch;margin-top:var(--s3);color:var(--mut)}
+.cert-kind-block{padding-bottom:var(--s6)}
+.cert-kind + .cert-group{padding-top:0}

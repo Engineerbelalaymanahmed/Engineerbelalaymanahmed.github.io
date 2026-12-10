@@ -31,20 +31,17 @@
     <rect x="34" y="398" width="300" height="14" rx="7" fill="#242429"/><rect x="34" y="444" width="258" height="14" rx="7" fill="#242429"/><rect x="34" y="490" width="216" height="14" rx="7" fill="#242429"/><rect x="34" y="536" width="174" height="14" rx="7" fill="#242429"/>
     <rect x="34" y="566" width="150" height="34" rx="17" fill="#242429"/>
   </g>
-  <g>
-    <text x="760" y="296" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="33" font-weight="700" fill="#c8973a" text-anchor="start" direction="rtl">Google Ads · بيتا محدودة</text>
-    <text x="760" y="430" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="58" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">زرار اتصال</text>
-  <text x="760" y="490.32" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="58" font-weight="700" fill="#f6f3ec" text-anchor="start" direction="rtl">وواتساب فوق صفحتك</text>
-    <text x="760" y="626" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">الزائر بيدوس من غير ما يسيب الصفحة</text>
-    <text x="760" y="682" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" font-weight="500" fill="#a39e92" text-anchor="start" direction="rtl">اتصال، واتساب، أو طلب ديمو</text>
-  </g>
   
-  <text x="760" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#e6c27a" letter-spacing="9" text-anchor="end">EBAA</text>
-  <text x="760" y="148" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.66" letter-spacing="6" text-anchor="end">ARTICLE 09</text>
-  <rect x="786" y="94" width="3" height="54" fill="#c8973a" fill-opacity="0.5"/>
-  
-  <rect x="90" y="762" width="1420" height="1" fill="#c8973a" fill-opacity="0.32"/>
-  <text x="1470" y="812" font-family="'Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="27" font-weight="600" fill="#cfcac2" text-anchor="start" direction="rtl">مهندس بلال أيمن أحمد</text>
-  <text x="90" y="812" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#c8973a" fill-opacity="0.72" letter-spacing="4" text-anchor="start">GOOGLE ADS · FEATURED ACTIONS</text>
-
+<g>
+<text x="130" y="296" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#C8A44D" text-anchor="start" letter-spacing="1">Google Ads · بيتا محدودة</text>
+<text x="130" y="400" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="60" font-weight="700" fill="#f4f1ea" text-anchor="start">زرار اتصال</text>
+<text x="130" y="467" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="60" font-weight="700" fill="#f4f1ea" text-anchor="start">وواتساب فوق صفحتك</text>
+<text x="130" y="596" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#b9b9c0" text-anchor="start">الزائر بيدوس من غير ما يسيب الصفحة</text>
+<text x="130" y="641" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="30" fill="#b9b9c0" text-anchor="start">اتصال، واتساب، أو طلب ديمو</text>
+</g>
+<rect x="90" y="800" width="1420" height="1" fill="#2b2b33"/>
+<text x="130" y="118" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="30" fill="#C8A44D" text-anchor="start" letter-spacing="6">EBAA</text>
+<text x="130" y="150" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8a8a93" text-anchor="start" letter-spacing="3">ARTICLE 08</text>
+<text x="130" y="848" font-family="'Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="16" fill="#8a8a93" letter-spacing="3">GOOGLE ADS · FEATURED ACTIONS</text>
+<text x="1470" y="848" font-family="'Tajawal','Noto Sans Arabic','Noto Kufi Arabic','Segoe UI',Tahoma,Arial,sans-serif" font-size="24" fill="#8a8a93" text-anchor="end">مهندس بلال أيمن أحمد</text>
 </svg>

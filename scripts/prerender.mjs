@@ -102,7 +102,7 @@ const railHtml = () => {
   const card = p => {
     const href = p.links && p.links.length ? esc(p.links[0].url) : `{R}portfolio/?p=${encodeURIComponent(p.slug)}`;
     const attrs = p.links && p.links.length ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return `<a class="rail-card" href="${href}"${attrs}><div class="rail-media">${p.thumbnail ? `<img class="sq" src="{R}${esc(p.thumbnail.replace(/\.webp$/, '-rail.webp'))}" width="156" height="156" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : `<span>${esc(t(p.title))}</span>`}</div><h3>${esc(t(p.title))}</h3><p class="mut small">${esc(t(p.shortDescription))}</p></a>`;
+    return `<a class="rail-card" href="${href}"${attrs}><div class="rail-media${p.banner ? ' chan' : ''}">${p.banner ? `<img class="chan-banner" src="{R}${esc(p.banner)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : p.thumbnail ? `<img class="sq" src="{R}${esc(p.thumbnail.replace(/\.webp$/, '-rail.webp'))}" width="156" height="156" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : `<span>${esc(t(p.title))}</span>`}</div><h3>${esc(t(p.title))}</h3><p class="mut small">${esc(t(p.shortDescription))}</p></a>`;
   };
   return `<section class="rail-sec" data-rail id="channels"><div class="rail-sticky"><div class="wrap rail-head"><h2 data-scramble>${esc(ui('railTitle'))}</h2><p class="mut small">${esc(ui('railLead'))}</p><a class="rail-jump" href="#work-explorer">${esc(ui('workJump'))} <span aria-hidden="true">↓</span></a></div><div class="rail-track">${ch.map(card).join('')}</div></div></section>`;
 };
@@ -115,7 +115,9 @@ const dashHtml = () => {
   const stats = `<div class="dash" id="work-explorer">${STATROWS.filter(([k]) => ST[k] != null).map(([k, l]) =>
     `<div class="stat"><b class="count" data-count="${ST[k]}">${num(ST[k])}</b><span>${esc(ui(l))}</span></div>`).join('')}</div>`;
   const cards = groups.map(g => `<div class="grid work-grid">${g.items.map(p => {
-    const media = p.thumbnail
+    const media = p.banner
+      ? `<div class="work-media chan"><img class="chan-banner" src="{R}${esc(p.banner)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"></div>`
+      : p.thumbnail
       ? `<div class="work-media"><img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"${p.type === 'channel' ? ' class="sq"' : ''}></div>`
       : `<div class="work-media"><div class="work-tile" aria-hidden="true"><span>${esc(t(p.title))}</span></div></div>`;
     const body = `<div class="work-body"><h3>${esc(t(p.title))}</h3><p class="work-meta">${esc([p.role, p.year].filter(Boolean).join(' · '))}</p><p class="mut">${esc(t(p.shortDescription))}</p></div>`;
@@ -191,7 +193,9 @@ const pages = {
       {id:'client-work', type:'project', h:{en:'Client work', ar:'شغل لعملاء'}, n:{en:'Brand identity design, delivered and published for the client.', ar:'تصميم هوية بصرية، اتسلّم واتنشر للعميل.'}},
       {id:'platform', type:'platform', h:{en:'Own platform', ar:'منصة خاصة'}, n:{en:'Built and run for my own work.', ar:'بناها وبدير عليها شغله.'}}
     ].map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length);
-    const media = p => p.thumbnail
+    const media = p => p.banner
+      ? `<div class="work-media chan"><img class="chan-banner" src="{R}${esc(p.banner)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"></div>`
+      : p.thumbnail
       ? `<div class="work-media"><img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"${p.type === 'channel' ? ' class="sq"' : ''}></div>`
       : `<div class="work-media"><div class="work-tile" aria-hidden="true"><span>${esc(t(p.title))}</span></div></div>`;
     const body = p => `<div class="work-body"><h3>${esc(t(p.title))}</h3><p class="work-meta">${esc([p.role, p.year].filter(Boolean).join(' · '))}</p><p class="mut">${esc(t(p.shortDescription))}</p></div>`;
@@ -238,12 +242,25 @@ const pages = {
     const hero = `<section class="cert-hero"><div class="wrap cert-hero-in"><figure class="cert-portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(ui('certPortrait'))}" width="800" height="800" loading="eager" decoding="async"><figcaption>${esc(ui('certPortrait'))}</figcaption></figure><div class="cert-hero-txt"><p class="gold small">${esc(ui('certifications'))}</p><h1>${esc(ui('certifications'))}</h1><p class="lead">${esc(lead)}</p><ul class="cert-stats">${stat(CF.length, ui('certStatCerts'))}${stat(issuers.length, ui('certStatIssuers'))}${stat(years[0] + '–' + years[years.length - 1], ui('certStatSpan'))}${stat(hours, ui('certStatHours'), ui('certHoursNote'))}</ul>${CG.verifyNote ? `<p class="small mut">${esc(t(CG.verifyNote))}</p>` : ''}</div></div></section>`;
     const flag = `<section class="sec cert-flag-sec"><div class="wrap"><div class="cert-flag"><figure class="cert-flag-img"><img src="{R}${esc(star.image)}" alt="${esc(t(star.title))}" loading="eager" decoding="async"><figcaption>${esc(ui('certScan'))}</figcaption></figure><div class="cert-flag-body"><span class="badge">${esc(ui('certFlagship'))}</span><h2>${esc(t(star.title))}</h2><p class="gold">${esc(t(star.issuer))}</p><p class="mut small">${esc(t(star.organizer))}</p><dl class="cert-facts">${fact(ui('certPeriod'), t(star.period))}${fact(ui('certHours'), star.hours)}${fact(ui('certScore'), star.score)}${fact(ui('certVerifyShort'), link(star) ? ui('certVerifyYes') : ui('certVerifyNo'))}</dl><p>${esc(t(star.description))}</p></div></div></div></section>`;
     const card = c => `<article class="card cert-card"><div class="cert-thumb">${c.image ? `<img src="{R}${esc(c.image)}" alt="${esc(t(c.title))}" loading="lazy" decoding="async">` : ''}</div><div class="cert-card-body"><h3>${esc(t(c.title))}</h3><p class="mut small">${esc([t(c.issuer) || t(c.organizer), c.date ? fmtDate(c.date, lang) : ui('certNoDate')].filter(Boolean).join(' · '))}</p>${c.description ? `<p class="cert-scope small">${esc(t(c.description))}</p>` : ''}<p class="cert-meta">${Number(c.hours) ? `<span class="pill">${esc(String(c.hours))} ${esc(ui('certHoursShort'))}</span>` : ''}<span class="pill ${link(c) ? 'ok' : 'dim'}">${esc(link(c) ? ui('certVerifyShort') : ui('certVerifyNo'))}</span></p></div></article>`;
-    const group = gr => {
-      const items = CF.filter(c => c.group === gr.id);
-      const body = `${gr.lead ? `<p class="lead">${esc(t(gr.lead))}</p>` : ''}${gr.details ? `<details class="cert-details"><summary>${esc(ui('certAboutIssuer'))}</summary><p class="small mut">${esc(t(gr.details))}</p></details>` : ''}<div class="cert-grid">${items.map(card).join('')}</div>`;
+    // Two visibly separate halves: specialisations (a whole track finished) and
+    // single course completions. CG.kinds decides the order and the wording.
+    const kindOf = c => c.kind || 'course';
+    const grid = items => `<div class="cert-grid">${items.map(card).join('')}</div>`;
+    const groupBlock = (gr, kind) => {
+      const items = CF.filter(c => c.group === gr.id && kindOf(c) === kind);
+      if (!items.length) return '';
+      const body = `${gr.lead ? `<p class="lead">${esc(t(gr.lead))}</p>` : ''}${gr.details ? `<details class="cert-details"><summary>${esc(ui('certAboutIssuer'))}</summary><p class="small mut">${esc(t(gr.details))}</p></details>` : ''}${grid(items)}`;
       return sec(t(gr.title), `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${body}`);
     };
-    return [hero, flag, ...CG.groups.map(group), CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
+    const kindHead = k => k.title ? `<section class="sec rv in cert-kind"><div class="wrap"><h2 class="cert-kind-title">${esc(t(k.title))}</h2>${k.lead ? `<p class="lead">${esc(t(k.lead))}</p>` : ''}</div></section>` : '';
+    const kinds = CG.kinds && CG.kinds.length ? CG.kinds : [{id: 'course', grouped: true}];
+    const blocks = kinds.flatMap(k => {
+      if (k.grouped) return [kindHead(k), ...CG.groups.map(gr => groupBlock(gr, k.id))];
+      const items = CF.filter(c => kindOf(c) === k.id);
+      if (!items.length) return [];
+      return [`<section class="sec rv in cert-kind-block"><div class="wrap"><h2 class="cert-kind-title">${esc(t(k.title))}</h2>${k.lead ? `<p class="lead">${esc(t(k.lead))}</p>` : ''}${grid(items)}</div></section>`];
+    });
+    return [hero, flag, ...blocks, CG.outro ? sec(null, `<p class="mut small">${esc(t(CG.outro))}</p>`) : ''];
   },
   social: () => {
     const order = ['Professional', 'Personal', 'Technical', 'Content', 'Communication'], g = {};
