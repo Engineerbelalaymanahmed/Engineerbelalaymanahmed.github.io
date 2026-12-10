@@ -134,5 +134,185 @@
   "birthDate": {
     "en": "September 20, 1999",
     "ar": "20 سبتمبر 1999"
+  },
+  "about": {
+    "en": {
+      "heading": "Belal Ayman Ahmed | Digital Marketing Strategist & Cybersecurity Researcher",
+      "intro": [
+        "Belal Ayman Ahmed, also known professionally as Engineer Belal Ayman Ahmed, is an engineer, Digital Marketing Strategist and Cybersecurity Researcher, and the founder of EBAA in Alexandria, Egypt. He works in digital marketing and cybersecurity research, combining a background in information security with practical work in brand identity, content creation, social media management and paid advertising."
+      ],
+      "sections": [
+        {
+          "h": "About Me",
+          "p": [
+            "His studies began with computer fundamentals, networking, operating systems and Linux, followed by information security, ethical hacking and vulnerability analysis. He later moved into digital marketing, with a focus on social media management, paid campaigns and visual identity.",
+            "He works online with clients in Egypt, Saudi Arabia, the United Arab Emirates, Kuwait and Morocco. Client reception and meetings in Alexandria are available by prior appointment at The Circle Roushdy coworking space, 15 Syria Street, first floor."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "Services",
+          "p": [
+            "Through EBAA, he provides four services: brand identity, content creation, social media management and paid advertising. His website also features cybersecurity research and technical articles. He manages nine Arabic YouTube channels in addition to the EBAA channel, and writes about digital marketing and technology news."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "Certificates",
+          "p": [
+            "Between 2021 and 2026, he earned 60 certificates from 17 organizations, totaling 619 documented hours. His cybersecurity training at the National Telecommunication Institute (NTI), through Digital Egypt Youth / HireReady, comprised 540 hours and a final score of 91%. He also holds nine Rowad 2030 certificates and certificates from HP LIFE and إدراك, including 79 documented hours from إدراك. Fifty certificates have public verification pages on issuer platforms."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "Location & Contact",
+          "p": [
+            "Alexandria, Egypt. Client meetings by prior appointment."
+          ],
+          "meta": [
+            {
+              "label": "Website",
+              "value": "https://engineerbelalaymanahmed.github.io/"
+            },
+            {
+              "label": "Email",
+              "value": "engineerbelalaymanahmed@gmail.com"
+            }
+          ],
+          "profiles": []
+        },
+        {
+          "h": "Social Profiles",
+          "p": [],
+          "meta": [],
+          "profiles": [
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/engineerbelalaymanahmed"
+            },
+            {
+              "label": "X",
+              "url": "https://x.com/Engbelalayman"
+            },
+            {
+              "label": "Instagram",
+              "url": "https://www.instagram.com/engineerbelalaymanahmed"
+            },
+            {
+              "label": "Threads",
+              "url": "https://www.threads.com/@engineerbelalaymanahmed"
+            },
+            {
+              "label": "TikTok",
+              "url": "https://www.tiktok.com/@engineer.belalaymanahmed"
+            },
+            {
+              "label": "Facebook Page",
+              "url": "https://www.facebook.com/Engineerbelalaymanahmed"
+            },
+            {
+              "label": "Facebook Profile",
+              "url": "https://www.facebook.com/eng.belalaymanahmed"
+            },
+            {
+              "label": "YouTube",
+              "url": "https://www.youtube.com/@engineer.belalaymanahmed"
+            }
+          ]
+        }
+      ]
+    },
+    "ar": {
+      "heading": "بلال أيمن أحمد | التسويق الرقمي والبحث في الأمن السيبراني",
+      "intro": [
+        "بلال أيمن أحمد، المعروف مهنيًا باسم Engineer Belal Ayman Ahmed، مهندس وباحث أمن سيبراني ومؤسس EBAA، ويعمل في التسويق الرقمي في الإسكندرية، مصر. يجمع مساره بين خلفيته في أمن المعلومات والعمل في الهوية البصرية وصناعة المحتوى وإدارة سوشيال ميديا والإعلانات الممولة."
+      ],
+      "sections": [
+        {
+          "h": "من أنا",
+          "p": [
+            "بدأ مساره بدراسة أساسيات الحاسوب والشبكات وأنظمة التشغيل ولينكس، ثم أمن المعلومات والاختبار الأخلاقي للاختراق وتحليل الثغرات. وانتقل لاحقًا إلى التسويق الرقمي، مع التركيز على إدارة سوشيال ميديا والحملات الممولة والهوية البصرية.",
+            "يعمل عبر الإنترنت مع عملاء في مصر والسعودية والإمارات والكويت والمغرب. ويستقبل العملاء ويعقد الاجتماعات في الإسكندرية بالحجز المسبق داخل مساحة عمل مشتركة في ذا سيركل رشدي، ١٥ شارع سوريا، الدور الأول."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "الخدمات",
+          "p": [
+            "من خلال EBAA، يقدم أربع خدمات: الهوية البصرية، وصناعة المحتوى، وإدارة سوشيال ميديا، والإعلانات الممولة. كما يضم الموقع أبحاثًا في الأمن السيبراني ومقالات تقنية. ويدير تسع قنوات يوتيوب عربية متخصصة، بالإضافة إلى قناة EBAA، وينشر مقالات عن التسويق الرقمي وأخبار التقنية."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "الشهادات",
+          "p": [
+            "حصل بين عامي ٢٠٢١ و٢٠٢٦ على ٦٠ شهادة من ١٧ جهة إصدار، بإجمالي ٦١٩ ساعة موثقة. وشمل مساره التدريبي في الأمن السيبراني المعهد القومي للاتصالات (NTI) ضمن Digital Egypt Youth / HireReady، بإجمالي ٥٤٠ ساعة ودرجة نهائية ٩١٪. كما حصل على تسع شهادات من رواد ٢٠٣٠، وشهادات من HP LIFE وإدراك، تشمل ٧٩ ساعة موثقة من إدراك. ولخمسين شهادة صفحات تحقق عامة على منصات الجهات المانحة."
+          ],
+          "meta": [],
+          "profiles": []
+        },
+        {
+          "h": "الموقع والتواصل",
+          "p": [
+            "الإسكندرية، مصر. استقبال العملاء والاجتماعات بالحجز المسبق."
+          ],
+          "meta": [
+            {
+              "label": "الموقع",
+              "value": "https://engineerbelalaymanahmed.github.io/"
+            },
+            {
+              "label": "البريد الإلكتروني",
+              "value": "engineerbelalaymanahmed@gmail.com"
+            }
+          ],
+          "profiles": []
+        },
+        {
+          "h": "الحسابات الرسمية",
+          "p": [],
+          "meta": [],
+          "profiles": [
+            {
+              "label": "LinkedIn",
+              "url": "https://www.linkedin.com/in/engineerbelalaymanahmed"
+            },
+            {
+              "label": "X",
+              "url": "https://x.com/Engbelalayman"
+            },
+            {
+              "label": "Instagram",
+              "url": "https://www.instagram.com/engineerbelalaymanahmed"
+            },
+            {
+              "label": "Threads",
+              "url": "https://www.threads.com/@engineerbelalaymanahmed"
+            },
+            {
+              "label": "TikTok",
+              "url": "https://www.tiktok.com/@engineer.belalaymanahmed"
+            },
+            {
+              "label": "Facebook Page",
+              "url": "https://www.facebook.com/Engineerbelalaymanahmed"
+            },
+            {
+              "label": "Facebook Profile",
+              "url": "https://www.facebook.com/eng.belalaymanahmed"
+            },
+            {
+              "label": "YouTube",
+              "url": "https://www.youtube.com/@engineer.belalaymanahmed"
+            }
+          ]
+        }
+      ]
+    }
   }
 }

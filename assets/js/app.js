@@ -26,7 +26,7 @@ const head=x=>h('section',{class:'phead'},h('div',{class:'wrap'},h('h1',{},x)));
 const empty=m=>h('p',{class:'empty'},m);
 const btn=(href,txt,p)=>h('a',{class:'btn'+(p?' p':''),href},txt);
 const chips=a=>h('ul',{class:'tags'},a.map(x=>h('li',{class:'tag'},t(x))));
-const logo=()=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',{width:900,height:600}));
+const logo=(eager)=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',eager?{width:900,height:600,loading:'eager',decoding:'sync',fetchpriority:'high'}:{width:900,height:600}));
 const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono','aria-hidden':'true'},s.icon)))));
 const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'btn sm','aria-label':`${base} ${label}`,onclick:async()=>{try{await navigator.clipboard.writeText(txt);b.textContent=ui('copied');D.getElementById('st').textContent=ui('copied')}catch{b.textContent='!'}setTimeout(()=>{b.textContent=base;D.getElementById('st').textContent=''},1600)}},base);return b};
 const NAV=['home','services','information','portfolio','articles','certifications','social','contact'];
@@ -45,21 +45,73 @@ const pkCard=p=>{const f=(p.features[lang]||p.features.en||[]),wa='https://wa.me
 const tl=a=>h('ol',{class:'tl'},a.map(x=>h('li',{},h('b',{},t(x.title)),' ',h('span',{class:'mut'},t(x.period)),h('p',{},t(x.text)))));
 const paged=(a,card,el,n=24)=>{const go=()=>el.replaceChildren(...a.slice(0,n).map(card),...(a.length>n?[h('button',{class:'btn more',onclick:()=>{n+=24;go()}},ui('more'))]:[]));go()};
 const pcard=p=>h('a',{class:'card',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}),h('h3',{},t(p.title)),h('p',{class:'mut'},t(p.shortDescription)),p.technologies?.length?chips(p.technologies.slice(0,4)):null);
+// Work card: the shape that makes the previous-work section read as real work - media, title,
+// role and year as metadata, one sentence, and the one link that exists for that item.
+const wcard=p=>{
+ const media=p.thumbnail?img(p.thumbnail,t(p.title),p.type==='channel'?{class:'sq'}:{}):h('div',{class:'work-tile','aria-hidden':'true'},h('span',{},t(p.title)));
+ const body=h('div',{class:'work-body'},h('h3',{},t(p.title)),h('p',{class:'work-meta'},[p.role,p.year].filter(Boolean).join(' · ')),h('p',{class:'mut'},t(p.shortDescription)));
+ const inner=[h('div',{class:'work-media'},media),body];
+ if(p.links&&p.links.length)return h('a',{class:'card work',href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'},...inner,h('span',{class:'work-link'},t(p.links[0].label)));
+ if(p.type==='project')return h('a',{class:'card work',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},...inner,h('span',{class:'work-link'},ui('overview')));
+ return h('article',{class:'card work'},...inner)};
+const WORKGROUPS=[
+ {id:'channels',type:'channel',h:{en:'Nine Arabic YouTube channels',ar:'تسع قنوات يوتيوب عربية'},n:{en:'Owned and produced inside the EBAA network: idea, script, voice, illustration and publishing.',ar:'ملكي ومن إنتاج شبكة EBAA: الفكرة والكتابة والصوت والرسم والنشر.'}},
+ {id:'client-work',type:'project',h:{en:'Client work',ar:'شغل لعملاء'},n:{en:'Brand identity design, delivered and published for the client.',ar:'تصميم هوية بصرية، اتسلّم واتنشر للعميل.'}},
+ {id:'platform',type:'platform',h:{en:'Own platform',ar:'منصة خاصة'},n:{en:'Built and run for my own work.',ar:'بناها وبدير عليها شغله.'}}];
+
+// ---------- second pass: graphic layers, live dashboard, motion ----------
+// Marquee of the channels actually in data/projects.json (duplicated once so the loop is
+// seamless). It is decoration: aria-hidden, the same names are read out in the work grid.
+const marquee=items=>items.length?h('div',{class:'marquee','aria-hidden':'true'},h('div',{class:'mq-track'},
+ [...items,...items].map(p=>h('span',{class:'mq-item'},p.thumbnail?img(p.thumbnail,'',{class:'mq-logo',loading:'lazy'}):null,h('b',{},t(p.title)))))):null;
+
+const tabBar=(groups,prefix,all)=>h('div',{class:'tabs',role:'tablist','data-tabs':''},
+ all?h('button',{class:'tab',type:'button',role:'tab','data-all':'','aria-selected':'true'},ui('tabAll')):null,
+ groups.map((g,i)=>h('button',{class:'tab',type:'button',role:'tab',id:'tab-'+g.id,'aria-controls':prefix+'-'+g.id,'aria-selected':(!all&&i===0)?'true':'false'},t(g.h))));
+
+// Counts come from data/stats.json, which scripts/stats.mjs generates by counting the real
+// data files and the pages actually built. No figure on the page is typed by hand.
+const STATROWS=[['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
+function dashboard(projects,st){
+ const groups=WORKGROUPS.map(g=>({...g,items:projects.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
+ if(!groups.length||!st)return null;
+ const stats=h('div',{class:'dash'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
+  h('div',{class:'stat'},h('b',{class:'count','data-count':st[k]},Number(st[k]).toLocaleString('en-US')),h('span',{},ui(l)))));
+ return sec(ui('dashTitle'),h('div',{},h('p',{class:'lead'},ui('dashLead')),stats,tabBar(groups,'work',1),
+  groups.map((g,i)=>h('div',{class:'grid work-grid',id:'work-'+g.id,role:'tabpanel','aria-labelledby':'tab-'+g.id,hidden:i>0},g.items.map(wcard))),
+  h('p',{class:'small mut mt'},ui('dashNote')),
+  h('p',{class:'mt'},btn(path('portfolio'),ui('portfolio')))))
+}
 
 async function home(){
- const [pr,sv,sk]=await Promise.all([get('projects'),get('services'),get('skills')]),feat=(pr||[]).filter(p=>p.featured),tg=P.tagline[lang]||P.tagline.en;
- return[h('section',{class:'hero'},h('div',{class:'wrap'},
+ const [pr,sv,sk,st]=await Promise.all([get('projects'),get('services'),get('skills'),get('stats')]),
+  tg=P.tagline[lang]||P.tagline.en, chans=(pr||[]).filter(p=>p.type==='channel');
+ return[h('section',{class:'hero'},h('div',{class:'grain','aria-hidden':'true'}),h('div',{class:'wrap'},
   h('div',{},h('p',{class:'gold'},t(P.bio.short)),h('h1',{},tg[0],h('br'),tg[1]),h('p',{class:'lead'},t(P.bio.medium)),
    h('div',{class:'cta'},btn(path('contact'),ui('contactCta'),1),btn(path('portfolio'),ui('portfolio'))),socials()),
   h('div',{class:'portrait'},img('assets/profile/profile-800.webp',t(P.professionalName),{loading:'eager',fetchpriority:'high',width:800,height:800}),chips(['p1','p2','p3'].map(ui))))),
- sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo())),
- sec(ui('do'),svGrid(sv||[]),'paper'),
- sec(ui('learn'),skGrid(sk||[]),'paper'),
+  marquee(chans),
+  dashboard(pr||[],st),
+ sec(ui('who'),h('div',{class:'two'},h('p',{class:'big'},t(P.bio.long)),logo(1))),
+ sec(ui('do'),svGrid(sv||[])),
+ sec(ui('learn'),skGrid(sk||[])),
  sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(rootPath('press'),ui('press')),btn(path('social'),ui('social')))))]}
 
 async function information(){
  const [sv,sk]=await Promise.all([get('services'),get('skills')]);
- return[head(ui('information')),sec(ui('about'),h('div',{class:'two'},h('div',{class:'portrait',style:'max-width:300px;margin:auto'},img('assets/profile/profile-800.webp',P.fullNameAr||t(P.professionalName),{loading:'eager',width:800,height:800})),h('div',{},h('p',{class:'gold'},P.fullNameAr||''),h('p',{class:'big'},t(P.bio.long)),h('p',{class:'mt'},h('strong',{},ui('birthdate')+': '),t(P.birthDate)),h('p',{class:'mt'},btn(rootPath('press'),ui('press')))))),sec(ui('skills'),skGrid(sk||[]),'paper'),sec(ui('services'),svGrid(sv||[])),
+ const A=(P.about&&(P.about[lang]||P.about.en))||null;
+ if(!A)return[head(ui('information')),sec(ui('about'),h('p',{class:'big'},t(P.bio.long))),sec(ui('services'),svGrid(sv||[]))];
+ const meta=A.sections.find(s=>s.meta&&s.meta.length)?.meta||[];
+ const profiles=A.sections.find(s=>s.profiles&&s.profiles.length)?.profiles||[];
+ const blocks=A.sections.filter(s=>s.p&&s.p.length);
+ const aside=rv(h('aside',{class:'about-aside'},
+  h('figure',{class:'portrait'},img('assets/profile/profile-800.webp',t(P.professionalName),{loading:'eager',width:800,height:800})),
+  meta.length?h('dl',{class:'about-meta'},meta.map(m=>h('div',{},h('dt',{},m.label),h('dd',{},/^https?:/.test(m.value)?h('a',{href:m.value,dir:'ltr'},m.value.replace(/^https?:\/\//,'')):/@/.test(m.value)?h('a',{href:'mailto:'+m.value,dir:'ltr'},m.value):m.value)))):null,
+  profiles.length?h('div',{class:'about-profiles'},h('h2',{class:'small'},A.sections.find(s=>s.profiles&&s.profiles.length).h),h('ul',{},profiles.map(x=>h('li',{},h('a',{href:x.url,target:'_blank',rel:'noopener noreferrer'},x.label))))):null,
+  h('p',{class:'mt'},btn(rootPath('press'),ui('press')))));
+ const body=rv(h('div',{class:'about-body'},A.intro.map(x=>h('p',{class:'lead'},x)),blocks.map(s=>h('section',{class:'about-block'},h('h2',{},s.h),s.p.map(x=>h('p',{},x))))));
+ return[head(A.heading),h('section',{class:'sec about'},h('div',{class:'wrap about-in'},aside,body)),
+  sec(ui('skills'),skGrid(sk||[])),sec(ui('services'),svGrid(sv||[])),
   P.journey?.length?sec(ui('journey'),tl(P.journey)):null,P.experience?.length?sec(ui('experience'),tl(P.experience)):null]}
 
 const CS=['problem','research','strategy','planning','execution','technology','result','lessons'];
@@ -72,9 +124,14 @@ function detail(p){
 async function portfolio(){
  const all=(await get('projects'))||[],slug=new URLSearchParams(location.search).get('p');
  if(slug){const p=all.find(x=>x.slug===slug);if(p)D.title=`${t(p.title)} - ${t(P.professionalName)}`;return[head(p?t(p.title):ui('notFound')),sec(null,h('div',{},p?detail(p):empty(ui('notFound')),h('p',{class:'mt'},btn(path('portfolio'),ui('back')))))]}
- const cats=[...new Set(all.map(p=>p.category).filter(Boolean))],g=grid([]),sel=h('select',{'aria-label':ui('category'),onchange:()=>draw()},h('option',{value:''},ui('all')),cats.map(c=>h('option',{value:c},c)));
- const draw=()=>paged(all.filter(p=>!sel.value||p.category===sel.value),pcard,g);draw();
- return[head(ui('portfolio')),sec(null,all.length?h('div',{},cats.length>1?h('div',{class:'tools'},sel):null,g):empty(ui('soon')))]}
+ if(!all.length)return[head(ui('portfolio')),sec(null,empty(ui('soon')))];
+ const groups=WORKGROUPS.map(g=>({...g,items:all.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
+ const nav=tabBar(groups,'pg',1);
+ return[head(ui('portfolio')),
+  sec(null,h('div',{class:'work-intro'},h('p',{class:'lead'},t({en:'Work I own and work I was commissioned for. Every item below is mine or was delivered by me; nothing here is a sample.',ar:'شغل أملكه وشغل اتعملت عليه. كل حاجة تحت دي شغلي أو سلّمتها بنفسي، ومفيش نماذج وهمية.'})),nav)),
+  ...groups.map((g,i)=>rv(h('section',{class:'sec work-group',id:'pg-'+g.id,role:'tabpanel','aria-labelledby':'tab-'+g.id,hidden:i>0},h('div',{class:'wrap'},
+   h('div',{class:'group-head'},h('h2',{},t(g.h)),h('p',{class:'mut'},t(g.n))),
+   h('div',{class:'grid work-grid'},g.items.map(wcard))))))]}
 
 async function certifications(){
  const escH=x=>String(x).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
@@ -196,9 +253,54 @@ async function marketingAlexandria(){
  const faq=a=>grid((a||[]).map(q=>h('details',{class:'card'},h('summary',{},h('strong',{},q.q)),h('p',{class:'mut mt'},q.a))));
  const wa='https://wa.me/201026531399?text='+encodeURIComponent(lang==='ar'?'مرحبًا، عايز أعرف أكتر عن التسويق الإلكتروني في الإسكندرية':'Hello, I would like to know more about digital marketing in Alexandria');
  return[head(m.h1),sec(null,h('div',{},h('p',{class:'lead'},m.lead),h('div',{class:'two'},(m.intro||[]).map(x=>h('p',{class:'big'},x))),h('div',{class:'cta mt'},ext(wa,'btn p',m.ctaBtn),btn(path('services'),m.packagesBtn)))),
-  sec(m.servicesTitle,cards(m.services),'paper'),sec(m.processTitle,steps(m.process)),sec(m.localTitle,h('p',{class:'big'},m.local)),
-  sec(m.packagesTitle,h('div',{},h('p',{class:'big'},m.packages),h('div',{class:'cta mt'},btn(path('services'),m.packagesBtn),btn(path('articles'),ui('articles')))),'paper'),
+  sec(m.servicesTitle,cards(m.services)),sec(m.processTitle,steps(m.process)),sec(m.localTitle,h('p',{class:'big'},m.local)),
+  sec(m.packagesTitle,h('div',{},h('p',{class:'big'},m.packages),h('div',{class:'cta mt'},btn(path('services'),m.packagesBtn),btn(path('articles'),ui('articles'))))),
   sec(m.faqTitle,faq(m.faq))]}
+
+// ---------- motion layer ----------
+// CSS owns every animation. JS only observes, flips classes and writes --sp/--tx/--ty/--pg,
+// so the site stays readable with JS off and static under prefers-reduced-motion.
+const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+function initMotion(){
+ const num=n=>n.toLocaleString('en-US');
+ // First images in the main column load eagerly: they are on screen at once, and a lazy
+ // logo that arrives late leaves an empty disc where a brand mark should be.
+ [...D.querySelectorAll('#main .work-media img')].forEach(im=>{im.loading='eager'})
+ D.querySelectorAll('.rv:not(.in)').forEach((e,i)=>{e.style.setProperty('--d',(i%5)*70+'ms');io?io.observe(e):e.classList.add('in')});
+ const cs=D.querySelectorAll('[data-count]');
+ if(cs.length){
+  const run=el=>{const to=+el.dataset.count||0;
+   if(RM()){el.textContent=num(to);return}
+   const t0=performance.now(),dur=1500;
+   const step=n=>{const p=Math.min(1,(n-t0)/dur),e=1-Math.pow(1-p,3);el.textContent=num(Math.round(to*e));if(p<1)requestAnimationFrame(step)};
+   requestAnimationFrame(step)};
+  const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){run(e.target);co.unobserve(e.target)}}),{threshold:.35});
+  cs.forEach(el=>co.observe(el))}
+ D.querySelectorAll('[data-tabs]').forEach(box=>{
+  const btns=[...box.querySelectorAll('[role=tab]')];
+  const ids=btns.filter(b=>!b.hasAttribute('data-all')).map(b=>b.getAttribute('aria-controls'));
+  const panels=ids.map(id=>D.getElementById(id)).filter(Boolean);
+  const show=id=>{btns.forEach(b=>b.setAttribute('aria-selected',String(b.hasAttribute('data-all')?id==='*':b.getAttribute('aria-controls')===id)));
+   panels.forEach(p=>{const on=id==='*'||p.id===id;p.hidden=!on;
+    if(on){p.classList.remove('panel-in');void p.offsetWidth;p.classList.add('panel-in');
+     [...p.querySelectorAll('.card')].forEach((cd,i)=>cd.style.setProperty('--d',Math.min(i,9)*28+'ms'))}})};
+  btns.forEach(b=>b.addEventListener('click',()=>{const id=b.hasAttribute('data-all')?'*':b.getAttribute('aria-controls');show(id);try{history.replaceState(null,'','#'+(id==='*'?'work':id))}catch{}}));
+  const h0=location.hash.slice(1);if(h0&&ids.includes(h0))show(h0)});
+ if(!RM()&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+  D.querySelectorAll('.btn,.card.work,.stat').forEach(el=>{el.classList.add('mag');
+   el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect(),
+    x=(e.clientX-r.left-r.width/2)/r.width,y=(e.clientY-r.top-r.height/2)/r.height;
+    el.style.setProperty('--tx',(x*6).toFixed(1)+'px');el.style.setProperty('--ty',(y*6).toFixed(1)+'px')},{passive:true});
+   el.addEventListener('pointerleave',()=>{el.style.setProperty('--tx','0px');el.style.setProperty('--ty','0px')},{passive:true})})}
+ const hero=D.querySelector('.hero');
+ if(hero&&!RM()){let r=0;const up=()=>{const b=hero.getBoundingClientRect();
+   hero.style.setProperty('--sp',Math.max(0,Math.min(1,-b.top/Math.max(1,b.height))).toFixed(3));r=0};
+  addEventListener('scroll',()=>{if(!r)r=requestAnimationFrame(up)},{passive:true});up()}
+ const pg=D.createElement('div');pg.className='prog';pg.setAttribute('aria-hidden','true');D.body.append(pg);
+ const pup=()=>{const m=D.documentElement.scrollHeight-innerHeight;
+  pg.style.setProperty('--pg',String(m>0?Math.min(1,Math.max(0,scrollY/m)):0))};
+ addEventListener('scroll',pup,{passive:true});addEventListener('resize',pup);pup();
+}
 
 // Only pages with a client renderer live here. The rest keep the HTML prerendered at build
 // time (scripts/prerender.mjs), so render() must not wipe it for a page with no entry.
@@ -212,6 +314,6 @@ async function render(){
 (async()=>{try{
  site=await fetch(R+'data/site.json').then(r=>r.json());api=site.apiBase;
  [P,S,I]=await Promise.all(['profile','social-links','i18n'].map(n=>get(n)));S??=[];if(!P)throw 0;
- if(!site.languages.includes(lang))lang=site.defaultLang;await render();
+ if(!site.languages.includes(lang))lang=site.defaultLang;await render();initMotion();
  if(!matchMedia('(prefers-reduced-motion:reduce)').matches){let r=0;addEventListener('pointermove',e=>{if(r)return;r=requestAnimationFrame(()=>{H.style.setProperty('--mx',e.clientX+'px');H.style.setProperty('--my',e.clientY+'px');r=0})},{passive:true})}
 }catch{D.getElementById('main').textContent='Content failed to load. Refresh the page to try again.'}})();

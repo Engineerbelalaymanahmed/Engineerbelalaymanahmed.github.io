@@ -327,5 +327,26 @@
         }
       }
     ]
+  },
+  {
+    "id": "ebaa-lab",
+    "slug": "ebaa-lab",
+    "type": "platform",
+    "title": {
+      "en": "Belal Automation Lab",
+      "ar": "معمل بلال للأتمتة"
+    },
+    "category": "Automation platform",
+    "shortDescription": {
+      "en": "A personal operations platform I built and run for my own work: tasks and projects, a knowledge base, automation and reports in one place.",
+      "ar": "منصة تشغيل شخصية بنيتها وبدير عليها شغلي: مهام ومشاريع وقاعدة معرفة وأتمتة وتقارير في مكان واحد."
+    },
+    "fullDescription": {
+      "en": "BELAL AUTOMATION LAB, the EBAA virtual HQ, is the workspace I built to run my own work from: a virtual headquarters with tasks and projects, a knowledge base, automation and reports. It is live and private.",
+      "ar": "معمل بلال للأتمتة، المقر الافتراضي لـEBAA، هو مساحة العمل اللي بنيتها لأدير شغلي منها: مقر افتراضي فيه مهام ومشاريع وقاعدة معرفة وأتمتة وتقارير. شغال وخاص."
+    },
+    "role": "Builder",
+    "year": "2026",
+    "featured": false
   }
 ]

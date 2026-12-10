@@ -1,0 +1,470 @@
+[
+ {
+  "slug": "ask-advisor-google-ads",
+  "date": "2026-12-08",
+  "tags": [
+   "جوجل",
+   "جوجل أدز",
+   "ذكاء اصطناعي",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/ask-advisor-google-ads/cover.svg",
+  "og": "assets/articles/ask-advisor-google-ads/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "Ask Advisor: وكيل ذكاء اصطناعي جوه حساب Google Ads بيعدّل الحملات بموافقتك",
+    "summary": "جوجل وثّقت في مركز مساعدة Google Ads إن Ask Advisor بقى وكيل محادثة مبني على قدرات Gemini جوه الحساب نفسه، بيرد على أسئلتك عن أداء حملاتك، ويشخّص مشاكل الأداء والمخالفات، ويقترح نصوص وصور، ويقدر يعدّل إعدادات حملة بعينها زي الإيقاف والميزانية والاستهداف والاسم بموافقتك. الأداة لسه بيتا، ومش متاحة في حسابات MCC، والمراجعة النهائية للفواتير والتحقق من الهوية والاستئنافات تفضل عليك.",
+    "lang": "ar",
+    "file": "content/articles/ask-advisor-google-ads.ar.md",
+    "words": 532,
+    "tags": [
+     "جوجل",
+     "جوجل أدز",
+     "ذكاء اصطناعي",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "pomelli-promo-videos",
+  "date": "2026-12-08",
+  "tags": [
+   "جوجل",
+   "تسويق رقمي",
+   "فيديو",
+   "ذكاء اصطناعي"
+  ],
+  "cover": "assets/articles/pomelli-promo-videos/cover.svg",
+  "og": "assets/articles/pomelli-promo-videos/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "Pomelli: جوجل لابز خلت صورك وكليبات موبايلك تتحول لإعلان قصير",
+    "summary": "جوجل أعلنت يوم 7 ديسمبر 2026 إن أداة Pomelli من Google Labs بقت بتعمل فيديو ترويجي رأسي من صور المحل أو المنتج، وهايلايت ريل من كليبات الموبايل، وحركة من صورة ثابتة، بالموسيقى والخطوط وألوان البراند. الأداة تجريبية ومجانية ومتاحة بالإنجليزي بس، ومفيش ضمان إن النتيجة تبيع لوحدها.",
+    "lang": "ar",
+    "file": "content/articles/pomelli-promo-videos.ar.md",
+    "words": 408,
+    "tags": [
+     "جوجل",
+     "تسويق رقمي",
+     "فيديو",
+     "ذكاء اصطناعي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 2
+   }
+  }
+ },
+ {
+  "slug": "demand-gen-display-ad-group",
+  "date": "2026-12-07",
+  "tags": [
+   "جوجل أدز",
+   "Demand Gen",
+   "تسويق رقمي",
+   "إعدادات الحملات"
+  ],
+  "cover": "assets/articles/demand-gen-display-ad-group/cover.svg",
+  "og": "assets/articles/demand-gen-display-ad-group/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل أدز نقلت إعداد Display في Demand Gen من الحملة لمستوى المجموعة الإعلانية",
+    "summary": "من أسبوع 1 ديسمبر 2026، إعداد Display على مستوى الحملة في حملات Demand Gen بقى true افتراضيًا للحملات الجديدة، والتحكم فيه انتقل بالكامل لمستوى المجموعة الإعلانية. المحاولة تقفله من الحملة بترجع خطأ. توزيع الحملات الجديدة زي ما هو، لأن التحكم في قنوات المجموعة الإعلانية بيسيب Display مقفول إلا لو فعّلته بنفسك. والتحويل الأوتوماتيك مسّ بس الحملات القديمة اللي كان Display مقفول فيها على مستوى الحملة، ومجموعاتها اللي كانت Display قناتها الوحيدة اتحولت لمتوقفة وهي أصلًا مش بتشتغل.",
+    "lang": "ar",
+    "file": "content/articles/demand-gen-display-ad-group.ar.md",
+    "words": 470,
+    "tags": [
+     "جوجل أدز",
+     "Demand Gen",
+     "تسويق رقمي",
+     "إعدادات الحملات"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "google-favorites",
+  "date": "2026-12-07",
+  "tags": [
+   "جوجل",
+   "سيو",
+   "ظهور في البحث",
+   "ذكاء اصطناعي"
+  ],
+  "cover": "assets/articles/google-favorites/cover.svg",
+  "og": "assets/articles/google-favorites/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "Favorites: جوجل جمعت Preferred Sources وFollows في ميزة واحدة، وحطت زر على موقعك",
+    "summary": "جوجل أعلنت يوم 1 ديسمبر 2026 إن Preferred Sources وFollows في Discover بقوا ميزة واحدة اسمها Favorites. اللي بيعمل favorite لموقعك بيشوف محتواك أكتر في نتايج البحث، وجوه AI Mode وAI Overviews ممكن يظهر كرابط داعم وعليه شارة Favorite. وزر Favorite على موقعك بيسهّل على الزائر إنه يضيف الموقع لقائمة Favorites بتاعته ويرجع لصفحتك.",
+    "lang": "ar",
+    "file": "content/articles/google-favorites.ar.md",
+    "words": 404,
+    "tags": [
+     "جوجل",
+     "سيو",
+     "ظهور في البحث",
+     "ذكاء اصطناعي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 2
+   }
+  }
+ },
+ {
+  "slug": "google-ads-ai-campaign-localization",
+  "date": "2026-12-06",
+  "tags": [
+   "جوجل أدز",
+   "حملات البحث",
+   "ترجمة",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/google-ads-ai-campaign-localization/cover.svg",
+  "og": "assets/articles/google-ads-ai-campaign-localization/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل أدز بقت تترجم حملة البحث كاملة بالذكاء الاصطناعي: إيه اللي بتعمله وإيه اللي لازم تاخد بالك منه",
+    "summary": "أداة AI campaign localization في Google Ads بتعمل حملة جديدة مستقلة بلغة تانية، وتترجم العناوين والأوصاف والكلمات المفتاحية والاستهداف، وتشيل النص من الصور وتحط الرسالة المترجمة كأصل إضافي. المصدر لازم إنجليزي أمريكي، والعربي مش من اللغات المستهدفة، والميزانية بتتنسخ من غير تحويل عملة.",
+    "lang": "ar",
+    "file": "content/articles/google-ads-ai-campaign-localization.ar.md",
+    "words": 507,
+    "tags": [
+     "جوجل أدز",
+     "حملات البحث",
+     "ترجمة",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "youtube-insights",
+  "date": "2026-12-06",
+  "tags": [
+   "جوجل أدز",
+   "يوتيوب",
+   "تسويق رقمي",
+   "محتوى"
+  ],
+  "cover": "assets/articles/youtube-insights/cover.svg",
+  "og": "assets/articles/youtube-insights/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "YouTube Insights: جوجل بتفتح لك الترند والجمهور على يوتيوب قبل ما يبان",
+    "summary": "جوجل أعلنت YouTube Insights يوم 3 ديسمبر 2026، وهي التطور الرسمي لأداة Insights Finder: ترندات صاعدة بذكاء جوجل، محادثات الكريتورز، حضور البراند مدفوع وعضوي في بيتا، وصورة أعمق للجمهور. وبحسب صفحة المساعدة، الوصول محتاج 26 سوق مدعوم وحد صرف 10 آلاف دولار في 90 يوم أو حساب مُدار.",
+    "lang": "ar",
+    "file": "content/articles/youtube-insights.ar.md",
+    "words": 593,
+    "tags": [
+     "جوجل أدز",
+     "يوتيوب",
+     "تسويق رقمي",
+     "محتوى"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "google-ads-channel-prioritization",
+  "date": "2026-12-05",
+  "tags": [
+   "جوجل أدز",
+   "ميزانية",
+   "شركاء البحث",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/google-ads-channel-prioritization/cover.svg",
+  "og": "assets/articles/google-ads-channel-prioritization/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل أدز بتديك أولوية للقنوات: ابدأ الاختبار قبل فبراير 2027",
+    "summary": "جوجل بتطرح تحكم جديد في Google Ads: تحط كل قناة على أولوية عالية أو منخفضة، وتحدد نسبة ميزانية للقنوات المنخفضة. وفي فبراير 2027 حملات البحث اللي شغّالة فيها الشبكة الإعلانية هتتحول للنظام الجديد أوتوماتيك.",
+    "lang": "ar",
+    "file": "content/articles/google-ads-channel-prioritization.ar.md",
+    "words": 483,
+    "tags": [
+     "جوجل أدز",
+     "ميزانية",
+     "شركاء البحث",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "google-ads-ai-overviews-match-types",
+  "date": "2026-12-04",
+  "tags": [
+   "جوجل أدز",
+   "ذكاء اصطناعي",
+   "كلمات مفتاحية",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/google-ads-ai-overviews-match-types/cover.svg",
+  "og": "assets/articles/google-ads-ai-overviews-match-types/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "إعلانك في AI Overviews وAI Mode: Exact وPhrase بيظهروا بس لو الكلمة فيها نية شراء مباشرة",
+    "summary": "صفحة جوجل الرسمية بتقول إن حملات البحث والشوبنج وPerformance Max مؤهلة أوتوماتيك للظهور في AI Overviews وAI Mode. بس الـexact والـphrase match بيتطابقوا مع الاستعلام المباشر بس، مش مع الأسئلة الاستكشافية.",
+    "lang": "ar",
+    "file": "content/articles/google-ads-ai-overviews-match-types.ar.md",
+    "words": 345,
+    "tags": [
+     "جوجل أدز",
+     "ذكاء اصطناعي",
+     "كلمات مفتاحية",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 2
+   }
+  }
+ },
+ {
+  "slug": "google-ads-featured-actions",
+  "date": "2026-12-04",
+  "tags": [
+   "جوجل أدز",
+   "واتساب",
+   "ليدز",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/google-ads-featured-actions/cover.svg",
+  "og": "assets/articles/google-ads-featured-actions/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل بتحط زرار اتصال وواتساب فوق صفحتك: featured actions في Google Ads",
+    "summary": "جوجل فتحت بيتا محدودة لشريط بيظهر جوه تطبيق Google Search للي جاي من إعلانك، فيه اتصال وواتساب وطلب ديمو. بيتفعّل لوحده للحملات المؤهلة، والتحكم فيه من إعدادات الحساب.",
+    "lang": "ar",
+    "file": "content/articles/google-ads-featured-actions.ar.md",
+    "words": 405,
+    "tags": [
+     "جوجل أدز",
+     "واتساب",
+     "ليدز",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 2
+   }
+  }
+ },
+ {
+  "slug": "meta-28-day-app-value-optimization",
+  "date": "2026-12-03",
+  "tags": [
+   "إعلانات ميتا",
+   "إعلانات التطبيقات",
+   "ROAS",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/meta-28-day-app-value-optimization/cover.svg",
+  "og": "assets/articles/meta-28-day-app-value-optimization/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "ميتا بقت تحسّن إعلانات التطبيقات على قيمة 28 يوم: إيه اللي اتغير وإزاي تختبره",
+    "summary": "من 2 ديسمبر، ميتا ضافت نافذة 28 يوم لتحسين قيمة الشراء داخل التطبيق، جنب نافذة الـ 7 أيام. متاحة لحملات أندرويد المؤهلة وiOS في الاختبار.",
+    "lang": "ar",
+    "file": "content/articles/meta-28-day-app-value-optimization.ar.md",
+    "words": 262,
+    "tags": [
+     "إعلانات ميتا",
+     "إعلانات التطبيقات",
+     "ROAS",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 1
+   }
+  }
+ },
+ {
+  "slug": "search-console-generative-ai-reports",
+  "date": "2026-12-03",
+  "tags": [
+   "Search Console",
+   "الذكاء الاصطناعي",
+   "سيو",
+   "تحليلات"
+  ],
+  "cover": "assets/articles/search-console-generative-ai-reports/cover.svg",
+  "og": "assets/articles/search-console-generative-ai-reports/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل هتقولك كام كليك جالك من ذكاء البحث: تحديثات Search Console الجديدة",
+    "summary": "من 1 ديسمبر، تقارير الذكاء الاصطناعي في Search Console بقت بتوريك الكليكات ونسبة النقر، مش الظهور بس. وفيه تقارير لحسابات إنستجرام وتيك توك ويوتيوب وإكس، ومجموعات استعلامات ومجموعات خصائص بتنزل تدريجيًا.",
+    "lang": "ar",
+    "file": "content/articles/search-console-generative-ai-reports.ar.md",
+    "words": 338,
+    "tags": [
+     "Search Console",
+     "الذكاء الاصطناعي",
+     "سيو",
+     "تحليلات"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 2
+   }
+  }
+ },
+ {
+  "slug": "google-ads-demand-gen-minimum-budget",
+  "date": "2026-12-02",
+  "tags": [
+   "Google Ads",
+   "Demand Gen",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/google-ads-demand-gen-minimum-budget/cover.svg",
+  "og": "assets/branding/og.jpg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل قفلت باب الميزانيات الصغيرة: الحد الأدنى بقى 5 دولار في اليوم",
+    "summary": "جوجل حدّدت حد أدنى 5 دولار في اليوم لحملات Demand Gen، والمسودات تحت الرقم ده مش هتتنشر. إيه اللي اتغير، وإيه اللي جوجل مقلتش عنه، وإيه اللي تعمله دلوقتي.",
+    "lang": "ar",
+    "file": "content/articles/google-ads-demand-gen-minimum-budget.ar.md",
+    "words": 668,
+    "tags": [
+     "Google Ads",
+     "Demand Gen",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 4
+   }
+  }
+ },
+ {
+  "slug": "muse-agent-sues-meta",
+  "date": "2026-12-02",
+  "tags": [
+   "وكلاء الذكاء الاصطناعي",
+   "ميتا",
+   "قانون",
+   "بيزنس صغير"
+  ],
+  "cover": "assets/articles/muse-agent-sues-meta/cover.svg",
+  "og": "assets/articles/muse-agent-sues-meta/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "وكيل ذكاء اصطناعي رفع قضية على ميتا: صاحب شركة في ساوث كارولينا ووكيله في محكمة",
+    "summary": "صاحب شركة في ساوث كارولينا أعطى وكيل الذكاء الاصطناعي بتاعه صلاحية صفحاته على فيسبوك. ميتا حسبته اختراق وقفلت الصفحات حوالي أسبوع، والوكيل هو اللي رد ورفع قضية. إيه اللي حصل، وإيه اللي بيفرق لأي حد بيدير بيزنس.",
+    "lang": "ar",
+    "file": "content/articles/muse-agent-sues-meta.ar.md",
+    "words": 457,
+    "tags": [
+     "وكلاء الذكاء الاصطناعي",
+     "ميتا",
+     "قانون",
+     "بيزنس صغير"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "pmax-image-extraction-default",
+  "date": "2026-12-02",
+  "tags": [
+   "Google Ads",
+   "Performance Max",
+   "إعلانات",
+   "تسويق رقمي"
+  ],
+  "cover": "assets/articles/pmax-image-extraction-default/cover.svg",
+  "og": "",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "جوجل هتسحب صور من صفحتك تلقائيًا في Performance Max من 4 ديسمبر",
+    "summary": "من الجمعة 4 ديسمبر 2026، أي حملة Performance Max جديدة هتيجي مفعّل فيها سحب الصور من صفحة الهبوط، حتى لو الخاصية مقفولة على مستوى الحساب. إيه اللي بيتغير، وإيه اللي تشيك عليه قبل الجمعة، وإزاي توقفها لو مش عايزها.",
+    "lang": "ar",
+    "file": "content/articles/pmax-image-extraction-default.ar.md",
+    "words": 599,
+    "tags": [
+     "Google Ads",
+     "Performance Max",
+     "إعلانات",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   }
+  }
+ },
+ {
+  "slug": "foundation-vs-operations",
+  "date": "2026-12-01",
+  "tags": [],
+  "cover": "assets/articles/foundation-vs-operations/cover.svg",
+  "og": "assets/articles/foundation-vs-operations/cover-og.jpg",
+  "platforms": [],
+  "draft": false,
+  "primary": "ar",
+  "langs": {
+   "ar": {
+    "title": "التأسيس مش التشغيل: إزاي تختار باقة حضور رقمي من غير ما تدفع في الاتجاه الغلط",
+    "summary": "ست باقات في عيلتين: تأسيس مرة واحدة وتشغيل شهري. إيه اللي بيتغير بين كل باقة، وإيه اللي مش داخل فيها، والأسئلة اللي تسألها قبل ما تدفع.",
+    "lang": "ar",
+    "file": "content/articles/foundation-vs-operations.ar.md",
+    "words": 893,
+    "tags": [],
+    "byline": "المهندس بلال أيمن أحمد، مؤسس EBAA، مهندس أمن سيبراني وباحث في التسويق الرقمي",
+    "minutes": 5
+   }
+  }
+ }
+]

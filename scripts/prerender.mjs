@@ -13,6 +13,7 @@ const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i
       MKT = J('data/marketing-alexandria-page.json'),
       PRIV = J('data/privacy-page.json'),
       CG = J('data/certificate-groups.json');
+const ST = (() => { try { return J('data/stats.json'); } catch { return null; } })();
 const tl = (v, l) => v && typeof v === 'object' ? (v[l] ?? v.en ?? '') : (v ?? '');
 const ARTS = (() => { try { return J('data/articles.json'); } catch { return []; } })();
 let currentSlug = null;
@@ -47,7 +48,7 @@ const NAV = ['home', 'services', 'information', 'portfolio', 'articles', 'certif
 
 const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
   `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul>`;
-const logoHtml = () => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="lazy" decoding="async"></div>`;
+const logoHtml = (eager) => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="${eager?'eager':'lazy'}" decoding="${eager?'sync':'async'}"${eager?' fetchpriority="high"':''}></div>`;
 
 const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}">${esc(t(P.professionalName))}</a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
   `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
@@ -86,12 +87,48 @@ const shareRowHtml = (a, x) => {
   return `<div class="share"><span class="share-lab">${esc(ui('share'))}</span>${links.map(([l, h]) => `<a class="btn sm" href="${esc(h)}" target="_blank" rel="noopener noreferrer">${l}</a>`).join('')}</div>`;
 };
 
+
+// Home graphic layer: the channel marquee and the dashboard. Both are built from the same
+// data the JS renderer uses, and the counters carry their final value as text so a no-JS
+// reader (and a crawler) sees the real numbers, never a zero.
+const WG = [
+  {id:'channels', type:'channel', h:{en:'Nine Arabic YouTube channels', ar:'تسع قنوات يوتيوب عربية'}},
+  {id:'client-work', type:'project', h:{en:'Client work', ar:'شغل لعملاء'}},
+  {id:'platform', type:'platform', h:{en:'Own platform', ar:'منصة خاصة'}}
+];
+const marqueeHtml = () => {
+  const ch = PR.filter(p => p.type === 'channel');
+  if (!ch.length) return '';
+  const item = p => `<span class="mq-item">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="" loading="lazy" decoding="async">` : ''}<b>${esc(t(p.title))}</b></span>`;
+  return `<div class="marquee" aria-hidden="true"><div class="mq-track">${[...ch, ...ch].map(item).join('')}</div></div>`;
+};
+const STATROWS = [['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
+const dashHtml = () => {
+  if (!ST) return '';
+  const groups = WG.map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length);
+  if (!groups.length) return '';
+  const stats = `<div class="dash">${STATROWS.filter(([k]) => ST[k] != null).map(([k, l]) =>
+    `<div class="stat"><b class="count" data-count="${ST[k]}">${num(ST[k])}</b><span>${esc(ui(l))}</span></div>`).join('')}</div>`;
+  const cards = groups.map(g => `<div class="grid work-grid">${g.items.map(p => {
+    const media = p.thumbnail
+      ? `<div class="work-media"><img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"${p.type === 'channel' ? ' class="sq"' : ''}></div>`
+      : `<div class="work-media"><div class="work-tile" aria-hidden="true"><span>${esc(t(p.title))}</span></div></div>`;
+    const body = `<div class="work-body"><h3>${esc(t(p.title))}</h3><p class="work-meta">${esc([p.role, p.year].filter(Boolean).join(' · '))}</p><p class="mut">${esc(t(p.shortDescription))}</p></div>`;
+    return p.links && p.links.length
+      ? `<a class="card work" href="${esc(p.links[0].url)}" target="_blank" rel="noopener noreferrer">${media}${body}<span class="work-link">${esc(t(p.links[0].label))}</span></a>`
+      : `<article class="card work">${media}${body}</article>`;
+  }).join('')}</div>`).join('');
+  return sec(ui('dashTitle'), `<p class="lead">${esc(ui('dashLead'))}</p>${stats}${cards}<p class="small mut mt">${esc(ui('dashNote'))}</p><p class="mt"><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></p>`);
+};
+
 const pages = {
   home: () => [
     `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
-    sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml()}</div>`),
-    sec(ui('do'), svGrid(), 'paper'),
-    sec(ui('learn'), skGrid(), 'paper'),
+    marqueeHtml(),
+    dashHtml(),
+    sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml(1)}</div>`),
+    sec(ui('do'), svGrid()),
+    sec(ui('learn'), skGrid()),
     sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
   ],
   services: () => [
@@ -111,10 +148,10 @@ const pages = {
     return [
       head(m.h1),
       sec(null, `<p class="lead">${esc(m.lead)}</p><div class="two">${m.intro.map(x => `<p class="big">${esc(x)}</p>`).join('')}</div><div class="cta mt"><a class="btn p" href="${esc(wa)}" target="_blank" rel="noopener noreferrer">${esc(m.ctaBtn)}</a><a class="btn" href="{R}services/">${esc(m.packagesBtn)}</a></div>`),
-      sec(m.servicesTitle, cards(m.services), 'paper'),
+      sec(m.servicesTitle, cards(m.services)),
       sec(m.processTitle, steps(m.process)),
       sec(m.localTitle, `<p class="big">${esc(m.local)}</p>`),
-      sec(m.packagesTitle, `<p class="big">${esc(m.packages)}</p><div class="cta mt"><a class="btn" href="{R}services/">${esc(m.packagesBtn)}</a><a class="btn" href="{R}articles/">${esc(ui('articles'))}</a></div>`, 'paper'),
+      sec(m.packagesTitle, `<p class="big">${esc(m.packages)}</p><div class="cta mt"><a class="btn" href="{R}services/">${esc(m.packagesBtn)}</a><a class="btn" href="{R}articles/">${esc(ui('articles'))}</a></div>`),
       sec(m.faqTitle, faq(m.faq))
     ];
   },
@@ -126,17 +163,44 @@ const pages = {
       sec(null, p.sections.map(x => `<div class="card"><h3>${esc(x.t)}</h3><p class="mut">${esc(x.d)}</p></div>`).join(''))
     ];
   },
-  information: () => [
-    head(ui('information')),
-    sec(ui('about'), `<div class="two"><div class="portrait" style="max-width:300px;margin:auto"><img src="{R}assets/profile/profile-800.webp" alt="${esc(P.fullNameAr || t(P.professionalName))}" width="800" height="800" loading="eager"></div><div><p class="gold">${esc(P.fullNameAr || '')}</p><p class="big">${esc(t(P.bio.long))}</p><p class="mt"><strong>${esc(ui('birthdate'))}: </strong>${esc(t(P.birthDate))}</p><p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></div></div>`),
-    sec(ui('skills'), skGrid(), 'paper'),
-    sec(ui('services'), svGrid())
-  ],
-  portfolio: () => [
-    head(ui('portfolio')),
-    sec(null, PR.length ? `<div class="grid">${PR.map(p => `<a class="card" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${p.thumbnail ? `<img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async">` : ''}<h3>${esc(t(p.title))}</h3><p class="mut">${esc(t(p.shortDescription))}</p></a>`).join('')}</div>` : `<p class="empty">${esc(ui('soon'))}</p>`)
-  ],
-
+  information: () => {
+    const A = (P.about && (P.about[lang] || P.about.en)) || null;
+    if (!A) return [head(ui('information')), sec(ui('about'), `<p class="big">${esc(t(P.bio.long))}</p>`), sec(ui('skills'), skGrid()), sec(ui('services'), svGrid())];
+    const meta = (A.sections.find(s => s.meta && s.meta.length) || {}).meta || [];
+    const profSec = A.sections.find(s => s.profiles && s.profiles.length) || null;
+    const blocks = A.sections.filter(s => s.p && s.p.length);
+    const val = v => /^https?:/.test(v) ? `<a href="${esc(v)}" dir="ltr">${esc(v.replace(/^https?:\/\//, ''))}</a>`
+      : /@/.test(v) ? `<a href="mailto:${esc(v)}" dir="ltr">${esc(v)}</a>` : esc(v);
+    const aside = `<aside class="about-aside"><figure class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager"></figure>`
+      + (meta.length ? `<dl class="about-meta">${meta.map(m => `<div><dt>${esc(m.label)}</dt><dd>${val(m.value)}</dd></div>`).join('')}</dl>` : '')
+      + (profSec ? `<div class="about-profiles"><h2 class="small">${esc(profSec.h)}</h2><ul>${profSec.profiles.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join('')}</ul></div>` : '')
+      + `<p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></aside>`;
+    const body = `<div class="about-body">${A.intro.map(x => `<p class="lead">${esc(x)}</p>`).join('')}${blocks.map(s => `<section class="about-block"><h2>${esc(s.h)}</h2>${s.p.map(x => `<p>${esc(x)}</p>`).join('')}</section>`).join('')}</div>`;
+    return [head(A.heading), `<section class="sec about"><div class="wrap about-in">${aside}${body}</div></section>`, sec(ui('skills'), skGrid()), sec(ui('services'), svGrid())];
+  },
+  portfolio: () => {
+    const groups = [
+      {id:'channels', type:'channel', h:{en:'Nine Arabic YouTube channels', ar:'تسع قنوات يوتيوب عربية'}, n:{en:'Owned and produced inside the EBAA network: idea, script, voice, illustration and publishing.', ar:'ملكي ومن إنتاج شبكة EBAA: الفكرة والكتابة والصوت والرسم والنشر.'}},
+      {id:'client-work', type:'project', h:{en:'Client work', ar:'شغل لعملاء'}, n:{en:'Brand identity design, delivered and published for the client.', ar:'تصميم هوية بصرية، اتسلّم واتنشر للعميل.'}},
+      {id:'platform', type:'platform', h:{en:'Own platform', ar:'منصة خاصة'}, n:{en:'Built and run for my own work.', ar:'بناها وبدير عليها شغله.'}}
+    ].map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length);
+    const media = p => p.thumbnail
+      ? `<div class="work-media"><img src="{R}${esc(p.thumbnail)}" alt="${esc(t(p.title))}" loading="lazy" decoding="async"${p.type === 'channel' ? ' class="sq"' : ''}></div>`
+      : `<div class="work-media"><div class="work-tile" aria-hidden="true"><span>${esc(t(p.title))}</span></div></div>`;
+    const body = p => `<div class="work-body"><h3>${esc(t(p.title))}</h3><p class="work-meta">${esc([p.role, p.year].filter(Boolean).join(' · '))}</p><p class="mut">${esc(t(p.shortDescription))}</p></div>`;
+    const card = p => {
+      const inner = `${media(p)}${body(p)}`;
+      if (p.links && p.links.length) return `<a class="card work" href="${esc(p.links[0].url)}" target="_blank" rel="noopener noreferrer">${inner}<span class="work-link">${esc(t(p.links[0].label))}</span></a>`;
+      if (p.type === 'project') return `<a class="card work" href="{R}portfolio/?p=${encodeURIComponent(p.slug)}">${inner}<span class="work-link">${esc(ui('overview'))}</span></a>`;
+      return `<article class="card work">${inner}</article>`;
+    };
+    const nav = groups.length > 1 ? `<nav class="work-nav" aria-label="${esc(ui('portfolio'))}">${groups.map(g => `<a href="#${g.id}">${esc(t(g.h))}</a>`).join('')}</nav>` : '';
+    return [
+      head(ui('portfolio')),
+      sec(null, `<div class="work-intro"><p class="lead">${esc(t({en:'Work I own and work I was commissioned for. Every item below is mine or was delivered by me; nothing here is a sample.', ar:'شغل أملكه وشغل اتعملت عليه. كل حاجة تحت دي شغلي أو سلّمتها بنفسي، ومفيش نماذج وهمية.'}))}</p>${nav}</div>`),
+      ...groups.map(g => `<section class="sec work-group" id="${g.id}"><div class="wrap"><div class="group-head"><h2>${esc(t(g.h))}</h2><p class="mut">${esc(t(g.n))}</p></div><div class="grid work-grid">${g.items.map(card).join('')}</div></div></section>`)
+    ];
+  },
   articles: () => {
     const list = ARTS.length ? `<div class="art-list">${ARTS.map(artCardHtml).join('')}</div>` : `<p class="empty">${esc(ui('noArticles'))}</p>`;
     return [head(ui('articles')), sec(null, `<p class="lead">${esc(ui('articlesIntro'))}</p>` + list)];
