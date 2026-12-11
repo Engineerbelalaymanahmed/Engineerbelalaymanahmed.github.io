@@ -1,0 +1,1382 @@
+{
+  "meta": {
+    "brand": {
+      "en": "EBAA Digital",
+      "ar": "EBAA Digital"
+    },
+    "title": {
+      "en": "Service catalog and pricing 2027",
+      "ar": "دليل الخدمات والتسعير 2027"
+    },
+    "lead": {
+      "en": "Every service I offer in one place: 61 services across seven sections, each with a starting price and a pricing method. The six packages below stay exactly as they are; the catalog widens the choice for anyone who needs a single service instead of a full package.",
+      "ar": "كل خدمة بقدمها في مكان واحد: 61 خدمة موزعة على سبعة أقسام، ولكل خدمة سعر بداية وطريقة تسعير واضحة. الباقات الست اللي تحت تفضل زي ما هي بالضبط، والكتالوج بيوسّع الاختيار لأي حد محتاج خدمة واحدة بدل باقة كاملة."
+    },
+    "summary": {
+      "en": "61 services · 7 sections",
+      "ar": "61 خدمة · 7 أقسام"
+    },
+    "searchLabel": {
+      "en": "Search the catalog",
+      "ar": "ابحث في دليل الخدمات"
+    },
+    "allCats": {
+      "en": "All sections",
+      "ar": "كل الأقسام"
+    },
+    "allModels": {
+      "en": "Any pricing method",
+      "ar": "أي طريقة تسعير"
+    },
+    "noResults": {
+      "en": "No service matches this search.",
+      "ar": "مفيش خدمة مطابقة للبحث ده."
+    },
+    "order": {
+      "en": "Request this service",
+      "ar": "اطلب الخدمة"
+    },
+    "rulesTitle": {
+      "en": "Pricing rules",
+      "ar": "قواعد التسعير العامة"
+    },
+    "termsTitle": {
+      "en": "Terms of delivery",
+      "ar": "شروط تنفيذ الخدمات"
+    },
+    "priceNote": {
+      "en": "Prices are in Egyptian pounds (EGP) and are starting prices, not final prices.",
+      "ar": "الأسعار بالجنيه المصري، وهي أسعار بداية وليست أسعارًا نهائية."
+    }
+  },
+  "models": {
+    "once": {
+      "en": "One-time",
+      "ar": "مرة واحدة"
+    },
+    "monthly": {
+      "en": "Monthly",
+      "ar": "شهري"
+    },
+    "percent": {
+      "en": "% of ad spend",
+      "ar": "نسبة من الإنفاق"
+    },
+    "project": {
+      "en": "Per project",
+      "ar": "حسب المشروع"
+    }
+  },
+  "rules": [
+    {
+      "en": "The prices listed are starting prices for the scope described for each service.",
+      "ar": "الأسعار المذكورة هي أسعار بداية للنطاق المحدد في وصف كل خدمة."
+    },
+    {
+      "en": "Any expansion in the number of pages, accounts, products or working hours is priced separately.",
+      "ar": "أي توسع في عدد الصفحات أو الحسابات أو المنتجات أو ساعات العمل يُسعّر بصورة مستقلة."
+    },
+    {
+      "en": "Ad budgets, hosting, domains, subscriptions, licenses, external photography, printing and third-party fees are not included unless stated explicitly.",
+      "ar": "ميزانيات الإعلانات، الاستضافة، النطاقات، الاشتراكات، التراخيص، التصوير الخارجي، الطباعة، وأجور الأطراف الثالثة غير مشمولة إلا إذا ذُكر ذلك صراحة."
+    },
+    {
+      "en": "No additional work outside the agreed scope is carried out without the client's approval.",
+      "ar": "لا تُنفّذ أعمال إضافية خارج نطاق الاتفاق دون موافقة العميل."
+    },
+    {
+      "en": "Prices do not include VAT where it is legally due.",
+      "ar": "الأسعار لا تشمل ضريبة القيمة المضافة إن كانت مستحقة قانونًا."
+    },
+    {
+      "en": "Services that need an initial review or analysis get a final quote once the scope is defined.",
+      "ar": "الخدمات التي تتطلب معاينة أو تحليلًا أوليًا تحصل على عرض سعر نهائي بعد تحديد النطاق."
+    }
+  ],
+  "terms": [
+    {
+      "en": "Work starts after the scope, the price and the delivery date are approved.",
+      "ar": "يبدأ التنفيذ بعد اعتماد نطاق العمل والسعر وموعد التسليم."
+    },
+    {
+      "en": "The number of edits and revisions is set in the quote.",
+      "ar": "تُحدد عدد التعديلات والمراجعات في عرض السعر."
+    },
+    {
+      "en": "Ongoing services are billed monthly.",
+      "ar": "الخدمات المستمرة تُحاسب شهريًا."
+    },
+    {
+      "en": "One-off services are billed per project or deliverable.",
+      "ar": "الخدمات المنفردة تُحاسب حسب المشروع أو المخرج."
+    },
+    {
+      "en": "Ad costs are paid directly to the platforms or under a clear written agreement.",
+      "ar": "تُدفع تكاليف الإعلانات مباشرة للمنصات أو وفق اتفاق مكتوب واضح."
+    },
+    {
+      "en": "Prices do not include third-party costs or paid tools unless stated explicitly.",
+      "ar": "لا تشمل الأسعار تكاليف الأطراف الثالثة أو الأدوات المدفوعة إلا بنص صريح."
+    },
+    {
+      "en": "All security services require clear written authorization and a defined testing scope.",
+      "ar": "جميع الخدمات الأمنية تتطلب تفويضًا كتابيًا واضحًا ونطاق اختبار محددًا."
+    },
+    {
+      "en": "OSINT research does not include any unauthorized access or obtaining private data by unlawful means.",
+      "ar": "لا تشمل أبحاث OSINT أي وصول غير مصرح به أو الحصول على بيانات خاصة بطرق غير قانونية."
+    },
+    {
+      "en": "The price of large or complex work is set after studying the requirements.",
+      "ar": "يُحدد سعر الأعمال الكبيرة أو المعقدة بعد دراسة المتطلبات."
+    },
+    {
+      "en": "A starting price on this site is never a final price for every project.",
+      "ar": "لا يجوز للموقع عرض سعر بداية على أنه سعر نهائي لكل المشروعات."
+    }
+  ],
+  "launchNote": {
+    "en": "This is a proposed launch price list. It should be reviewed against time, delivery, tax and operating costs before it is adopted commercially as final.",
+    "ar": "دي قائمة أسعار إطلاق مقترحة، ولازم تراجع مقابل تكلفة الوقت والتنفيذ والضرائب والتشغيل قبل اعتمادها تجاريًا بصورة نهائية."
+  },
+  "categories": [
+    {
+      "id": "performance",
+      "num": "01",
+      "title": {
+        "ar": "التسويق الإعلاني وإدارة الحملات",
+        "en": "Performance marketing and advertising"
+      },
+      "services": [
+        {
+          "n": 1,
+          "id": "paid-advertising-management",
+          "cat": "performance",
+          "model": "percent",
+          "name": {
+            "ar": "إدارة الحملات الإعلانية المدفوعة",
+            "en": "Paid Advertising Management"
+          },
+          "desc": {
+            "ar": "إدارة الحملات الإعلانية على Meta وGoogle وTikTok والمنصات المتاحة، بدءًا من التخطيط وإعداد الجمهور وحتى متابعة الأداء والتحسين المستمر وإعداد التقارير.",
+            "en": "Managing paid campaigns on Meta, Google, TikTok and the other available platforms, from planning and audience setup through performance monitoring, continuous optimization and reporting."
+          },
+          "price": {
+            "ar": "20% من الإنفاق الإعلاني المُدار، ويمكن أن يصل إلى 25% للحملات ذات الإدارة والتحليل المكثف.",
+            "en": "20% of managed ad spend, up to 25% for campaigns that need intensive management and analysis."
+          },
+          "notes": [
+            {
+              "ar": "الحد الأدنى المقترح لأتعاب الإدارة: 2,000 جنيه للحملة/الشهر.",
+              "en": "Suggested minimum management fee: EGP 2,000 per campaign per month."
+            },
+            {
+              "ar": "ميزانية الإعلان تُدفع بشكل منفصل للمنصة.",
+              "en": "The ad budget is paid separately to the platform."
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "id": "advertising-account-setup",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "إعداد الحسابات الإعلانية",
+            "en": "Advertising Account Setup"
+          },
+          "desc": {
+            "ar": "إنشاء أو تنظيم الحسابات الإعلانية، وضبط صلاحيات الوصول، وربط صفحات التواصل والأصول التجارية وإعداد الهيكل الأساسي للحساب.",
+            "en": "Creating or organizing ad accounts, setting access permissions, connecting social pages and business assets, and building the account's basic structure."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 3,
+          "id": "advertising-account-audit",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "تدقيق الحسابات الإعلانية",
+            "en": "Advertising Account Audit"
+          },
+          "desc": {
+            "ar": "مراجعة إعدادات الحساب والحملات السابقة، وتحليل الجمهور والإنفاق والنتائج، وتحديد مصادر الهدر والمشكلات مع تقديم تقرير وتوصيات عملية.",
+            "en": "Reviewing the account settings and past campaigns, analyzing audience, spend and results, and identifying sources of waste and problems, with a report and practical recommendations."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه للحساب.",
+            "en": "From EGP 1,500 per account."
+          },
+          "notes": []
+        },
+        {
+          "n": 4,
+          "id": "campaign-strategy-planning",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "إعداد استراتيجية الحملات الإعلانية",
+            "en": "Campaign Strategy & Planning"
+          },
+          "desc": {
+            "ar": "إعداد خطة إعلانية تتضمن الأهداف والجمهور والمنصات والرسائل الإعلانية وتوزيع الميزانية ومؤشرات قياس الأداء.",
+            "en": "An advertising plan covering objectives, audience, platforms, ad messaging, budget allocation and performance indicators."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 5,
+          "id": "retargeting-campaigns",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "حملات إعادة استهداف الجمهور",
+            "en": "Retargeting Campaigns"
+          },
+          "desc": {
+            "ar": "إعداد حملات تستهدف زوار المواقع والمتفاعلين والعملاء السابقين والجمهور الذي أبدى اهتمامًا بالمنتج أو الخدمة.",
+            "en": "Setting up campaigns that target site visitors, engagers, past customers and the audience that showed interest in the product or service."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه إعدادًا، وتُحسب الإدارة المستمرة منفصلة.",
+            "en": "From EGP 1,500 for setup; ongoing management is priced separately."
+          },
+          "notes": []
+        },
+        {
+          "n": 6,
+          "id": "conversion-tracking-setup",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "إعداد أنظمة تتبع التحويلات",
+            "en": "Conversion Tracking Setup"
+          },
+          "desc": {
+            "ar": "إعداد أدوات تتبع النتائج والتحويلات، وربط Pixel وConversions API وGoogle Analytics 4 وGoogle Tag Manager وفق توافق الموقع والمنصة.",
+            "en": "Setting up the tools that track results and conversions, connecting Pixel, the Conversions API, Google Analytics 4 and Google Tag Manager as the site and the platform allow."
+          },
+          "price": {
+            "ar": "يبدأ من 2,500 جنيه.",
+            "en": "From EGP 2,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 7,
+          "id": "lead-generation-optimization",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "تحسين حملات جمع العملاء المحتملين",
+            "en": "Lead Generation Optimization"
+          },
+          "desc": {
+            "ar": "تحسين نماذج جمع بيانات العملاء، واختبار الرسائل والجمهور، وتقليل تكلفة العميل المحتمل وتحسين جودة البيانات.",
+            "en": "Improving the lead capture forms, testing messaging and audiences, lowering the cost per lead and improving data quality."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 8,
+          "id": "conversion-rate-optimization-cro",
+          "cat": "performance",
+          "model": "once",
+          "name": {
+            "ar": "تحسين معدل التحويل",
+            "en": "Conversion Rate Optimization (CRO)"
+          },
+          "desc": {
+            "ar": "تحليل رحلة العميل وصفحات الهبوط ونقاط التسرب، وتقديم تحسينات على تجربة المستخدم والمحتوى والدعوات لاتخاذ الإجراء.",
+            "en": "Analyzing the customer journey, the landing pages and the drop-off points, and proposing improvements to the user experience, the content and the calls to action."
+          },
+          "price": {
+            "ar": "يبدأ من 3,000 جنيه للمراجعة والتحليل.",
+            "en": "From EGP 3,000 for the review and analysis."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "branding",
+      "num": "02",
+      "title": {
+        "ar": "الهوية التجارية والتصميم الإبداعي",
+        "en": "Branding and creative design"
+      },
+      "services": [
+        {
+          "n": 9,
+          "id": "logo-design",
+          "cat": "branding",
+          "model": "once",
+          "name": {
+            "ar": "تصميم شعار احترافي",
+            "en": "Logo Design"
+          },
+          "desc": {
+            "ar": "تصميم شعار أصلي يعكس نشاط العلامة التجارية، مع تقديم نسخ مناسبة للاستخدام الرقمي والطباعة.",
+            "en": "An original logo that reflects the business, delivered in versions suited to digital use and to print."
+          },
+          "price": {
+            "ar": "يبدأ من 1,200 جنيه.",
+            "en": "From EGP 1,200."
+          },
+          "notes": []
+        },
+        {
+          "n": 10,
+          "id": "brand-identity-design",
+          "cat": "branding",
+          "model": "once",
+          "name": {
+            "ar": "تصميم الهوية البصرية المتكاملة",
+            "en": "Brand Identity Design"
+          },
+          "desc": {
+            "ar": "بناء نظام بصري للعلامة التجارية يشمل الشعار والألوان والخطوط والعناصر المساعدة وتطبيقات الهوية الأساسية.",
+            "en": "A visual system for the brand covering the logo, colors, typefaces, supporting elements and the core identity applications."
+          },
+          "price": {
+            "ar": "يبدأ من 5,250 جنيه.",
+            "en": "From EGP 5,250."
+          },
+          "notes": []
+        },
+        {
+          "n": 11,
+          "id": "brand-strategy",
+          "cat": "branding",
+          "model": "once",
+          "name": {
+            "ar": "استراتيجية العلامة التجارية",
+            "en": "Brand Strategy"
+          },
+          "desc": {
+            "ar": "تحليل النشاط والجمهور والمنافسين، وتحديد التموضع والقيمة المقترحة والشخصية ونبرة التواصل والاتجاه الاستراتيجي للعلامة.",
+            "en": "Analyzing the business, audience and competitors, and defining the positioning, the value proposition, the personality, the tone of voice and the strategic direction."
+          },
+          "price": {
+            "ar": "يبدأ من 3,000 جنيه.",
+            "en": "From EGP 3,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 12,
+          "id": "brand-guidelines",
+          "cat": "branding",
+          "model": "once",
+          "name": {
+            "ar": "دليل استخدام الهوية البصرية",
+            "en": "Brand Guidelines"
+          },
+          "desc": {
+            "ar": "إعداد دليل منظم يوضح قواعد استخدام الشعار والألوان والخطوط والمساحات والنسخ المختلفة وتطبيقات الهوية.",
+            "en": "An organized guide setting the rules for using the logo, colors, typefaces, clear space, the different versions and the identity applications."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 13,
+          "id": "social-media-design",
+          "cat": "branding",
+          "model": "project",
+          "name": {
+            "ar": "تصميم منشورات التواصل الاجتماعي",
+            "en": "Social Media Design"
+          },
+          "desc": {
+            "ar": "تصميم منشورات ثابتة ومواد بصرية متوافقة مع هوية النشاط والمنصة والجمهور المستهدف.",
+            "en": "Static posts and visual assets that fit the business identity, the platform and the target audience."
+          },
+          "price": {
+            "ar": "يبدأ من 150 جنيهًا للتصميم الواحد.",
+            "en": "From EGP 150 per design."
+          },
+          "notes": []
+        },
+        {
+          "n": 14,
+          "id": "advertising-creatives",
+          "cat": "branding",
+          "model": "project",
+          "name": {
+            "ar": "تصميم المواد الإعلانية",
+            "en": "Advertising Creatives"
+          },
+          "desc": {
+            "ar": "إنتاج تصميمات إعلانية مخصصة للحملات المدفوعة، مع مراعاة الرسالة التسويقية والهدف الإعلاني وتوافق المقاسات.",
+            "en": "Ad designs built for paid campaigns, respecting the marketing message, the campaign goal and the required sizes."
+          },
+          "price": {
+            "ar": "يبدأ من 200 جنيه للتصميم الواحد.",
+            "en": "From EGP 200 per design."
+          },
+          "notes": []
+        },
+        {
+          "n": 15,
+          "id": "presentation-design",
+          "cat": "branding",
+          "model": "project",
+          "name": {
+            "ar": "تصميم العروض التقديمية",
+            "en": "Presentation Design"
+          },
+          "desc": {
+            "ar": "إعداد عروض احترافية للشركات والمشروعات والمبيعات والاجتماعات والعروض الاستثمارية.",
+            "en": "Professional presentations for companies, projects, sales, meetings and investor pitches."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا للعرض الصغير حتى 10 شرائح.",
+            "en": "From EGP 750 for a small deck of up to 10 slides."
+          },
+          "notes": []
+        },
+        {
+          "n": 16,
+          "id": "marketing-materials-design",
+          "cat": "branding",
+          "model": "project",
+          "name": {
+            "ar": "تصميم المواد التسويقية والمطبوعات",
+            "en": "Marketing Materials Design"
+          },
+          "desc": {
+            "ar": "تصميم البروشورات والمنيوهات والفلايرات واللافتات والكروت والمواد التعريفية.",
+            "en": "Brochures, menus, flyers, signage, cards and introductory material."
+          },
+          "price": {
+            "ar": "يبدأ من 250 جنيهًا للتصميم الواحد.",
+            "en": "From EGP 250 per design."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "num": "03",
+      "title": {
+        "ar": "صناعة المحتوى والتصوير والإنتاج المرئي",
+        "en": "Content, photography and video production"
+      },
+      "services": [
+        {
+          "n": 17,
+          "id": "marketing-content-writing",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "كتابة المحتوى التسويقي",
+            "en": "Marketing Content Writing"
+          },
+          "desc": {
+            "ar": "كتابة النصوص التسويقية للمنشورات والإعلانات وصفحات الخدمات والمنتجات، مع مراعاة الجمهور والهدف ونبرة العلامة التجارية.",
+            "en": "Marketing copy for posts, ads and service or product pages, written for the audience, the goal and the brand's tone of voice."
+          },
+          "price": {
+            "ar": "يبدأ من 150 جنيهًا للنص القصير.",
+            "en": "From EGP 150 for a short piece."
+          },
+          "notes": []
+        },
+        {
+          "n": 18,
+          "id": "content-strategy",
+          "cat": "content",
+          "model": "once",
+          "name": {
+            "ar": "إعداد استراتيجية المحتوى",
+            "en": "Content Strategy"
+          },
+          "desc": {
+            "ar": "تحديد محاور المحتوى والجمهور والأهداف والرسائل الأساسية وأفكار المنشورات وآلية توزيع المحتوى.",
+            "en": "Defining the content pillars, the audience, the objectives, the core messages, the post ideas and how the content is distributed."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 19,
+          "id": "reels-shorts-editing",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "مونتاج الفيديوهات القصيرة",
+            "en": "Reels & Shorts Editing"
+          },
+          "desc": {
+            "ar": "مونتاج الفيديوهات الرأسية المناسبة لـ Reels وTikTok وShorts، مع القص والانتقالات والنصوص والترجمة والمؤثرات الأساسية.",
+            "en": "Editing vertical videos for Reels, TikTok and Shorts, with cuts, transitions, on-screen text, subtitles and basic effects."
+          },
+          "price": {
+            "ar": "يبدأ من 350 جنيهًا للفيديو.",
+            "en": "From EGP 350 per video."
+          },
+          "notes": []
+        },
+        {
+          "n": 20,
+          "id": "commercial-video-editing",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "مونتاج الفيديوهات الإعلانية",
+            "en": "Commercial Video Editing"
+          },
+          "desc": {
+            "ar": "تحرير وإخراج الفيديوهات التسويقية والإعلانية، وتنظيم المشاهد والصوت والإيقاع البصري بما يخدم الرسالة الإعلانية.",
+            "en": "Editing and finishing marketing and advertising videos, arranging the shots, the sound and the visual pacing to serve the advertising message."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا للفيديو.",
+            "en": "From EGP 750 per video."
+          },
+          "notes": []
+        },
+        {
+          "n": 21,
+          "id": "product-photography",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "تصوير المنتجات",
+            "en": "Product Photography"
+          },
+          "desc": {
+            "ar": "تصوير المنتجات بطريقة مناسبة للمتاجر الإلكترونية والإعلانات وكتالوجات المنتجات.",
+            "en": "Product photography suited to online stores, advertising and product catalogs."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه لجلسة تصوير صغيرة، دون تكاليف الانتقال أو الاستوديو الخارجي.",
+            "en": "From EGP 1,500 for a small session, excluding travel and external studio costs."
+          },
+          "notes": []
+        },
+        {
+          "n": 22,
+          "id": "commercial-photography",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "التصوير التجاري",
+            "en": "Commercial Photography"
+          },
+          "desc": {
+            "ar": "تصوير الأنشطة التجارية والمنتجات والخدمات والمواقع والأماكن لاستخدام الصور في الحملات والمواد التسويقية.",
+            "en": "Photographing businesses, products, services, sites and locations for use in campaigns and marketing material."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه للجلسة.",
+            "en": "From EGP 2,000 per session."
+          },
+          "notes": []
+        },
+        {
+          "n": 23,
+          "id": "video-production",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "إنتاج الفيديوهات التجارية",
+            "en": "Video Production"
+          },
+          "desc": {
+            "ar": "التخطيط للفيديو وتصويره وإخراجه ومونتاجه وفق فكرة ورسالة تسويقية محددة.",
+            "en": "Planning, shooting, directing and editing a video around a defined marketing idea and message."
+          },
+          "price": {
+            "ar": "يبدأ من 3,000 جنيه للمشروع البسيط، بعد تحديد التصوير والمعدات والموقع والمدة.",
+            "en": "From EGP 3,000 for a simple project, once the filming, the equipment, the location and the duration are defined."
+          },
+          "notes": []
+        },
+        {
+          "n": 24,
+          "id": "ugc-production-management",
+          "cat": "content",
+          "model": "project",
+          "name": {
+            "ar": "إدارة إنتاج محتوى UGC",
+            "en": "UGC Production Management"
+          },
+          "desc": {
+            "ar": "تخطيط محتوى المستخدمين والمبدعين، وإعداد الأفكار والسيناريوهات وتنظيم الإنتاج والتسليم.",
+            "en": "Planning creator and user-generated content, preparing the ideas and scripts, and organizing production and delivery."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه لأتعاب التخطيط والإدارة، وأجور صناع المحتوى منفصلة.",
+            "en": "From EGP 1,500 for the planning and management fee; creator fees are separate."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "num": "04",
+      "title": {
+        "ar": "إدارة المنصات والتشغيل الرقمي",
+        "en": "Social media and digital operations"
+      },
+      "services": [
+        {
+          "n": 25,
+          "id": "social-media-account-setup",
+          "cat": "social",
+          "model": "once",
+          "name": {
+            "ar": "تأسيس حسابات التواصل الاجتماعي",
+            "en": "Social Media Account Setup"
+          },
+          "desc": {
+            "ar": "إنشاء وتجهيز الحسابات التجارية، وضبط بياناتها وصورها وروابطها الأساسية وربطها بالأصول الرقمية المناسبة.",
+            "en": "Creating and preparing the business accounts, setting their details, images and main links, and connecting them to the right digital assets."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه لحزمة تأسيس محدودة.",
+            "en": "From EGP 1,000 for a limited setup bundle."
+          },
+          "notes": []
+        },
+        {
+          "n": 26,
+          "id": "social-media-account-audit",
+          "cat": "social",
+          "model": "once",
+          "name": {
+            "ar": "تدقيق حسابات التواصل الاجتماعي",
+            "en": "Social Media Account Audit"
+          },
+          "desc": {
+            "ar": "مراجعة الحسابات من حيث الهوية والمحتوى والبيانات والتفاعل والاتساق، وتقديم تقرير بالتوصيات.",
+            "en": "Reviewing the accounts for identity, content, profile data, engagement and consistency, with a report of recommendations."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه.",
+            "en": "From EGP 1,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 27,
+          "id": "community-management",
+          "cat": "social",
+          "model": "monthly",
+          "name": {
+            "ar": "إدارة المجتمعات والتفاعل",
+            "en": "Community Management"
+          },
+          "desc": {
+            "ar": "متابعة التعليقات والرسائل والتفاعلات وتنظيم الردود وتصعيد الحالات التي تحتاج إلى تدخل العميل.",
+            "en": "Monitoring comments, messages and interactions, organizing the replies and escalating the cases that need the client's input."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه شهريًا لحساب واحد بنطاق عمل محدد.",
+            "en": "From EGP 2,000 per month for one account within a defined scope."
+          },
+          "notes": []
+        },
+        {
+          "n": 28,
+          "id": "social-media-content-scheduling",
+          "cat": "social",
+          "model": "monthly",
+          "name": {
+            "ar": "جدولة ونشر المحتوى",
+            "en": "Social Media Content Scheduling"
+          },
+          "desc": {
+            "ar": "تنظيم تقويم النشر وتجهيز وجدولة المحتوى على المنصات المتفق عليها.",
+            "en": "Organizing the publishing calendar and preparing and scheduling the content on the agreed platforms."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه شهريًا.",
+            "en": "From EGP 1,000 per month."
+          },
+          "notes": []
+        },
+        {
+          "n": 29,
+          "id": "influencer-marketing-management",
+          "cat": "social",
+          "model": "project",
+          "name": {
+            "ar": "إدارة حملات التسويق عبر المؤثرين",
+            "en": "Influencer Marketing Management"
+          },
+          "desc": {
+            "ar": "البحث عن المؤثرين المناسبين، ومراجعة الجمهور والتفاوض والتنسيق ومتابعة تنفيذ التعاون وقياس النتائج.",
+            "en": "Finding the suitable influencers, reviewing their audiences, negotiating, coordinating the collaboration, following up its delivery and measuring the results."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه لأتعاب الإدارة، دون أجر المؤثر.",
+            "en": "From EGP 2,000 for the management fee, excluding the influencer's fee."
+          },
+          "notes": []
+        },
+        {
+          "n": 30,
+          "id": "email-marketing",
+          "cat": "social",
+          "model": "once",
+          "name": {
+            "ar": "التسويق عبر البريد الإلكتروني",
+            "en": "Email Marketing"
+          },
+          "desc": {
+            "ar": "إعداد حملات البريد الإلكتروني، وتصميم الرسائل وتنظيم القوائم وقياس الفتح والنقر والتحويل.",
+            "en": "Setting up email campaigns, designing the messages, organizing the lists and measuring opens, clicks and conversions."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه لإعداد الحملة.",
+            "en": "From EGP 1,500 for campaign setup."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "num": "05",
+      "title": {
+        "ar": "المواقع والحلول الرقمية والظهور في محركات البحث",
+        "en": "SEO, websites and digital solutions"
+      },
+      "services": [
+        {
+          "n": 31,
+          "id": "seo-audit",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "التدقيق الشامل لمحركات البحث",
+            "en": "SEO Audit"
+          },
+          "desc": {
+            "ar": "مراجعة بنية الموقع والمحتوى والأداء التقني والفهرسة والكلمات المفتاحية، مع تقرير بالأولويات والتحسينات.",
+            "en": "Reviewing the site structure, the content, the technical performance, the indexing and the keywords, with a report of priorities and fixes."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 32,
+          "id": "seo-management",
+          "cat": "web",
+          "model": "monthly",
+          "name": {
+            "ar": "إدارة تحسين محركات البحث",
+            "en": "SEO Management"
+          },
+          "desc": {
+            "ar": "تحسين الموقع والمحتوى والكلمات المفتاحية والفهرسة والأداء ومتابعة النتائج بصورة دورية.",
+            "en": "Improving the site, the content, the keywords, the indexing and the performance, and following the results on a regular basis."
+          },
+          "price": {
+            "ar": "يبدأ من 2,250 جنيه شهريًا لنطاق صغير ومحدد.",
+            "en": "From EGP 2,250 per month for a small, defined scope."
+          },
+          "notes": []
+        },
+        {
+          "n": 33,
+          "id": "local-seo",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "تحسين الظهور في نتائج البحث المحلية",
+            "en": "Local SEO"
+          },
+          "desc": {
+            "ar": "تحسين الظهور المحلي للنشاط التجاري، وتنظيم بيانات النشاط وإدارة عناصر حضوره على منصات البحث المحلية.",
+            "en": "Improving the local visibility of the business, organizing its business details and managing its presence on the local search platforms."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 34,
+          "id": "landing-page-development",
+          "cat": "web",
+          "model": "project",
+          "name": {
+            "ar": "تصميم وتطوير صفحات الهبوط",
+            "en": "Landing Page Development"
+          },
+          "desc": {
+            "ar": "إنشاء صفحة مخصصة لتحويل الزوار إلى عملاء محتملين أو مشترين، مع تصميم متجاوب ونموذج تواصل ودعوات واضحة لاتخاذ الإجراء.",
+            "en": "A dedicated page built to turn visitors into leads or buyers, with a responsive design, a contact form and clear calls to action."
+          },
+          "price": {
+            "ar": "يبدأ من 6,000 جنيه.",
+            "en": "From EGP 6,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 35,
+          "id": "business-website-development",
+          "cat": "web",
+          "model": "project",
+          "name": {
+            "ar": "تصميم وتطوير المواقع التعريفية",
+            "en": "Business Website Development"
+          },
+          "desc": {
+            "ar": "إنشاء موقع احترافي للشركات والأنشطة التجارية يتضمن الصفحات التعريفية والخدمات ووسائل التواصل ونموذج الاستفسار.",
+            "en": "A professional site for companies and businesses with introduction pages, services, contact channels and an enquiry form."
+          },
+          "price": {
+            "ar": "يبدأ من 6,000 جنيه للموقع البسيط ذي النطاق المحدد.",
+            "en": "From EGP 6,000 for a simple site with a defined scope."
+          },
+          "notes": []
+        },
+        {
+          "n": 36,
+          "id": "e-commerce-website-development",
+          "cat": "web",
+          "model": "project",
+          "name": {
+            "ar": "تصميم وتطوير المتاجر الإلكترونية",
+            "en": "E-commerce Website Development"
+          },
+          "desc": {
+            "ar": "إنشاء متجر إلكتروني يعرض المنتجات وينظم الطلبات ويدعم التكاملات المتفق عليها للدفع والشحن.",
+            "en": "An online store that displays the products, organizes the orders and supports the agreed payment and shipping integrations."
+          },
+          "price": {
+            "ar": "يبدأ من 11,250 جنيهًا للمتجر البسيط باستخدام نظام جاهز.",
+            "en": "From EGP 11,250 for a simple store built on a ready-made system."
+          },
+          "notes": []
+        },
+        {
+          "n": 37,
+          "id": "website-maintenance",
+          "cat": "web",
+          "model": "monthly",
+          "name": {
+            "ar": "صيانة المواقع الإلكترونية",
+            "en": "Website Maintenance"
+          },
+          "desc": {
+            "ar": "تحديث الموقع ومراجعة النسخ الاحتياطية والإضافات وإصلاح الأعطال البسيطة ومتابعة التشغيل.",
+            "en": "Updating the site, checking the backups and the add-ons, fixing minor faults and monitoring that it runs."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه شهريًا.",
+            "en": "From EGP 1,000 per month."
+          },
+          "notes": []
+        },
+        {
+          "n": 38,
+          "id": "domain-hosting-setup",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "إعداد النطاق والاستضافة",
+            "en": "Domain & Hosting Setup"
+          },
+          "desc": {
+            "ar": "ربط النطاق بالاستضافة وإعداد DNS وSSL وإعدادات التشغيل الأساسية.",
+            "en": "Connecting the domain to the hosting and setting up DNS, SSL and the basic operation settings."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا، دون تكلفة النطاق أو الاستضافة.",
+            "en": "From EGP 750, excluding the cost of the domain and the hosting."
+          },
+          "notes": []
+        },
+        {
+          "n": 39,
+          "id": "business-email-setup",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "إعداد البريد الإلكتروني الاحترافي",
+            "en": "Business Email Setup"
+          },
+          "desc": {
+            "ar": "إنشاء البريد المرتبط بالنطاق وإعداد سجلات البريد الأساسية وربط الحسابات بالأجهزة.",
+            "en": "Creating the domain email, setting up the core mail records and connecting the accounts to the devices."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا، دون الاشتراكات المدفوعة.",
+            "en": "From EGP 750, excluding paid subscriptions."
+          },
+          "notes": []
+        },
+        {
+          "n": 40,
+          "id": "crm-setup",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "إعداد أنظمة إدارة علاقات العملاء",
+            "en": "CRM Setup"
+          },
+          "desc": {
+            "ar": "إعداد نظام لتنظيم بيانات العملاء والفرص البيعية ومراحل المتابعة والمهام والتقارير.",
+            "en": "Setting up a system to organize the customer data, the sales opportunities, the follow-up stages, the tasks and the reports."
+          },
+          "price": {
+            "ar": "يبدأ من 2,500 جنيه.",
+            "en": "From EGP 2,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 41,
+          "id": "marketing-automation",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "أتمتة العمليات التسويقية",
+            "en": "Marketing Automation"
+          },
+          "desc": {
+            "ar": "تصميم تدفقات آلية لتسجيل العملاء وإرسال التنبيهات وتنظيم المتابعة وربط أدوات التسويق المتاحة.",
+            "en": "Designing automated flows for lead capture, notifications and follow-up, and connecting the available marketing tools."
+          },
+          "price": {
+            "ar": "يبدأ من 3,000 جنيه.",
+            "en": "From EGP 3,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 42,
+          "id": "chatbot-setup",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "إعداد روبوتات المحادثة",
+            "en": "Chatbot Setup"
+          },
+          "desc": {
+            "ar": "إعداد روبوت محادثة للردود الأساسية واستقبال الاستفسارات وتصنيف الطلبات وتحويل المحادثات إلى فريق العمل.",
+            "en": "Setting up a chatbot for the basic replies, receiving enquiries, sorting the requests and handing the conversations to the team."
+          },
+          "price": {
+            "ar": "يبدأ من 2,500 جنيه، دون رسوم المنصات أو استخدام واجهات الذكاء الاصطناعي.",
+            "en": "From EGP 2,500, excluding platform fees and AI API usage."
+          },
+          "notes": []
+        },
+        {
+          "n": 43,
+          "id": "whatsapp-business-setup",
+          "cat": "web",
+          "model": "once",
+          "name": {
+            "ar": "إعداد WhatsApp Business",
+            "en": "WhatsApp Business Setup"
+          },
+          "desc": {
+            "ar": "تجهيز الملف التجاري والكتالوج والردود السريعة والتصنيفات ورسائل الترحيب والغياب.",
+            "en": "Preparing the business profile, the catalog, the quick replies, the labels and the welcome and away messages."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا.",
+            "en": "From EGP 750."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "num": "06",
+      "title": {
+        "ar": "الأمن السيبراني وأبحاث المعلومات المفتوحة",
+        "en": "Cybersecurity and OSINT"
+      },
+      "services": [
+        {
+          "n": 44,
+          "id": "digital-security-audit",
+          "cat": "security",
+          "model": "once",
+          "name": {
+            "ar": "تدقيق أمن الأصول الرقمية",
+            "en": "Digital Security Audit"
+          },
+          "desc": {
+            "ar": "مراجعة أولية للحسابات والأصول الرقمية وإعدادات الحماية وإدارة الصلاحيات والمخاطر الشائعة.",
+            "en": "A preliminary review of the accounts and digital assets, the protection settings, the permission management and the common risks."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 45,
+          "id": "social-media-security",
+          "cat": "security",
+          "model": "once",
+          "name": {
+            "ar": "تأمين حسابات التواصل الاجتماعي",
+            "en": "Social Media Security"
+          },
+          "desc": {
+            "ar": "مراجعة إعدادات الأمان، والمصادقة متعددة العوامل، وصلاحيات الوصول، وطرق الاسترداد، وتأمين الأصول المرتبطة.",
+            "en": "Reviewing the security settings, the multi-factor authentication, the access permissions and the recovery methods, and securing the connected assets."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه لحزمة حسابات محدودة.",
+            "en": "From EGP 1,500 for a limited set of accounts."
+          },
+          "notes": []
+        },
+        {
+          "n": 46,
+          "id": "website-security-assessment",
+          "cat": "security",
+          "model": "project",
+          "name": {
+            "ar": "تقييم أمان المواقع الإلكترونية",
+            "en": "Website Security Assessment"
+          },
+          "desc": {
+            "ar": "تقييم أمني للموقع ضمن نطاق مكتوب ومصرح به، وتوثيق الملاحظات والمخاطر والتوصيات العلاجية.",
+            "en": "A security assessment of the site within a written, authorized scope, documenting the findings, the risks and the remediation recommendations."
+          },
+          "price": {
+            "ar": "يبدأ من 4,000 جنيه لتقييم محدود، ويُحدد السعر النهائي بعد مراجعة النطاق.",
+            "en": "From EGP 4,000 for a limited assessment; the final price is set after reviewing the scope."
+          },
+          "notes": []
+        },
+        {
+          "n": 47,
+          "id": "domain-email-security",
+          "cat": "security",
+          "model": "once",
+          "name": {
+            "ar": "تأمين النطاق والبريد الإلكتروني",
+            "en": "Domain & Email Security"
+          },
+          "desc": {
+            "ar": "مراجعة إعدادات DNS وSPF وDKIM وDMARC وإعدادات حماية البريد والنطاق.",
+            "en": "Reviewing the DNS, SPF, DKIM and DMARC settings and the mail and domain protection settings."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 48,
+          "id": "osint-research",
+          "cat": "security",
+          "model": "project",
+          "name": {
+            "ar": "أبحاث المعلومات مفتوحة المصدر",
+            "en": "OSINT Research"
+          },
+          "desc": {
+            "ar": "جمع وتحليل المعلومات المتاحة قانونيًا من المصادر المفتوحة، وتنظيم النتائج وتوثيق مصادرها في تقرير بحثي.",
+            "en": "Collecting and analyzing information that is lawfully available from open sources, organizing the findings and documenting their sources in a research report."
+          },
+          "price": {
+            "ar": "يبدأ من 2,500 جنيه للمهمة البحثية المحدودة.",
+            "en": "From EGP 2,500 for a limited research task."
+          },
+          "notes": []
+        },
+        {
+          "n": 49,
+          "id": "digital-footprint-assessment",
+          "cat": "security",
+          "model": "once",
+          "name": {
+            "ar": "تحليل البصمة الرقمية",
+            "en": "Digital Footprint Assessment"
+          },
+          "desc": {
+            "ar": "تحليل الوجود الرقمي العام لنشاط أو علامة تجارية، وتحديد المعلومات المكشوفة ومخاطر السمعة والخصوصية.",
+            "en": "Analyzing the public digital presence of a business or brand and identifying the exposed information and the reputation and privacy risks."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 50,
+          "id": "backup-recovery-planning",
+          "cat": "security",
+          "model": "once",
+          "name": {
+            "ar": "إعداد خطط النسخ الاحتياطي والاستعادة",
+            "en": "Backup & Recovery Planning"
+          },
+          "desc": {
+            "ar": "تقييم احتياجات النسخ الاحتياطي ووضع سياسة لحماية البيانات وخطة استعادة أولية.",
+            "en": "Assessing the backup needs and setting a data protection policy and an initial recovery plan."
+          },
+          "price": {
+            "ar": "يبدأ من 2,000 جنيه.",
+            "en": "From EGP 2,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 51,
+          "id": "cybersecurity-awareness-training",
+          "cat": "security",
+          "model": "project",
+          "name": {
+            "ar": "التوعية والتدريب في الأمن السيبراني",
+            "en": "Cybersecurity Awareness Training"
+          },
+          "desc": {
+            "ar": "جلسات توعية وتدريب حول التصيد والهندسة الاجتماعية وحماية الحسابات والبيانات وأفضل ممارسات الاستخدام الآمن.",
+            "en": "Awareness and training sessions on phishing, social engineering, protecting accounts and data, and safe usage practices."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه للجلسة.",
+            "en": "From EGP 1,500 per session."
+          },
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "consulting",
+      "num": "07",
+      "title": {
+        "ar": "الاستشارات والاستراتيجيات والتدريب",
+        "en": "Consulting, strategy and training"
+      },
+      "services": [
+        {
+          "n": 52,
+          "id": "digital-marketing-consultation",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "استشارات التسويق الرقمي",
+            "en": "Digital Marketing Consultation"
+          },
+          "desc": {
+            "ar": "جلسة استشارية لتحليل الوضع التسويقي وتحديد المشكلات والفرص ووضع توصيات عملية قابلة للتنفيذ.",
+            "en": "A consulting session to analyze the marketing situation, identify the problems and the opportunities, and set practical, actionable recommendations."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا للجلسة.",
+            "en": "From EGP 750 per session."
+          },
+          "notes": []
+        },
+        {
+          "n": 53,
+          "id": "marketing-strategy-development",
+          "cat": "consulting",
+          "model": "once",
+          "name": {
+            "ar": "إعداد الاستراتيجية التسويقية",
+            "en": "Marketing Strategy Development"
+          },
+          "desc": {
+            "ar": "إعداد خطة تسويقية تتضمن تحليل النشاط والجمهور والمنافسين والأهداف والقنوات والميزانية ومؤشرات الأداء.",
+            "en": "A marketing plan covering the analysis of the business, the audience and the competitors, the objectives, the channels, the budget and the performance indicators."
+          },
+          "price": {
+            "ar": "يبدأ من 3,000 جنيه.",
+            "en": "From EGP 3,000."
+          },
+          "notes": []
+        },
+        {
+          "n": 54,
+          "id": "brand-consultation",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "استشارات العلامة التجارية",
+            "en": "Brand Consultation"
+          },
+          "desc": {
+            "ar": "مراجعة الهوية والتموضع والرسائل التسويقية والاتساق البصري وتقديم خطة تطوير.",
+            "en": "Reviewing the identity, the positioning, the marketing messages and the visual consistency, and providing a development plan."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه للجلسة.",
+            "en": "From EGP 1,000 per session."
+          },
+          "notes": []
+        },
+        {
+          "n": 55,
+          "id": "business-digital-transformation",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "التحول الرقمي للأعمال",
+            "en": "Business Digital Transformation"
+          },
+          "desc": {
+            "ar": "تحليل العمليات الحالية واقتراح أدوات رقمية لتحسين الإدارة والتواصل والمبيعات والتشغيل.",
+            "en": "Analyzing the current operations and proposing digital tools to improve the management, the communication, the sales and the operations."
+          },
+          "price": {
+            "ar": "يبدأ من 3,500 جنيه لدراسة أولية محدودة.",
+            "en": "From EGP 3,500 for a limited initial study."
+          },
+          "notes": []
+        },
+        {
+          "n": 56,
+          "id": "social-media-audit",
+          "cat": "consulting",
+          "model": "once",
+          "name": {
+            "ar": "تحليل أداء حسابات التواصل",
+            "en": "Social Media Audit"
+          },
+          "desc": {
+            "ar": "تحليل المحتوى والتفاعل والنمو والجمهور ومقارنة الأداء بالمنافسين وتقديم خطة تحسين.",
+            "en": "Analyzing the content, the engagement, the growth and the audience, comparing the performance with the competitors and providing an improvement plan."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه.",
+            "en": "From EGP 1,500."
+          },
+          "notes": []
+        },
+        {
+          "n": 57,
+          "id": "advertising-strategy-session",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "جلسة تخطيط إعلاني",
+            "en": "Advertising Strategy Session"
+          },
+          "desc": {
+            "ar": "جلسة لتحديد أهداف الحملة والجمهور والرسالة والميزانية والقنوات ومؤشرات النجاح.",
+            "en": "A session to define the campaign objectives, the audience, the message, the budget, the channels and the success indicators."
+          },
+          "price": {
+            "ar": "يبدأ من 750 جنيهًا.",
+            "en": "From EGP 750."
+          },
+          "notes": []
+        },
+        {
+          "n": 58,
+          "id": "cybersecurity-consultation",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "استشارات الأمن السيبراني",
+            "en": "Cybersecurity Consultation"
+          },
+          "desc": {
+            "ar": "تقييم احتياجات الحماية وتقديم التوجيه بشأن تأمين الأنظمة والحسابات والأصول الرقمية وإدارة المخاطر.",
+            "en": "Assessing the protection needs and advising on securing the systems, the accounts and the digital assets and on managing the risk."
+          },
+          "price": {
+            "ar": "يبدأ من 1,000 جنيه للجلسة.",
+            "en": "From EGP 1,000 per session."
+          },
+          "notes": []
+        },
+        {
+          "n": 59,
+          "id": "osint-training",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "تدريب أبحاث المعلومات مفتوحة المصدر",
+            "en": "OSINT Training"
+          },
+          "desc": {
+            "ar": "تدريب عملي على منهجيات البحث وجمع المعلومات المفتوحة والتحقق منها وتحليلها وتوثيق النتائج بصورة قانونية وأخلاقية.",
+            "en": "Hands-on training in research methods, collecting open information, verifying and analyzing it, and documenting the findings lawfully and ethically."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه للجلسة التدريبية.",
+            "en": "From EGP 1,500 per training session."
+          },
+          "notes": []
+        },
+        {
+          "n": 60,
+          "id": "digital-marketing-training",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "التدريب في التسويق الرقمي",
+            "en": "Digital Marketing Training"
+          },
+          "desc": {
+            "ar": "تدريب تطبيقي في أساسيات واستراتيجيات التسويق الرقمي وإدارة المنصات والمحتوى والحملات وتحليل النتائج.",
+            "en": "Applied training in the fundamentals and strategies of digital marketing, platform, content and campaign management, and results analysis."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه للجلسة.",
+            "en": "From EGP 1,500 per session."
+          },
+          "notes": []
+        },
+        {
+          "n": 61,
+          "id": "ai-tools-for-business-training",
+          "cat": "consulting",
+          "model": "project",
+          "name": {
+            "ar": "تدريب استخدام الذكاء الاصطناعي في الأعمال",
+            "en": "AI Tools for Business Training"
+          },
+          "desc": {
+            "ar": "تدريب على استخدام أدوات الذكاء الاصطناعي في التسويق وصناعة المحتوى والبحث وتحسين سير العمل.",
+            "en": "Training in using AI tools for marketing, content creation, research and improving the workflows."
+          },
+          "price": {
+            "ar": "يبدأ من 1,500 جنيه للجلسة.",
+            "en": "From EGP 1,500 per session."
+          },
+          "notes": []
+        }
+      ]
+    }
+  ]
+}
