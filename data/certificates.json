@@ -1,1683 +1,1683 @@
 [
- {
-  "id": "nti-blue-team-bootcamp",
-  "group": "cybersecurity",
-  "title": {
-   "en": "Blue Team Cyber Security Boot Camp",
-   "ar": "معسكر الأمن السيبراني للفريق الأزرق (Blue Team)"
-  },
-  "issuer": {
-   "en": "National Telecommunication Institute (NTI)",
-   "ar": "المعهد القومي للاتصالات (NTI)"
-  },
-  "organizer": {
-   "en": "Digital Egypt Youth (DEY) HireReady initiative, Ministry of Communications and Information Technology (MCIT)",
-   "ar": "مبادرة شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، وزارة الاتصالات وتكنولوجيا المعلومات"
-  },
-  "date": "2026-04-01",
-  "period": {
-   "en": "5 January to 1 April 2026",
-   "ar": "5 يناير إلى 1 أبريل 2026"
-  },
-  "hours": 540,
-  "score": "91%",
-  "category": "Cybersecurity",
-  "featured": true,
-  "description": {
-   "en": "A 4-month Cybersecurity track of the Digital Egypt Youth HireReady program, delivered by NTI. Training period 5 Jan to 1 Apr 2026, 540 hours, final score 91%. NTI describes its HireReady tracks as a technical program plus a soft skills program with on-job training at an industry partner.",
-   "ar": "مسار الأمن السيبراني مدته 4 شهور ضمن برنامج شباب مصر الرقمية - الجاهز للتوظيف، ينفذه المعهد القومي للاتصالات. فترة التدريب من 5 يناير إلى 1 أبريل 2026، 540 ساعة، والدرجة النهائية 91%. يصف المعهد مساراته بأنها برنامج فني وبرنامج مهارات شخصية مع تدريب عملي لدى شريك صناعي."
-  },
-  "skills": [
-   "Blue Team Cyber Security"
-  ],
-  "image": "assets/certificates/cybersecurity/nti-blue-team-bootcamp.webp"
- },
- {
-  "id": "rowad-business-model",
-  "group": "rowad",
-  "title": {
-   "en": "Building a Business Model",
-   "ar": "بناء نموذج العمل"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "The nine building blocks of any business, drawing the idea on a Business Model Canvas, analysing existing models, communicating the idea, and bringing partners, customers and stakeholders into a model that works.",
-   "ar": "ما معنى نموذج العمل ولماذا هو أساس أي مشروع، واللبنات التسع التي يقوم عليها أي عمل تجاري، وكيف تُرسم فكرة المشروع على لوحة نموذج العمل، وتحليل النماذج القائمة، وتوصيل الفكرة بفعالية، وإشراك الشركاء والعملاء وأصحاب المصلحة في بناء نموذج ناجح."
-  },
-  "image": "assets/certificates/other/rowad-business-model.webp"
- },
- {
-  "id": "rowad-idea-to-project",
-  "group": "rowad",
-  "title": {
-   "en": "From Idea to Project in 30 Days",
-   "ar": "من فكرة إلى مشروع"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Takes a founder from idea to a project in 30 days. The ministry publishes this description together with Business Development in Startups: the development mindset, reading the financial position, strategy and the first-deal tactic, stakeholder mapping, the first meeting and the pitch, objections and negotiation through to closing.",
-   "ar": "البرنامج الذي ينقل الفكرة إلى مشروع في 30 يومًا. تنشر الوزارة وصفه مع «تطوير الأعمال في الشركات الناشئة» في فقرة واحدة، ويشمل ما تنشره: بناء عقلية العمل على التطوير، وقراءة الوضع المالي، واختيار الاستراتيجية وتكتيك الصفقة الأولى، والتواصل مع أصحاب المصلحة، والاجتماعات الأولى والعرض التقديمي، وإدارة الاعتراضات والتفاوض حتى الإغلاق."
-  },
-  "image": "assets/certificates/other/rowad-idea-to-project.webp"
- },
- {
-  "id": "riyada-2030-startup-finance",
-  "group": "rowad",
-  "title": {
-   "en": "Financial Management in Startups",
-   "ar": "الإدارة المالية في الشركات الناشئة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Online training program in the Ministry's \"One Million Entrepreneurs\" campaign, which aims to qualify one million entrepreneurs by 2030. The program teaches the basic financial knowledge needed to start and run a startup: reading balance sheets, income statements and cash flow statements, simple startup financial planning, valuing a company concept, and how startups raise funding.",
-   "ar": "برنامج تدريبي عبر الإنترنت ضمن حملة \"المليون ريادي\" التي أطلقتها الوزارة بهدف تأهيل مليون رائد أعمال بحلول 2030. يتناول المعرفة المالية الأساسية اللازمة لبدء الشركات الناشئة وتشغيلها: قراءة الميزانيات العمومية وقوائم الدخل والتدفقات النقدية، والتخطيط المالي البسيط، وتقييم فكرة الشركة، وكيفية حصول الشركات الناشئة على التمويل."
-  },
-  "skills": [
-   "Startup financial management"
-  ],
-  "image": "assets/certificates/other/riyada-2030-startup-finance.webp"
- },
- {
-  "id": "rowad-effective-leadership",
-  "group": "rowad",
-  "title": {
-   "en": "Effective Leadership Skills",
-   "ar": "مهارات القيادة الفعالة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Running an effective team, delegation that enables the team, a healthy work-life balance, the academic theory behind leadership styles and techniques, a broad set of practical tools, and choosing the right delegation style for each situation.",
-   "ar": "إدارة فريق عمل بفعالية، والتفويض الذي يمكّن الفريق، والتوازن الصحي بين العمل والحياة، والنظريات الأكاديمية وراء أساليب القيادة وتقنياتها، وبناء مجموعة واسعة من الأدوات العملية، والفرق بين أنماط التفويض واختيار النمط المناسب لكل موقف."
-  },
-  "image": "assets/certificates/other/rowad-effective-leadership.webp"
- },
- {
-  "id": "rowad-idea-validation",
-  "group": "rowad",
-  "title": {
-   "en": "Startup Idea Validation",
-   "ar": "اختبار الفكرة للشركات الناشئة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Identifying the target customer professionally before the company is built: who it is for, and which idea deserves to be built on. The ministry publishes this description together with Building a Startup Brand.",
-   "ar": "تحديد العميل المستهدف باحتراف قبل بناء الشركة: لمن تُبنى، وأي فكرة تستحق أن يُبنى عليها مشروع. وتنشر الوزارة وصف هذا البرنامج مع «بناء العلامة التجارية للشركات الناشئة» في فقرة واحدة."
-  },
-  "image": "assets/certificates/other/rowad-idea-validation.webp"
- },
- {
-  "id": "rowad-business-development",
-  "group": "rowad",
-  "title": {
-   "en": "Business Development in Startups",
-   "ar": "تطوير الأعمال في الشركات الناشئة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Published together with From Idea to Project in 30 Days. Covers the development mindset, strategy and the first-deal tactic, isolating key stakeholders, cold email and calls, turning referrals into meetings, first meetings and positioning, building and delivering the pitch, pre-sales, objections and relationships, deal terms and negotiation through closing, then execution and expanding signed deals.",
-   "ar": "تنشر الوزارة وصفه مع «من فكرة إلى مشروع» في فقرة واحدة، ويغطي: عقلية العمل على التطوير، والاستراتيجية وتكتيك الصفقة الأولى، وعزل أصحاب المصلحة الرئيسيين، والبريد والمكالمات الباردة، وتحويل التوصيات إلى اجتماعات، والاجتماعات الأولى وتحديد المواقع وبناء العرض وتنفيذه، وأساليب ما قبل البيع، وإدارة الاعتراضات والعلاقات وشروط الصفقة والتفاوض والإغلاق، ثم التنفيذ وتوسيع الصفقات الموقعة."
-  },
-  "image": "assets/certificates/other/rowad-business-development.webp"
- },
- {
-  "id": "rowad-startup-brand",
-  "group": "rowad",
-  "title": {
-   "en": "Building a Startup Brand",
-   "ar": "بناء العلامة التجارية للشركات الناشئة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Techniques for a brand name that sticks, the basics of colour and typography, using images to raise value while keeping one consistent experience, designing a good logo on a budget, and building a mood board the way professionals do.",
-   "ar": "أفضل تقنيات اختيار اسم علامة يعلق في الذاكرة، وأساسيات الألوان والطباعة لاختيار التركيبة المناسبة، واستخدام الصور لرفع القيمة مع الحفاظ على تجربة متسقة، وتصميم شعار جيد في حدود الميزانية، وبناء لوحة مزاج كما يفعل المحترفون."
-  },
-  "image": "assets/certificates/other/rowad-startup-brand.webp"
- },
- {
-  "id": "rowad-investment-readiness",
-  "group": "rowad",
-  "title": {
-   "en": "Investment Readiness",
-   "ar": "جاهزية الشركة للحصول على استثمار"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Whether investment suits you, its effect on your startup, the minimum five requirements for raising, the different types of investor, and how to find the right one.",
-   "ar": "هل الاستثمار مناسب لك، وما أثره على شركتك الناشئة، والحد الأدنى من المتطلبات الخمسة للحصول على استثمار، وأنواع المستثمرين المختلفة، وكيف تجد المستثمر المناسب."
-  },
-  "image": "assets/certificates/other/rowad-investment-readiness.webp"
- },
- {
-  "id": "rowad-effective-teams",
-  "group": "rowad",
-  "title": {
-   "en": "Building Effective Work Teams",
-   "ar": "بناء فرق عمل فعالة"
-  },
-  "issuer": {
-   "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
-   "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
-  },
-  "organizer": {
-   "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
-   "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
-  },
-  "date": "",
-  "category": "Business and entrepreneurship",
-  "featured": false,
-  "description": {
-   "en": "Building and developing the team inside a startup. The ministry lists it among the second-phase topics as building and developing startup teams.",
-   "ar": "برنامج من الحملة حول بناء فريق العمل داخل الشركة الناشئة وتطويره. تدرجه الوزارة في موضوعات المرحلة الثانية باسم «بناء وتطوير فرق العمل في الشركات الناشئة»."
-  },
-  "image": "assets/certificates/other/rowad-effective-teams.webp"
- },
- {
-  "id": "hp-life-selling-online",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Selling Online",
-   "ar": "البيع عبر الإنترنت"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-31",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
-   "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60",
-  "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp"
- },
- {
-  "id": "hp-life-business-communications",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Business Communications",
-   "ar": "عمليات التواصل في العمل"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
-   "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1",
-  "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp"
- },
- {
-  "id": "hp-life-unique-value-proposition",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Unique Value Proposition",
-   "ar": "مقترح القيمة الفريدة"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-31",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
-   "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c",
-  "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp"
- },
- {
-  "id": "hp-life-crm",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Customer Relationship Management",
-   "ar": "علاقات العملاء"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
-   "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3",
-  "image": "assets/certificates/digital-marketing/hp-life-crm.webp"
- },
- {
-  "id": "hp-life-pricing",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Pricing",
-   "ar": "تحديد الأسعار"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-31",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
-   "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1",
-  "image": "assets/certificates/digital-marketing/hp-life-pricing.webp"
- },
- {
-  "id": "hp-life-social-entrepreneurship",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Social Entrepreneurship",
-   "ar": "ريادة الأعمال الاجتماعية"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
-   "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae",
-  "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp"
- },
- {
-  "id": "hp-life-social-media-marketing",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Social Media Marketing",
-   "ar": "التسويق عبر شبكات التواصل الاجتماعي"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Free self-paced online course (up to 60 minutes) from HP LIFE. Covers using different social media platforms to promote a business and creating a Facebook advertisement targeted to customers.",
-   "ar": "دورة مجانية عبر الإنترنت ذاتية الوتيرة (حتى 60 دقيقة) من HP LIFE. تشرح كيفية استخدام منصات التواصل الاجتماعي المختلفة للترويج للأعمال وإنشاء إعلان على فيسبوك موجه للعملاء."
-  },
-  "skills": [
-   "Social media marketing",
-   "Facebook advertising"
-  ],
-  "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf",
-  "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp"
- },
- {
-  "id": "hp-life-art-of-sales",
-  "group": "digital-marketing",
-  "title": {
-   "en": "The Art of Sales: Fundamentals of Selling",
-   "ar": "أساسيات فن البيع"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
-   "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6",
-  "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp"
- },
- {
-  "id": "hp-life-success-mindset",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Success Mindset",
-   "ar": "العقلية الناجحة"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
-   "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f",
-  "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp"
- },
- {
-  "id": "hp-life-effective-leadership",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Effective Leadership",
-   "ar": "القيادة الفعّالة"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
-   "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6",
-  "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp"
- },
- {
-  "id": "hp-life-target-audience",
-  "group": "digital-marketing",
-  "title": {
-   "en": "Getting Started: Who Is Your Target Audience?",
-   "ar": "البداية: ما جمهورك المستهدف؟"
-  },
-  "issuer": {
-   "en": "HP LIFE (HP Foundation)",
-   "ar": "HP LIFE (مؤسسة HP)"
-  },
-  "organizer": {
-   "en": "HP Foundation",
-   "ar": "مؤسسة HP"
-  },
-  "date": "2021-10-30",
-  "category": "Digital Marketing",
-  "featured": false,
-  "description": {
-   "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
-   "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
-  },
-  "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf",
-  "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp"
- },
- {
-  "id": "edraak-01",
-  "group": "edraak",
-  "title": {
-   "en": "أساسيات المهارات التقنية",
-   "ar": "أساسيات المهارات التقنية"
-  },
-  "issuer": {
-   "en": "Microsoft",
-   "ar": "Microsoft"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-08",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف الطالب في هذا المساق على أساسيات استخدام التقنيات الرقمية، كيف يعمل جهاز الحاسوب وكيفية التعامل مع مكوّناته، ما هي الطرق المختلفة للوصول إلى المعلومات على الانترنت، وأهمية مشاركة المعلومات بأمان وبمسؤولية عبر الإنترنت، وكيفية إنشاء محتوى رقمي ذو قيمة",
-   "en": "The basics of using digital technology: how a computer works and its parts, the different ways to reach information online, sharing information safely and responsibly, and creating digital content of real value."
-  },
-  "credentialId": "db76d3979a2747c893fa404b0d5880e9",
-  "credentialUrl": "https://courses.edraak.org/certificates/db76d3979a2747c893fa404b0d5880e9",
-  "image": "assets/certificates/edraak/edraak-01.svg"
- },
- {
-  "id": "edraak-02",
-  "group": "edraak",
-  "title": {
-   "en": "عالم الخلية السرطانية",
-   "ar": "عالم الخلية السرطانية"
-  },
-  "issuer": {
-   "en": "الباحثون السوريّون",
-   "ar": "الباحثون السوريّون"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-03",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف الطالب في هذا المساق على السمات البيولوجية الست الأساسية التي تكتسبها الخلية خلال تطور الأورام لدى البشر فضًلا عن السمات المكتشفة حديثًا لهذه الخلية والعوامل المساعدة لها وانعكاسات ذلك على الخيارات للممارسات السريرية العلاجية العلاجية المستقبلية للسرطان",
-   "en": "The six biological hallmarks a cell acquires as tumours develop in humans, the recently discovered hallmarks and the factors that assist them, and what that means for future clinical treatment options in cancer."
-  },
-  "credentialId": "9eaaa25f0cde428c9f1c4340483b2640",
-  "credentialUrl": "https://courses.edraak.org/certificates/9eaaa25f0cde428c9f1c4340483b2640",
-  "image": "assets/certificates/edraak/edraak-02.svg"
- },
- {
-  "id": "edraak-03",
-  "group": "edraak",
-  "title": {
-   "en": "إعادة تصور المدينة",
-   "ar": "إعادة تصور المدينة"
-  },
-  "issuer": {
-   "en": "delftx",
-   "ar": "delftx"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-08",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "قد لا تكون النٌهج التقليدية مناسبة للتصدي للتحديات الحضرية في العالم الناشئ. ويتطلب تعقيد البيئة الحضرية في الجنوب العالمي أن يتجاوز الاستراتيجيات والسياسات الحضرية التقليدية، وبناءً على ذلك،",
-   "en": "Why traditional approaches often fall short on urban challenges in the developing world, and three alternative urban themes explored through case studies: spatial justice, urban resilience, and housing provision and management."
-  },
-  "credentialId": "917875cf2c154007b726c1fd4c9a6e58",
-  "credentialUrl": "https://courses.edraak.org/certificates/917875cf2c154007b726c1fd4c9a6e58",
-  "image": "assets/certificates/edraak/edraak-03.svg"
- },
- {
-  "id": "edraak-04",
-  "group": "edraak",
-  "title": {
-   "en": "الصحة النفسية للاجئين",
-   "ar": "الصحة النفسية للاجئين"
-  },
-  "issuer": {
-   "en": "Jordan University of Science and Technology",
-   "ar": "Jordan University of Science and Technology"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "قدّم المساق تعريفاً شاملاً لوضع اللاجئيين و مشاكل اللاجئين بشكل عام في العالم عامةً و العالم العربي خاصة، وتعلّم الطالب فيه أهم مشاكل الصحة النفسية للاجئين وكيفية علاجها والتعامل معها، ما هي حقوق اللاجئين وواجباتهم،",
-   "en": "A broad picture of the situation of refugees worldwide and in the Arab world, the main mental-health problems refugees face and how they are treated, the rights and duties of refugees, and the first steps in supporting them."
-  },
-  "credentialId": "85bb41f6896c447cb58afbfc5656d43b",
-  "credentialUrl": "https://courses.edraak.org/certificates/85bb41f6896c447cb58afbfc5656d43b",
-  "image": "assets/certificates/edraak/edraak-04.svg"
- },
- {
-  "id": "edraak-05",
-  "group": "edraak",
-  "title": {
-   "en": "تقنيات الهجوم والإختراق السيبراني",
-   "ar": "تقنيات الهجوم والإختراق السيبراني"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "ستقوم بالتعرف على نظام ال Kali Linux وأهم الأدوات المستخدمة به",
-   "en": "The Kali Linux system and the main tools used with it."
-  },
-  "credentialId": "da586bd2f37d439081aa12f54a66d360",
-  "credentialUrl": "https://courses.edraak.org/certificates/da586bd2f37d439081aa12f54a66d360",
-  "image": "assets/certificates/edraak/edraak-05.svg"
- },
- {
-  "id": "edraak-06",
-  "group": "edraak",
-  "title": {
-   "en": "مهارات مقابلة العمل",
-   "ar": "مهارات مقابلة العمل"
-  },
-  "issuer": {
-   "en": "Bayt.com",
-   "ar": "Bayt.com"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلم في هذا المساق على فن إجراء مقابلات عمل ناجحة وفعالة وتمت تغطية المواضيع الآتية: الأمور التي يبحث صاحب العمل في المرشح الأمثل، الأنواع المختلفة للمقابلات ومقابلات حديثي التخرج والطلبة، إضافةً إلى مجموعة واسعة من الأسئلة المختصة بقطاعات معينة وإجاباتها المقترحة",
-   "en": "How to run a successful job interview: what an employer looks for in the ideal candidate, the different interview formats, interviews for graduates and students, and a wide set of sector-specific questions with suggested answers."
-  },
-  "credentialId": "4926cf2209d9482798fa03b250fb4537",
-  "credentialUrl": "https://courses.edraak.org/certificates/4926cf2209d9482798fa03b250fb4537",
-  "image": "assets/certificates/edraak/edraak-06.svg"
- },
- {
-  "id": "edraak-07",
-  "group": "edraak",
-  "title": {
-   "en": "مبادئ البحث العلمي",
-   "ar": "مبادئ البحث العلمي"
-  },
-  "issuer": {
-   "en": "Amman Arab University",
-   "ar": "Amman Arab University"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "استعرض المساق الأسس النظرية والفلسفية للبحث العلمي، حيث تعرّف المتعلّم على أنواع المناهج البحثية في العلوم المختلفة إضافة إلى مراحل وخطوات اجراء البحوث العلمية من تحديد المشكلات البحثية وتحليلها، ومفهوم الفرضيات بنوعيها، وأدوات وأساليب جمع البيانات والمعلومات وخصائصها",
-   "en": "The theoretical and philosophical foundations of scientific research: research methods across disciplines, the stages of carrying out research from framing and analysing a research problem, the concept of hypotheses, and the tools and methods of collecting data."
-  },
-  "credentialId": "6e0ce855fd5249a1b7f7eb1cba7d188f",
-  "credentialUrl": "https://courses.edraak.org/certificates/6e0ce855fd5249a1b7f7eb1cba7d188f",
-  "image": "assets/certificates/edraak/edraak-07.svg"
- },
- {
-  "id": "edraak-08",
-  "group": "edraak",
-  "title": {
-   "en": "حماية الأنظمة من الاختراقات",
-   "ar": "حماية الأنظمة من الاختراقات"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "ستتعرف على أحدث الطرق وأكثرها فعالية في حماية الانظمة من الاختراقات وأهم أساليب الاختراق المنتشرة في عالم الأمن السيبراني",
-   "en": "The newest and most effective ways to protect systems from intrusion, and the attack methods most common in cybersecurity."
-  },
-  "credentialId": "5159759850d54516852dc5d831346f0b",
-  "credentialUrl": "https://courses.edraak.org/certificates/5159759850d54516852dc5d831346f0b",
-  "image": "assets/certificates/edraak/edraak-08.svg"
- },
- {
-  "id": "edraak-09",
-  "group": "edraak",
-  "title": {
-   "en": "مقدمة في الأمن السيبراني",
-   "ar": "مقدمة في الأمن السيبراني"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "التعرف على أهم الامور الأساسية في الأمن السيبراني والجرائم الإلكترونية وانواع الهجمات والتهديدات",
-   "en": "The core ideas of cybersecurity and cybercrime, and the types of attacks and threats."
-  },
-  "credentialId": "14e1955f0b84453cb0072b3ce3480855",
-  "credentialUrl": "https://courses.edraak.org/certificates/14e1955f0b84453cb0072b3ce3480855",
-  "image": "assets/certificates/edraak/edraak-09.svg"
- },
- {
-  "id": "edraak-10",
-  "group": "edraak",
-  "title": {
-   "en": "مجالات العمل والمسار الوظيفي في الأمن السيبراني",
-   "ar": "مجالات العمل والمسار الوظيفي في الأمن السيبراني"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "يختص هذا المساق في فهم الأدوار الوظيفية في الأمن السيبراني وما هي مجالات العمل والمسار الوظيفي في الأمن السيبراني",
-   "en": "The job roles inside cybersecurity, the fields of work, and the career path."
-  },
-  "credentialId": "2f02242c7f6b4c498e9ee747de5202bc",
-  "credentialUrl": "https://courses.edraak.org/certificates/2f02242c7f6b4c498e9ee747de5202bc",
-  "image": "assets/certificates/edraak/edraak-10.svg"
- },
- {
-  "id": "edraak-11",
-  "group": "edraak",
-  "title": {
-   "en": "الابتكار في العمل الحكومي",
-   "ar": "الابتكار في العمل الحكومي"
-  },
-  "issuer": {
-   "en": "The Mohammed Bin Rashid Centre for Government Innovation",
-   "ar": "The Mohammed Bin Rashid Centre for Government Innovation"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-30",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "مساق مقدم من قِبل مركز محمد بن راشد للابتكار الحكومي. ويوفّر هذا المساق منهجيات عالمية وأدواتٍ عملية لتمكين ولترسيخ ثقافة الابتكار في القطاع الحكومي وتعزيز آليات تحليل وسن سياسات عامة مبتكرة تلائم تحديات القرن الواحد والعشرين التي تواجه الحكومات.",
-   "en": "Worldwide methodologies and practical tools for building a culture of innovation in the public sector, and for analysing and drafting innovative public policy that meets the challenges governments face this century. Delivered by the Mohammed Bin Rashid Centre for Government Innovation."
-  },
-  "credentialId": "f8aebcfb88f24a668516de2e102e7d66",
-  "credentialUrl": "https://courses.edraak.org/certificates/f8aebcfb88f24a668516de2e102e7d66",
-  "image": "assets/certificates/edraak/edraak-11.svg"
- },
- {
-  "id": "edraak-12",
-  "group": "edraak",
-  "title": {
-   "en": "خدمة العملاء",
-   "ar": "خدمة العملاء"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 1,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلم على مفهوم خدمة العملاء وأهميتها وما هي محددات رضا الزبون، كيف يمكن لجودة الخدمات أن تؤثر على رضا العملاء، وما هي أساسيات التعامل مع العملاء ومنهجيات فهم العميل، وكيفية إدارة توقعات العملاء وأمور أخرى لضمان رفع مستوى خدمة العملاء لأي مؤسسة",
-   "en": "What customer service is and why it matters, what drives customer satisfaction, how service quality affects it, the basics of dealing with customers, methods for understanding them, and managing expectations."
-  },
-  "credentialId": "1396d598e68e4fe9b164b10f26f013d2",
-  "credentialUrl": "https://courses.edraak.org/certificates/1396d598e68e4fe9b164b10f26f013d2",
-  "image": "assets/certificates/edraak/edraak-12.svg"
- },
- {
-  "id": "edraak-13",
-  "group": "edraak",
-  "title": {
-   "en": "المهارات الاساسية للاسعافات الأولية",
-   "ar": "المهارات الاساسية للاسعافات الأولية"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف الطالب في المساق على كيفية التعامل مع المواقف الطارئة والحوادث بمختلف انواعها ومدى امكانية التدخل للمساعدة من عدمه، ناقش المساق كيفية التصرف في المواقف الطارئة والحوادث بمختلف انواعها: توقف القلب والتنفس، الاختناق أو الغصة ، اضطراب أو تغير درجة الوعي، الحروق والكسور والجروح والنزيف،",
-   "en": "How to handle emergencies and accidents of every kind and when intervention is possible: cardiac and respiratory arrest, choking, changed consciousness, burns, fractures, wounds and bleeding."
-  },
-  "credentialId": "a543b769e03140d19b71b6f50bbe56a9",
-  "credentialUrl": "https://courses.edraak.org/certificates/a543b769e03140d19b71b6f50bbe56a9",
-  "image": "assets/certificates/edraak/edraak-13.svg"
- },
- {
-  "id": "edraak-14",
-  "group": "edraak",
-  "title": {
-   "en": "نماذج وتطبيقات تكنولوجيا التعليم",
-   "ar": "نماذج وتطبيقات تكنولوجيا التعليم"
-  },
-  "issuer": {
-   "en": "Queen Rania Teacher Academy",
-   "ar": "Queen Rania Teacher Academy"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "يشمل نظريات وتطبيقات تكنولوجيا التعليم وأدوات مجانية تساعدك كمعلم على أداء مهامك بشكلٍ سهل ومتميز.",
-   "en": "Theories and applications of educational technology, and free tools that help a teacher do the job easily and well."
-  },
-  "credentialId": "58cdf5eb70674d0eb0e673b77a4f4146",
-  "credentialUrl": "https://courses.edraak.org/certificates/58cdf5eb70674d0eb0e673b77a4f4146",
-  "image": "assets/certificates/edraak/edraak-14.svg"
- },
- {
-  "id": "edraak-15",
-  "group": "edraak",
-  "title": {
-   "en": "بحوث الاعلام التفاعلي",
-   "ar": "بحوث الاعلام التفاعلي"
-  },
-  "issuer": {
-   "en": "Ajman University",
-   "ar": "Ajman University"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 6,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلّم على مفهوم بحوث الاعلام التفاعلي وقواعده الأساسية وتطبيقاته ومجالاته وخصائصه المميزة، ثم استخدام الأدوات المناسبة لمناهج البحث الإعلامي، ودراسة جمهور وسائل الإعلام التفاعلية والمحتوى الرقمي الإعلامي",
-   "en": "Interactive media research: its basic rules, applications, fields and distinguishing features, the right tools for media research methods, and studying interactive media audiences and digital media content."
-  },
-  "credentialId": "dcd64a4f2513426e930cfc9b93527917",
-  "credentialUrl": "https://courses.edraak.org/certificates/dcd64a4f2513426e930cfc9b93527917",
-  "image": "assets/certificates/edraak/edraak-15.svg"
- },
- {
-  "id": "edraak-16",
-  "group": "edraak",
-  "title": {
-   "en": "مبادئ تكنولوجية ووسائل تواصل مهنية",
-   "ar": "مبادئ تكنولوجية ووسائل تواصل مهنية"
-  },
-  "issuer": {
-   "en": "Queen Rania Teacher Academy",
-   "ar": "Queen Rania Teacher Academy"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "سنتعرف على أساسيات ومهارات التكنولوجيا الأساسية، وأدوات التواصل المهني وكيفية استخدام منصات التواصل الاجتماعي والاستفادة منها لتفعيل مجتمعات التعلم المهنية، كما سنتعرف على أساسيات السلامة والمواطنة الرقمية.",
-   "en": "Basic technology skills and professional communication tools, using social platforms to activate professional learning communities, and the basics of digital safety and digital citizenship."
-  },
-  "credentialId": "d9d6ec394742494cb6961ac9eaef1bc4",
-  "credentialUrl": "https://courses.edraak.org/certificates/d9d6ec394742494cb6961ac9eaef1bc4",
-  "image": "assets/certificates/edraak/edraak-16.svg"
- },
- {
-  "id": "edraak-17",
-  "group": "edraak",
-  "title": {
-   "en": "الإتيكيت المهني",
-   "ar": "الإتيكيت المهني"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في هذا المساق أساسيات علم الاتيكيت بدءاً بنبذة تاريخية عنه وأصوله وفروعه وقواعده، وكيف يمكن التميّز في الاتيكيت في الانطباع الأول ولغة الجسد، وما هي فنون اتيكيت المحادثة والمظهر على المستوى الشخصي وفي مكان العمل >",
-   "en": "The basics of etiquette: its history, roots, branches and rules, standing out through first impressions and body language, and the etiquette of conversation and appearance in person and at work."
-  },
-  "credentialId": "3cb233d190cc4c3a996144d9e4d96259",
-  "credentialUrl": "https://courses.edraak.org/certificates/3cb233d190cc4c3a996144d9e4d96259",
-  "image": "assets/certificates/edraak/edraak-17.svg"
- },
- {
-  "id": "edraak-18",
-  "group": "edraak",
-  "title": {
-   "en": "التحليل الرقمي",
-   "ar": "التحليل الرقمي"
-  },
-  "issuer": {
-   "en": "مهارات من جوجل",
-   "ar": "مهارات من جوجل"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب كيفية قياس وتتبع جميع النشاطات على المواقع الإلكترونية باستخدام Google Analytics، خرائط التفاعل وتحليلات تطبيقات الهواتف الذكية، وكيفية استخدام Search Console لقياس تحسينات المواقع لمحركات البحث",
-   "en": "Measuring and tracking activity on websites with Google Analytics, heatmaps and mobile app analytics, and using Search Console to measure search improvements."
-  },
-  "credentialId": "9be3d419809e402ebf7cd09c2deaa29d",
-  "credentialUrl": "https://courses.edraak.org/certificates/9be3d419809e402ebf7cd09c2deaa29d",
-  "image": "assets/certificates/edraak/edraak-18.svg"
- },
- {
-  "id": "edraak-19",
-  "group": "edraak",
-  "title": {
-   "en": "تحسين محركات البحث",
-   "ar": "تحسين محركات البحث"
-  },
-  "issuer": {
-   "en": "مهارات من جوجل",
-   "ar": "مهارات من جوجل"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب أساسيات تحسين المواقع وتهيئتها لمحركات البحث SEO، ما هي أهم عوامل ترتيب وتصدّر النتائج على محرك جوجل، وما هي أفضل الطرق للوصول بصفحات الموقع إلى نتائج بحث جوجل، وكيف يمكن تحسين نتائج البحث المحلية باستخدام Google My Business",
-   "en": "The basics of search engine optimisation: the factors that decide ranking in Google, the best ways to get a site's pages into Google's results, and improving local results with Google My Business."
-  },
-  "credentialId": "c9170d0b85a64528be64758d59e9a91e",
-  "credentialUrl": "https://courses.edraak.org/certificates/c9170d0b85a64528be64758d59e9a91e",
-  "image": "assets/certificates/edraak/edraak-19.svg"
- },
- {
-  "id": "edraak-20",
-  "group": "edraak",
-  "title": {
-   "en": "Training of Trainers (TOT) - Introductory Crash Course",
-   "ar": "Training of Trainers (TOT) - Introductory Crash Course"
-  },
-  "issuer": {
-   "en": "International Board of Certified Trainers (IBCT)",
-   "ar": "المجلس الدولي للمدربين المعتمدين (IBCT)"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "دورة تأسيسية في مجال تدريب المدربين (TOT) من المجلس الدولي للمدربين المعتمدين، وهي جزء من برنامج المستوى المبتدئ لمدربي IBCT، وتعادل عشر ساعات تدريب تفاعلية. تغطي مقدمة في مجال تدريب المدربين، وكفايات المدرب المحترف، ومكونات التعلم الأساسية، ومبادئ تعلم الكبار، وأنماط التعلم VAK، وكتابة أهداف التدريب، وأنشطة كسر الجمود، ومقدمة في تطوير أنشطة التدريب.",
-   "en": "An introductory crash course in training of trainers from the International Board of Certified Trainers, part of the IBCT TOT Novice Trainer level program and equivalent to ten interactive training hours: intro to the training field, competencies of a professional trainer, key ingredients of learning, adult learning principles, VAK learning styles, writing training objectives, icebreakers and energizers, and intro to developing training activities."
-  },
-  "credentialUrl": "https://courses.edraak.org/certificates/555e83d889f342f9b0e5515bb7109ad5",
-  "image": "assets/certificates/edraak/edraak-20.svg",
-  "credentialId": "555e83d889f342f9b0e5515bb7109ad5"
- },
- {
-  "id": "edraak-21",
-  "group": "edraak",
-  "title": {
-   "en": "التدريس عبر الإنترنت: كن جاهزًا الآن!",
-   "ar": "التدريس عبر الإنترنت: كن جاهزًا الآن!"
-  },
-  "issuer": {
-   "en": "UCL_LU",
-   "ar": "UCL_LU"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "هذا المساق موجه للمعلمين في السياقات المختلفة الذين يودون الحصول على الدعم في التدريس عبر الإنترنت. تتناول الدورة التحديات التي تقابلنا عند التعلّم، وتوفر إطارًا علميًا لتصميم عملية تعليمية عبر الإنترنت.",
-   "en": "For teachers who want support with teaching online: the challenges learning runs into, and a scientific framework for designing an online learning process."
-  },
-  "credentialId": "57b17c08344a4db28a570bfeb96d9c22",
-  "credentialUrl": "https://courses.edraak.org/certificates/57b17c08344a4db28a570bfeb96d9c22",
-  "image": "assets/certificates/edraak/edraak-21.svg"
- },
- {
-  "id": "edraak-22",
-  "group": "edraak",
-  "title": {
-   "en": "إدارة القلق والصدمات النفسية",
-   "ar": "إدارة القلق والصدمات النفسية"
-  },
-  "issuer": {
-   "en": "Arab Reporters for Investigative Journalism",
-   "ar": "Arab Reporters for Investigative Journalism"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-08",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلم في هذا المساق على الدعم اللازم للصحّة العقلية للصحفيين وللناشطيين الاجتماعيين والعاملين في مجال الإعلام العربي بشكل عام لتوفير معلومات عمليّة حول كيفيّة المعالجة والتعامل مع الصدمات النفسية والاضطرابات",
-   "en": "Mental-health support for journalists, social activists and media workers in the Arab world: practical information on handling psychological trauma and stress disorders."
-  },
-  "credentialId": "17cd6c36b59b4fe7bd8d626cb4b3f002",
-  "credentialUrl": "https://courses.edraak.org/certificates/17cd6c36b59b4fe7bd8d626cb4b3f002",
-  "image": "assets/certificates/edraak/edraak-22.svg"
- },
- {
-  "id": "edraak-23",
-  "group": "edraak",
-  "title": {
-   "en": "أساسيات الحاسوب",
-   "ar": "أساسيات الحاسوب"
-  },
-  "issuer": {
-   "en": "Specto",
-   "ar": "Specto"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في هذه الدورة المفاهيم الضرورية في أساسيات الحاسوب والتعامل مع كافة مكوناته، كأدوات الإدخال والإخراج، ووحدات التخزين والضغط والشبكات والامن والحماية وكيفية التحكم بالحاسوب بشكل عام. الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
-   "en": "The concepts behind computer basics and its components: input and output devices, storage, compression, networks, security and protection, and controlling the machine. Part of the ICDL-Base series."
-  },
-  "credentialId": "6b5a1548e038427c95100a531d4a0255",
-  "credentialUrl": "https://courses.edraak.org/certificates/6b5a1548e038427c95100a531d4a0255",
-  "image": "assets/certificates/edraak/edraak-23.svg"
- },
- {
-  "id": "edraak-24",
-  "group": "edraak",
-  "title": {
-   "en": "أساسيات الانترنت والمراسلات",
-   "ar": "أساسيات الانترنت والمراسلات"
-  },
-  "issuer": {
-   "en": "Specto",
-   "ar": "Specto"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب كيفية استخدام البريد الإلكتروني باستخدام Outlook بإتقان، ومفاهيم عامة وشاملة عن تصفّح الإنترنت والاتصال والتواصل، وما هي أفضل ممارسات استخدام الإنترنت بأمان، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
-   "en": "Using email properly with Outlook, the general concepts of browsing, connecting and communicating online, and the best practices for using the internet safely. Part of the ICDL-Base series."
-  },
-  "credentialId": "5c571d6f738140179a40d5fb815eec40",
-  "credentialUrl": "https://courses.edraak.org/certificates/5c571d6f738140179a40d5fb815eec40",
-  "image": "assets/certificates/edraak/edraak-24.svg"
- },
- {
-  "id": "edraak-25",
-  "group": "edraak",
-  "title": {
-   "en": "أساسيات ممارسة الرياضة: في المنزل والنادي",
-   "ar": "أساسيات ممارسة الرياضة: في المنزل والنادي"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-08",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرف الطالب في الدورة على مفاهيم أساسية في ممارسة الرياضة، لماذا وكيف يجب الحفاظ على جسم رياضي رشيق، مع التعرف على العديد من التمارين التي يمكن إجراءها في المنزل وفي النادي الرياضي",
-   "en": "Basic concepts of exercise: why and how to keep a fit body, with a set of exercises that can be done at home or at the gym."
-  },
-  "credentialId": "5def190c801f421e8c6f41ac21618419",
-  "credentialUrl": "https://courses.edraak.org/certificates/5def190c801f421e8c6f41ac21618419",
-  "image": "assets/certificates/edraak/edraak-25.svg"
- },
- {
-  "id": "edraak-26",
-  "group": "edraak",
-  "title": {
-   "en": "معالج النصوص",
-   "ar": "معالج النصوص"
-  },
-  "issuer": {
-   "en": "Specto",
-   "ar": "Specto"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في هذه الدورة أساسيات التعامل مع النصوص والتنسيقات والتعديل عليها باستخدام برنامج Word، حيث غطّت الدورة مواضيع مختلفة مثل الرموز الخاصة، طرق البحث والإبدال، الأنماط والكائنات، وكيفية دمج المراسلات وتحضير المخرجات، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
-   "en": "Working with text, formatting and editing in Word: special characters, find and replace, styles and objects, mail merge and preparing output. Part of the ICDL-Base series."
-  },
-  "credentialId": "4b74459aacad427f98760bc0260eae36",
-  "credentialUrl": "https://courses.edraak.org/certificates/4b74459aacad427f98760bc0260eae36",
-  "image": "assets/certificates/edraak/edraak-26.svg"
- },
- {
-  "id": "edraak-27",
-  "group": "edraak",
-  "title": {
-   "en": "المكافحة والتوعية بمرض السرطان",
-   "ar": "المكافحة والتوعية بمرض السرطان"
-  },
-  "issuer": {
-   "en": "King Hussein Cancer Foundation &amp; Center",
-   "ar": "King Hussein Cancer Foundation &amp; Center"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-03",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف الطالب في هذا المساق على تعريف شامل لمرض السرطان، وأعراضه وأكثر أنواعه انتشاراً في الوطن العربي والعالم، طرق الوقاية منه بمختلف أنواعه، وأهمية وكيفية المكافحة والتوعية بمرض السرطان في المجتمع، مع تركيز على سرطان الثدي وطرق الكشف المبكر عنه وسرطان القولون،",
-   "en": "Cancer: what it is, its symptoms, the types most common in the Arab world and worldwide, prevention, and how to raise awareness in the community, with a focus on breast cancer and early detection and on colon cancer."
-  },
-  "credentialId": "b1d5e67ee18f48e4ae93f2ecdc8894f9",
-  "credentialUrl": "https://courses.edraak.org/certificates/b1d5e67ee18f48e4ae93f2ecdc8894f9",
-  "image": "assets/certificates/edraak/edraak-27.svg"
- },
- {
-  "id": "edraak-28",
-  "group": "edraak",
-  "title": {
-   "en": "حل المشكلات واتخاذ القرارات",
-   "ar": "حل المشكلات واتخاذ القرارات"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في المساق كيفية تطوير مهارات حل المشكلات واتخاذ القرار من خلال توضيح مفهوم المشكلات وآلية وصفها وتحديدها، كما قدّم المساق أيضاً عرضًا تفصيليًا لمراحل حل المشكلة الثلاث وكيفية تطبيق الخطوات في كل مرحلة مع ضرورة التعرّف على الأدوات المختلفة والتي تسهم في حل المشكلات والتفكير بإبداع وعلى…",
-   "en": "Problem solving and decision making: what a problem is and how to describe and define it, the three stages of solving a problem and how to apply the steps in each, and the tools that help solve problems and think creatively."
-  },
-  "credentialId": "19fab9d487214e6bbc013ad8a4de589d",
-  "credentialUrl": "https://courses.edraak.org/certificates/19fab9d487214e6bbc013ad8a4de589d",
-  "image": "assets/certificates/edraak/edraak-28.svg"
- },
- {
-  "id": "edraak-29",
-  "group": "edraak",
-  "title": {
-   "en": "التفكير الإبداعي والابتكار والتجديد",
-   "ar": "التفكير الإبداعي والابتكار والتجديد"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في هذا المساق كيفية استكشاف واستخراج إمكانات الإبداع الكامنة داخل كل شخص فينا، ثم تطوريها كمهارات لاستخدامها بشكل فعال في حياتنا الشخصية وكيف يمكننا نقل الإبداع والاستحداث إلى مكان العمل",
-   "en": "Finding and drawing out the creative potential inside each of us, developing it as a skill for personal life, and carrying creativity and innovation into the workplace."
-  },
-  "credentialId": "f30853a2cff14b0d961a556354c0a2d6",
-  "credentialUrl": "https://courses.edraak.org/certificates/f30853a2cff14b0d961a556354c0a2d6",
-  "image": "assets/certificates/edraak/edraak-29.svg"
- },
- {
-  "id": "edraak-30",
-  "group": "edraak",
-  "title": {
-   "en": "التعلم والتقييم والتفاعل الرقمي",
-   "ar": "التعلم والتقييم والتفاعل الرقمي"
-  },
-  "issuer": {
-   "en": "Queen Rania Teacher Academy",
-   "ar": "Queen Rania Teacher Academy"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "سنتعرف على تطبيقات للتقييم التكويني والحصول على تغذية راجعة، وكيف يمكن اتخاذ قرار حول الأداة التكنولوجية المناسبة للموقف التعليمي والمحتوى الذي تقوم بتدريسه.",
-   "en": "Applications for formative assessment and getting feedback, and how to decide which technology tool suits a given teaching situation and the content being taught."
-  },
-  "credentialId": "e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
-  "credentialUrl": "https://courses.edraak.org/certificates/e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
-  "image": "assets/certificates/edraak/edraak-30.svg"
- },
- {
-  "id": "edraak-31",
-  "group": "edraak",
-  "title": {
-   "en": "التواجد الرقمي الصحيح",
-   "ar": "التواجد الرقمي الصحيح"
-  },
-  "issuer": {
-   "en": "مهارات من جوجل",
-   "ar": "مهارات من جوجل"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب أفضل الممارسات للتواجد الصحيح على شبكة الإنترنت، من مواقع وتطبيقات وصفحات رسمية، وأهمية التحسين المحلي لنتائج البحث باستخدام Google My Business، والخطوات العملية لبناء محتوى رقمي مميز واستخدام حملات البريد الإلكتروني في التسويق بفعالية",
-   "en": "Best practice for a sound presence online, across official sites, apps and pages, the importance of local search optimisation with Google My Business, and the practical steps to building distinctive digital content and using email campaigns in marketing."
-  },
-  "credentialId": "f3b1d6402d9a47868522ff1dba0bd614",
-  "credentialUrl": "https://courses.edraak.org/certificates/f3b1d6402d9a47868522ff1dba0bd614",
-  "image": "assets/certificates/edraak/edraak-31.svg"
- },
- {
-  "id": "edraak-32",
-  "group": "edraak",
-  "title": {
-   "en": "الذكاء العاطفي",
-   "ar": "الذكاء العاطفي"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "اكتسب الطالب في هذا المساق مهارات الذكاء العاطفي وكيفية تنميته وإدراك فوائده وربطه بطبيعة ومكان العمل، كما تعرّف أيضاً على طرق اكتساب المهارات الاجتماعية والتواصل مع الآخرين بنجاح، والموازنة بين التفاؤل والتشاؤم والتأثير على الآخرين بفاعلية وتقبل الاختلاف",
-   "en": "Emotional intelligence: how to develop it, its benefits, and how it connects to the nature of the workplace, along with social skills, communicating successfully with others, balancing optimism and pessimism, and influencing others while accepting difference."
-  },
-  "credentialId": "a5272671c88b4110b67ae5a389b5dbc2",
-  "credentialUrl": "https://courses.edraak.org/certificates/a5272671c88b4110b67ae5a389b5dbc2",
-  "image": "assets/certificates/edraak/edraak-32.svg"
- },
- {
-  "id": "edraak-33",
-  "group": "edraak",
-  "title": {
-   "en": "على درب الحقيقة: الصحافة الاستقصائية",
-   "ar": "على درب الحقيقة: الصحافة الاستقصائية"
-  },
-  "issuer": {
-   "en": "Arab Reporters for Investigative Journalism",
-   "ar": "Arab Reporters for Investigative Journalism"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-30",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلّم في هذا المساق على أسس الصحافة الاستقصائية، متطلباتها والفرق بينها وبين الصحافة التقليدية، استكشاف المصادر وكيفية استخدامها بشكلها الأمثل، وأيضاً تطرّق المساق بشكل مفصّل إلى السرد القصصي للتحقيقات الاستقصائية والسرد القصصي التليفزيوني",
-   "en": "The foundations of investigative journalism, what it requires, how it differs from conventional journalism, finding sources and using them well, and storytelling for investigations and for television."
-  },
-  "credentialId": "f2453ecda6954ee3adcce90b404a39b8",
-  "credentialUrl": "https://courses.edraak.org/certificates/f2453ecda6954ee3adcce90b404a39b8",
-  "image": "assets/certificates/edraak/edraak-33.svg"
- },
- {
-  "id": "edraak-34",
-  "group": "edraak",
-  "title": {
-   "en": "التفكير الناقد",
-   "ar": "التفكير الناقد"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "هذا المساق درّب وطوّر مهارات التفكير بوضوح وعقلانية عن طريق الربط بين الأفكار للوصول إلى قرارات سليمة وحلول فعالة وخلاقة للمشاكل بصورة مستدامة",
-   "en": "Thinking clearly and rationally by connecting ideas, to reach sound decisions and effective, creative and lasting solutions to problems."
-  },
-  "credentialId": "09bbe40f2d9f42ec926591c5647f8d9a",
-  "credentialUrl": "https://courses.edraak.org/certificates/09bbe40f2d9f42ec926591c5647f8d9a",
-  "image": "assets/certificates/edraak/edraak-34.svg"
- },
- {
-  "id": "edraak-35",
-  "group": "edraak",
-  "title": {
-   "en": "أساسيات في الأمن السيبراني",
-   "ar": "أساسيات في الأمن السيبراني"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-28",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "المعلومات الأساسية في الأمن السيبراني والمصطلحات التقنية وأهم المفاهيم في عالم الأمن السيبراني",
-   "en": "The basic information, technical terms and main concepts of cybersecurity."
-  },
-  "credentialId": "005f1f7f4921424e9babb33bbd2fd6f7",
-  "credentialUrl": "https://courses.edraak.org/certificates/005f1f7f4921424e9babb33bbd2fd6f7",
-  "image": "assets/certificates/edraak/edraak-35.svg"
- },
- {
-  "id": "edraak-36",
-  "group": "edraak",
-  "title": {
-   "en": "مهارات متقدمة في تكنولوجيا التعليم",
-   "ar": "مهارات متقدمة في تكنولوجيا التعليم"
-  },
-  "issuer": {
-   "en": "Queen Rania Teacher Academy",
-   "ar": "Queen Rania Teacher Academy"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 3,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "سنتعرف على مهارات تكنولوجية متقدمة من خلال وحدة التفكير الحاسوبي والبرمجة، كما يتضمن المساق على جزء للقادة التربويين بحيث يعرض كيفية صياغة رؤية وخطط عمل لاستخدام التكنولوجيا في المدرسة لتتناسب مع التطور التكنولوجي.",
-   "en": "Advanced technology skills through computational thinking and programming, plus a part for education leaders on setting a vision and action plan for using technology in school."
-  },
-  "credentialId": "c55f6cf2e3164d74a1d23af5990ff2d9",
-  "credentialUrl": "https://courses.edraak.org/certificates/c55f6cf2e3164d74a1d23af5990ff2d9",
-  "image": "assets/certificates/edraak/edraak-36.svg"
- },
- {
-  "id": "edraak-37",
-  "group": "edraak",
-  "title": {
-   "en": "إنترنت الأشياء",
-   "ar": "إنترنت الأشياء"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-08",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعرّف المتعلّم في المساق على إنترنت الأشياء، تاريخه وبداية ظهوره، ما هي مكونات أي نظام متصل بالإنترنت، وكيف يؤثر على حياتنا اليومية في مجالات مختلفة، مع التعرّف على المتطلبات والمكونات لهذه التكنولوجيا والهيكل العام لبنائها، مع مقارنة بين المؤيدين والمعارضين لانترنت الأشياء ووجهات نظر الطرفين",
-   "en": "The Internet of Things: its history and beginnings, the components of any connected system, how it affects daily life across fields, what it takes to build one, and the arguments for and against it."
-  },
-  "credentialId": "134d76c9f70c495d89e0792b24af0a68",
-  "credentialUrl": "https://courses.edraak.org/certificates/134d76c9f70c495d89e0792b24af0a68",
-  "image": "assets/certificates/edraak/edraak-37.svg"
- },
- {
-  "id": "edraak-38",
-  "group": "edraak",
-  "title": {
-   "en": "الجداول الالكترونية",
-   "ar": "الجداول الالكترونية"
-  },
-  "issuer": {
-   "en": "Specto",
-   "ar": "Specto"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 2,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلّم الطالب في هذه الدورة أساسيات استخدام تطبيق الجداول الالكترونية باستخدام برنامج Excel، حيث غطّت الدورة جوانب الصيغ والدالات الرياضية والتنسيق، وكيفية إنشاء المخططات والتدقيق والطباعة، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
-   "en": "Spreadsheets in Excel: formulas, functions and formatting, building charts, auditing and printing. Part of the ICDL-Base series."
-  },
-  "credentialId": "6c7bfc5cada64c9b8ae8e4a795e91747",
-  "credentialUrl": "https://courses.edraak.org/certificates/6c7bfc5cada64c9b8ae8e4a795e91747",
-  "image": "assets/certificates/edraak/edraak-38.svg"
- },
- {
-  "id": "edraak-39",
-  "group": "edraak",
-  "title": {
-   "en": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة",
-   "ar": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة"
-  },
-  "issuer": {
-   "en": "",
-   "ar": ""
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "hours": 4,
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "تعلم الطالب في هذا المساق أساسيات التسويق الإلكتروني وكيفية إنشاء وإدارة الحملات الإعلانية الرقمية على الشبكات الإعلانية كشبكة جوجل للإعلان وعلى محركات البحث مثل محرك جوجل، وأيضاً الحملات الرقمية على منصات التواصل الاجتماعي المختلفة مثل فيسبوك وتويتر",
-   "en": "The basics of digital marketing and how to build and run digital ad campaigns on ad networks such as Google's and on search engines, plus campaigns on social platforms such as Facebook and Twitter."
-  },
-  "credentialId": "fa3b728adfa8439caa5a6004064e5cf5",
-  "credentialUrl": "https://courses.edraak.org/certificates/fa3b728adfa8439caa5a6004064e5cf5",
-  "image": "assets/certificates/edraak/edraak-39.svg"
- },
- {
-  "id": "edraak-spec-cybersecurity",
-  "group": "edraak",
-  "kind": "specialisation",
-  "title": {
-   "en": "تخصص الأمن السيبراني",
-   "ar": "تخصص الأمن السيبراني"
-  },
-  "issuer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "شهادة إتمام تخصص الأمن السيبراني من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مقدمة في الأمن السيبراني، وأساسيات في الأمن السيبراني، وحماية الأنظمة من الاختراقات، وتقنيات الهجوم والاختراق السيبراني، ومجالات العمل والمسار الوظيفي في الأمن السيبراني.",
-   "en": "Edraak's cyber security specialisation, completed in full: introduction to cyber security, cyber security fundamentals, protecting systems from breaches, cyber attack techniques, and careers and job paths in cyber security."
-  },
-  "credentialId": "b0bb559164e64d7fada7df48215b3158",
-  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/b0bb559164e64d7fada7df48215b3158/?lang=ar",
-  "image": "assets/certificates/edraak/spec-cybersecurity.svg"
- },
- {
-  "id": "edraak-spec-creativity",
-  "group": "edraak",
-  "kind": "specialisation",
-  "title": {
-   "en": "تخصص الإبداع في العمل",
-   "ar": "تخصص الإبداع في العمل"
-  },
-  "issuer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-11-03",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "شهادة إتمام تخصص الإبداع في العمل من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مهارات حل المشكلات واتخاذ القرارات، والذكاء العاطفي، والتفكير الناقد، والتفكير الإبداعي والتجديد.",
-   "en": "Edraak's creativity at work specialisation, completed in full: problem solving and decision making, emotional intelligence, critical thinking, and creative thinking and innovation."
-  },
-  "credentialId": "1566af7137ed46379487c1fd03c33765",
-  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/1566af7137ed46379487c1fd03c33765/?lang=ar",
-  "image": "assets/certificates/edraak/spec-creativity.svg"
- },
- {
-  "id": "edraak-spec-edtech",
-  "group": "edraak",
-  "kind": "specialisation",
-  "title": {
-   "en": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات",
-   "ar": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات"
-  },
-  "issuer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "شهادة إتمام تخصص تكنولوجيا التعليم من إدراك بالتعاون مع أكاديمية الملكة رانيا للمعلمين، أتمّ فيها المتعلم مساقات التخصص كاملة: مبادئ تكنولوجية ووسائل تواصل مهنية، ونماذج وتطبيقات تكنولوجيا التعليم، والتعلم والتقييم والتفاعل الرقمي، ومهارات متقدمة في تكنولوجيا التعليم.",
-   "en": "Edraak's education technology specialisation, run with the Queen Rania Teacher Academy: technology principles and professional communication tools, education technology models and applications, digital learning, assessment and interaction, and advanced education technology skills."
-  },
-  "credentialId": "0ed480bee49e406c930a0bf7b7a35eef",
-  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/0ed480bee49e406c930a0bf7b7a35eef/?lang=ar",
-  "image": "assets/certificates/edraak/spec-edtech.svg"
- },
- {
-  "id": "edraak-spec-icdl-base",
-  "group": "edraak",
-  "kind": "specialisation",
-  "title": {
-   "en": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية",
-   "ar": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية"
-  },
-  "issuer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "organizer": {
-   "en": "Edraak",
-   "ar": "إدراك"
-  },
-  "date": "2021-10-29",
-  "category": "Edraak",
-  "featured": false,
-  "description": {
-   "ar": "شهادة إتمام مسار «الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية» (ICDL-Base) من إدراك بالتعاون مع Specto، أتمّ فيها المتعلم مساقات المسار كاملة: أساسيات الحاسوب، ومعالجة النصوص، وجداول البيانات، وأساسيات الإنترنت. الشهادة تخص إتمام مساقات المسار على إدراك، وليست شهادة ICDL من مؤسسة ICDL.",
-   "en": "Completion of the ICDL-Base track on Edraak with Specto, covering computer essentials, word processing, spreadsheets and internet essentials in full. This certifies finishing the track's courses on Edraak; it is not an ICDL certificate from the ICDL Foundation."
-  },
-  "credentialId": "bd6021203174461b88e4b2991ad43e0a",
-  "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/bd6021203174461b88e4b2991ad43e0a/?lang=ar",
-  "image": "assets/certificates/edraak/spec-icdl-base.svg"
- }
+  {
+    "id": "nti-blue-team-bootcamp",
+    "group": "cybersecurity",
+    "title": {
+      "en": "Blue Team Cyber Security Boot Camp",
+      "ar": "معسكر الأمن السيبراني للفريق الأزرق (Blue Team)"
+    },
+    "issuer": {
+      "en": "National Telecommunication Institute (NTI)",
+      "ar": "المعهد القومي للاتصالات (NTI)"
+    },
+    "organizer": {
+      "en": "Digital Egypt Youth (DEY) HireReady initiative, Ministry of Communications and Information Technology (MCIT)",
+      "ar": "مبادرة شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، وزارة الاتصالات وتكنولوجيا المعلومات"
+    },
+    "date": "2026-04-01",
+    "period": {
+      "en": "5 January to 1 April 2026",
+      "ar": "5 يناير إلى 1 أبريل 2026"
+    },
+    "hours": 540,
+    "score": "91%",
+    "category": "Cybersecurity",
+    "featured": true,
+    "description": {
+      "en": "A 4-month Cybersecurity track of the Digital Egypt Youth HireReady program, delivered by NTI. Training period 5 Jan to 1 Apr 2026, 540 hours, final score 91%. NTI describes its HireReady tracks as a technical program plus a soft skills program with on-job training at an industry partner.",
+      "ar": "مسار الأمن السيبراني مدته 4 شهور ضمن برنامج شباب مصر الرقمية - الجاهز للتوظيف، ينفذه المعهد القومي للاتصالات. فترة التدريب من 5 يناير إلى 1 أبريل 2026، 540 ساعة، والدرجة النهائية 91%. يصف المعهد مساراته بأنها برنامج فني وبرنامج مهارات شخصية مع تدريب عملي لدى شريك صناعي."
+    },
+    "skills": [
+      "Blue Team Cyber Security"
+    ],
+    "image": "assets/certificates/cybersecurity/nti-blue-team-bootcamp.webp"
+  },
+  {
+    "id": "rowad-business-model",
+    "group": "rowad",
+    "title": {
+      "en": "Building a Business Model",
+      "ar": "بناء نموذج العمل"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "The nine building blocks of any business, drawing the idea on a Business Model Canvas, analysing existing models, communicating the idea, and bringing partners, customers and stakeholders into a model that works.",
+      "ar": "ما معنى نموذج العمل ولماذا هو أساس أي مشروع، واللبنات التسع التي يقوم عليها أي عمل تجاري، وكيف تُرسم فكرة المشروع على لوحة نموذج العمل، وتحليل النماذج القائمة، وتوصيل الفكرة بفعالية، وإشراك الشركاء والعملاء وأصحاب المصلحة في بناء نموذج ناجح."
+    },
+    "image": "assets/certificates/other/rowad-business-model.webp"
+  },
+  {
+    "id": "rowad-idea-to-project",
+    "group": "rowad",
+    "title": {
+      "en": "From Idea to Project in 30 Days",
+      "ar": "من فكرة إلى مشروع"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Takes a founder from idea to a project in 30 days. The ministry publishes this description together with Business Development in Startups: the development mindset, reading the financial position, strategy and the first-deal tactic, stakeholder mapping, the first meeting and the pitch, objections and negotiation through to closing.",
+      "ar": "البرنامج الذي ينقل الفكرة إلى مشروع في 30 يومًا. تنشر الوزارة وصفه مع «تطوير الأعمال في الشركات الناشئة» في فقرة واحدة، ويشمل ما تنشره: بناء عقلية العمل على التطوير، وقراءة الوضع المالي، واختيار الاستراتيجية وتكتيك الصفقة الأولى، والتواصل مع أصحاب المصلحة، والاجتماعات الأولى والعرض التقديمي، وإدارة الاعتراضات والتفاوض حتى الإغلاق."
+    },
+    "image": "assets/certificates/other/rowad-idea-to-project.webp"
+  },
+  {
+    "id": "riyada-2030-startup-finance",
+    "group": "rowad",
+    "title": {
+      "en": "Financial Management in Startups",
+      "ar": "الإدارة المالية في الشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Online training program in the Ministry's \"One Million Entrepreneurs\" campaign, which aims to qualify one million entrepreneurs by 2030. The program teaches the basic financial knowledge needed to start and run a startup: reading balance sheets, income statements and cash flow statements, simple startup financial planning, valuing a company concept, and how startups raise funding.",
+      "ar": "برنامج تدريبي عبر الإنترنت ضمن حملة \"المليون ريادي\" التي أطلقتها الوزارة بهدف تأهيل مليون رائد أعمال بحلول 2030. يتناول المعرفة المالية الأساسية اللازمة لبدء الشركات الناشئة وتشغيلها: قراءة الميزانيات العمومية وقوائم الدخل والتدفقات النقدية، والتخطيط المالي البسيط، وتقييم فكرة الشركة، وكيفية حصول الشركات الناشئة على التمويل."
+    },
+    "skills": [
+      "Startup financial management"
+    ],
+    "image": "assets/certificates/other/riyada-2030-startup-finance.webp"
+  },
+  {
+    "id": "rowad-effective-leadership",
+    "group": "rowad",
+    "title": {
+      "en": "Effective Leadership Skills",
+      "ar": "مهارات القيادة الفعالة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Running an effective team, delegation that enables the team, a healthy work-life balance, the academic theory behind leadership styles and techniques, a broad set of practical tools, and choosing the right delegation style for each situation.",
+      "ar": "إدارة فريق عمل بفعالية، والتفويض الذي يمكّن الفريق، والتوازن الصحي بين العمل والحياة، والنظريات الأكاديمية وراء أساليب القيادة وتقنياتها، وبناء مجموعة واسعة من الأدوات العملية، والفرق بين أنماط التفويض واختيار النمط المناسب لكل موقف."
+    },
+    "image": "assets/certificates/other/rowad-effective-leadership.webp"
+  },
+  {
+    "id": "rowad-idea-validation",
+    "group": "rowad",
+    "title": {
+      "en": "Startup Idea Validation",
+      "ar": "اختبار الفكرة للشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Identifying the target customer professionally before the company is built: who it is for, and which idea deserves to be built on. The ministry publishes this description together with Building a Startup Brand.",
+      "ar": "تحديد العميل المستهدف باحتراف قبل بناء الشركة: لمن تُبنى، وأي فكرة تستحق أن يُبنى عليها مشروع. وتنشر الوزارة وصف هذا البرنامج مع «بناء العلامة التجارية للشركات الناشئة» في فقرة واحدة."
+    },
+    "image": "assets/certificates/other/rowad-idea-validation.webp"
+  },
+  {
+    "id": "rowad-business-development",
+    "group": "rowad",
+    "title": {
+      "en": "Business Development in Startups",
+      "ar": "تطوير الأعمال في الشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Published together with From Idea to Project in 30 Days. Covers the development mindset, strategy and the first-deal tactic, isolating key stakeholders, cold email and calls, turning referrals into meetings, first meetings and positioning, building and delivering the pitch, pre-sales, objections and relationships, deal terms and negotiation through closing, then execution and expanding signed deals.",
+      "ar": "تنشر الوزارة وصفه مع «من فكرة إلى مشروع» في فقرة واحدة، ويغطي: عقلية العمل على التطوير، والاستراتيجية وتكتيك الصفقة الأولى، وعزل أصحاب المصلحة الرئيسيين، والبريد والمكالمات الباردة، وتحويل التوصيات إلى اجتماعات، والاجتماعات الأولى وتحديد المواقع وبناء العرض وتنفيذه، وأساليب ما قبل البيع، وإدارة الاعتراضات والعلاقات وشروط الصفقة والتفاوض والإغلاق، ثم التنفيذ وتوسيع الصفقات الموقعة."
+    },
+    "image": "assets/certificates/other/rowad-business-development.webp"
+  },
+  {
+    "id": "rowad-startup-brand",
+    "group": "rowad",
+    "title": {
+      "en": "Building a Startup Brand",
+      "ar": "بناء العلامة التجارية للشركات الناشئة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Techniques for a brand name that sticks, the basics of colour and typography, using images to raise value while keeping one consistent experience, designing a good logo on a budget, and building a mood board the way professionals do.",
+      "ar": "أفضل تقنيات اختيار اسم علامة يعلق في الذاكرة، وأساسيات الألوان والطباعة لاختيار التركيبة المناسبة، واستخدام الصور لرفع القيمة مع الحفاظ على تجربة متسقة، وتصميم شعار جيد في حدود الميزانية، وبناء لوحة مزاج كما يفعل المحترفون."
+    },
+    "image": "assets/certificates/other/rowad-startup-brand.webp"
+  },
+  {
+    "id": "rowad-investment-readiness",
+    "group": "rowad",
+    "title": {
+      "en": "Investment Readiness",
+      "ar": "جاهزية الشركة للحصول على استثمار"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Whether investment suits you, its effect on your startup, the minimum five requirements for raising, the different types of investor, and how to find the right one.",
+      "ar": "هل الاستثمار مناسب لك، وما أثره على شركتك الناشئة، والحد الأدنى من المتطلبات الخمسة للحصول على استثمار، وأنواع المستثمرين المختلفة، وكيف تجد المستثمر المناسب."
+    },
+    "image": "assets/certificates/other/rowad-investment-readiness.webp"
+  },
+  {
+    "id": "rowad-effective-teams",
+    "group": "rowad",
+    "title": {
+      "en": "Building Effective Work Teams",
+      "ar": "بناء فرق عمل فعالة"
+    },
+    "issuer": {
+      "en": "Ministry of Planning and Economic Development (Riyada 2030 project)",
+      "ar": "وزارة التخطيط والتنمية الاقتصادية (مشروع رواد 2030)"
+    },
+    "organizer": {
+      "en": "Riyada 2030 project, \"One Million Entrepreneurs\" campaign",
+      "ar": "مشروع رواد 2030، حملة \"المليون ريادي\""
+    },
+    "date": "",
+    "category": "Business and entrepreneurship",
+    "featured": false,
+    "description": {
+      "en": "Building and developing the team inside a startup. The ministry lists it among the second-phase topics as building and developing startup teams.",
+      "ar": "برنامج من الحملة حول بناء فريق العمل داخل الشركة الناشئة وتطويره. تدرجه الوزارة في موضوعات المرحلة الثانية باسم «بناء وتطوير فرق العمل في الشركات الناشئة»."
+    },
+    "image": "assets/certificates/other/rowad-effective-teams.webp"
+  },
+  {
+    "id": "hp-life-selling-online",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Selling Online",
+      "ar": "البيع عبر الإنترنت"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Building an effective online product listing, taking and editing digital product photos, and choosing the best online sales site or sites for the product.",
+      "ar": "إنشاء قائمة منتجات فعّالة تُعرض عبر الإنترنت، وتصوير صور المنتجات الرقمية وتحريرها، واختيار أفضل موقع أو مواقع لبيع المنتج."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/45e3ca3e-1428-4d34-be3f-e7947904fb60",
+    "image": "assets/certificates/digital-marketing/hp-life-selling-online.webp"
+  },
+  {
+    "id": "hp-life-business-communications",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Business Communications",
+      "ar": "عمليات التواصل في العمل"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "What effective communication at work looks like, identifying and analysing the target audience, and using communication channels to carry a message effectively.",
+      "ar": "خصائص التواصل الفعّال في العمل، وتحديد الجمهور المستهدف وتحليله، واستخدام قنوات التواصل لنقل الرسالة بفعالية."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/b779d7a0-31a2-4552-a2a1-605db0aa2bf1",
+    "image": "assets/certificates/digital-marketing/hp-life-business-communications.webp"
+  },
+  {
+    "id": "hp-life-unique-value-proposition",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Unique Value Proposition",
+      "ar": "مقترح القيمة الفريدة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Assessing the strength of your own business, studying competitors' strengths and weaknesses, and using that information to build a unique value proposition.",
+      "ar": "تقييم قوة العمل نفسه، ودراسة نقاط القوة والضعف عند المنافسين، واستخدام هذه المعلومات لبناء مقترح قيمة فريد."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/c3429ef9-e705-41d0-92a4-f0080511a00c",
+    "image": "assets/certificates/digital-marketing/hp-life-unique-value-proposition.webp"
+  },
+  {
+    "id": "hp-life-crm",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Customer Relationship Management",
+      "ar": "علاقات العملاء"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Understanding current customers and their needs, understanding buying habits, and setting up a customer relationship management strategy for the business.",
+      "ar": "فهم العملاء الحاليين واحتياجاتهم، وفهم عادات الشراء لديهم، وإعداد استراتيجية لإدارة علاقات العملاء."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/1bda7410-eca8-4ee5-b19a-9abe265f74d3",
+    "image": "assets/certificates/digital-marketing/hp-life-crm.webp"
+  },
+  {
+    "id": "hp-life-pricing",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Pricing",
+      "ar": "تحديد الأسعار"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-31",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Setting fair prices for a product or service, using word-processing software to build tables that track pricing information, and doing the research needed to set prices.",
+      "ar": "تحديد سعر عادل للمنتج أو الخدمة، واستخدام برنامج معالجة نصوص لبناء جداول مخصصة لتتبع معلومات التسعير، وإجراء البحث اللازم لتحديد السعر."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/85f2068f-cf5f-46c9-8431-752f9be0b0e1",
+    "image": "assets/certificates/digital-marketing/hp-life-pricing.webp"
+  },
+  {
+    "id": "hp-life-social-entrepreneurship",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Social Entrepreneurship",
+      "ar": "ريادة الأعمال الاجتماعية"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Assessing whether a social business idea can create positive social impact, and how to build a financially sound social enterprise.",
+      "ar": "تقييم ما إذا كانت فكرة عمل اجتماعي يمكن أن تُحدث أثرًا اجتماعيًا إيجابيًا، وكيف تُبنى مؤسسة اجتماعية سليمة ماليًا."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/41aca016-2272-4b33-9c14-456d81649eae",
+    "image": "assets/certificates/digital-marketing/hp-life-social-entrepreneurship.webp"
+  },
+  {
+    "id": "hp-life-social-media-marketing",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Social Media Marketing",
+      "ar": "التسويق عبر شبكات التواصل الاجتماعي"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Free self-paced online course (up to 60 minutes) from HP LIFE. Covers using different social media platforms to promote a business and creating a Facebook advertisement targeted to customers.",
+      "ar": "دورة مجانية عبر الإنترنت ذاتية الوتيرة (حتى 60 دقيقة) من HP LIFE. تشرح كيفية استخدام منصات التواصل الاجتماعي المختلفة للترويج للأعمال وإنشاء إعلان على فيسبوك موجه للعملاء."
+    },
+    "skills": [
+      "Social media marketing",
+      "Facebook advertising"
+    ],
+    "credentialUrl": "https://www.life-global.org/certificate/535d2fd7-e99e-4ea3-871f-2918c6d754cf",
+    "image": "assets/certificates/digital-marketing/hp-life-social-media-marketing.webp"
+  },
+  {
+    "id": "hp-life-art-of-sales",
+    "group": "digital-marketing",
+    "title": {
+      "en": "The Art of Sales: Fundamentals of Selling",
+      "ar": "أساسيات فن البيع"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "The skills of a salesperson, understanding the buying habits of potential customers, and writing an elevator pitch to promote the business.",
+      "ar": "مهارات مسؤول المبيعات، وفهم عادات الشراء لدى العملاء المحتملين، وصياغة حديث المصعد للترويج للعمل."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/e870c2a9-17d6-4ba1-8fcd-666e6e6015f6",
+    "image": "assets/certificates/digital-marketing/hp-life-art-of-sales.webp"
+  },
+  {
+    "id": "hp-life-success-mindset",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Success Mindset",
+      "ar": "العقلية الناجحة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Developing a success mindset, creating a vision, goals and a plan for success, and building good work habits for a successful future.",
+      "ar": "تطوير عقلية النجاح، وبناء رؤية وأهداف وخطة نجاح، وإعداد عادات عمل جيدة لمستقبل ناجح."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/fd93d99f-b89b-45eb-a1e2-4fe376bb178f",
+    "image": "assets/certificates/digital-marketing/hp-life-success-mindset.webp"
+  },
+  {
+    "id": "hp-life-effective-leadership",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Effective Leadership",
+      "ar": "القيادة الفعّالة"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Evaluating and using different leadership approaches effectively, and using software to communicate and collaborate more productively as a leader.",
+      "ar": "تقييم مناهج القيادة المختلفة واستخدامها بفعالية، واستخدام البرامج للتواصل والتعاون بشكل أكثر إنتاجية كقائد."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/e6f104ab-4e92-419f-95e6-8ae8f4fdc7d6",
+    "image": "assets/certificates/digital-marketing/hp-life-effective-leadership.webp"
+  },
+  {
+    "id": "hp-life-target-audience",
+    "group": "digital-marketing",
+    "title": {
+      "en": "Getting Started: Who Is Your Target Audience?",
+      "ar": "البداية: ما جمهورك المستهدف؟"
+    },
+    "issuer": {
+      "en": "HP LIFE (HP Foundation)",
+      "ar": "HP LIFE (مؤسسة HP)"
+    },
+    "organizer": {
+      "en": "HP Foundation",
+      "ar": "مؤسسة HP"
+    },
+    "date": "2021-10-30",
+    "category": "Digital Marketing",
+    "featured": false,
+    "description": {
+      "en": "Writing effective survey questions and building an online survey to learn more about the target audience.",
+      "ar": "إعداد أسئلة استبيان فعّالة، وإنشاء استبيان عبر الإنترنت لمعرفة المزيد عن الجمهور المستهدف."
+    },
+    "credentialUrl": "https://www.life-global.org/certificate/49fc8ddf-af01-4fec-a327-660132353daf",
+    "image": "assets/certificates/digital-marketing/hp-life-target-audience.webp"
+  },
+  {
+    "id": "edraak-01",
+    "group": "edraak",
+    "title": {
+      "en": "أساسيات المهارات التقنية",
+      "ar": "أساسيات المهارات التقنية"
+    },
+    "issuer": {
+      "en": "Microsoft",
+      "ar": "Microsoft"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-08",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف الطالب في هذا المساق على أساسيات استخدام التقنيات الرقمية، كيف يعمل جهاز الحاسوب وكيفية التعامل مع مكوّناته، ما هي الطرق المختلفة للوصول إلى المعلومات على الانترنت، وأهمية مشاركة المعلومات بأمان وبمسؤولية عبر الإنترنت، وكيفية إنشاء محتوى رقمي ذو قيمة",
+      "en": "The basics of using digital technology: how a computer works and its parts, the different ways to reach information online, sharing information safely and responsibly, and creating digital content of real value."
+    },
+    "credentialId": "db76d3979a2747c893fa404b0d5880e9",
+    "credentialUrl": "https://courses.edraak.org/certificates/db76d3979a2747c893fa404b0d5880e9",
+    "image": "assets/certificates/edraak/edraak-01.svg"
+  },
+  {
+    "id": "edraak-02",
+    "group": "edraak",
+    "title": {
+      "en": "عالم الخلية السرطانية",
+      "ar": "عالم الخلية السرطانية"
+    },
+    "issuer": {
+      "en": "الباحثون السوريّون",
+      "ar": "الباحثون السوريّون"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-03",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف الطالب في هذا المساق على السمات البيولوجية الست الأساسية التي تكتسبها الخلية خلال تطور الأورام لدى البشر فضًلا عن السمات المكتشفة حديثًا لهذه الخلية والعوامل المساعدة لها وانعكاسات ذلك على الخيارات للممارسات السريرية العلاجية العلاجية المستقبلية للسرطان",
+      "en": "The six biological hallmarks a cell acquires as tumours develop in humans, the recently discovered hallmarks and the factors that assist them, and what that means for future clinical treatment options in cancer."
+    },
+    "credentialId": "9eaaa25f0cde428c9f1c4340483b2640",
+    "credentialUrl": "https://courses.edraak.org/certificates/9eaaa25f0cde428c9f1c4340483b2640",
+    "image": "assets/certificates/edraak/edraak-02.svg"
+  },
+  {
+    "id": "edraak-03",
+    "group": "edraak",
+    "title": {
+      "en": "إعادة تصور المدينة",
+      "ar": "إعادة تصور المدينة"
+    },
+    "issuer": {
+      "en": "delftx",
+      "ar": "delftx"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-08",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "قد لا تكون النٌهج التقليدية مناسبة للتصدي للتحديات الحضرية في العالم الناشئ. ويتطلب تعقيد البيئة الحضرية في الجنوب العالمي أن يتجاوز الاستراتيجيات والسياسات الحضرية التقليدية، وبناءً على ذلك،",
+      "en": "Why traditional approaches often fall short on urban challenges in the developing world, and three alternative urban themes explored through case studies: spatial justice, urban resilience, and housing provision and management."
+    },
+    "credentialId": "917875cf2c154007b726c1fd4c9a6e58",
+    "credentialUrl": "https://courses.edraak.org/certificates/917875cf2c154007b726c1fd4c9a6e58",
+    "image": "assets/certificates/edraak/edraak-03.svg"
+  },
+  {
+    "id": "edraak-04",
+    "group": "edraak",
+    "title": {
+      "en": "الصحة النفسية للاجئين",
+      "ar": "الصحة النفسية للاجئين"
+    },
+    "issuer": {
+      "en": "Jordan University of Science and Technology",
+      "ar": "Jordan University of Science and Technology"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "قدّم المساق تعريفاً شاملاً لوضع اللاجئيين و مشاكل اللاجئين بشكل عام في العالم عامةً و العالم العربي خاصة، وتعلّم الطالب فيه أهم مشاكل الصحة النفسية للاجئين وكيفية علاجها والتعامل معها، ما هي حقوق اللاجئين وواجباتهم،",
+      "en": "A broad picture of the situation of refugees worldwide and in the Arab world, the main mental-health problems refugees face and how they are treated, the rights and duties of refugees, and the first steps in supporting them."
+    },
+    "credentialId": "85bb41f6896c447cb58afbfc5656d43b",
+    "credentialUrl": "https://courses.edraak.org/certificates/85bb41f6896c447cb58afbfc5656d43b",
+    "image": "assets/certificates/edraak/edraak-04.svg"
+  },
+  {
+    "id": "edraak-05",
+    "group": "edraak",
+    "title": {
+      "en": "تقنيات الهجوم والإختراق السيبراني",
+      "ar": "تقنيات الهجوم والإختراق السيبراني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "ستقوم بالتعرف على نظام ال Kali Linux وأهم الأدوات المستخدمة به",
+      "en": "The Kali Linux system and the main tools used with it."
+    },
+    "credentialId": "da586bd2f37d439081aa12f54a66d360",
+    "credentialUrl": "https://courses.edraak.org/certificates/da586bd2f37d439081aa12f54a66d360",
+    "image": "assets/certificates/edraak/edraak-05.svg"
+  },
+  {
+    "id": "edraak-06",
+    "group": "edraak",
+    "title": {
+      "en": "مهارات مقابلة العمل",
+      "ar": "مهارات مقابلة العمل"
+    },
+    "issuer": {
+      "en": "Bayt.com",
+      "ar": "Bayt.com"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلم في هذا المساق على فن إجراء مقابلات عمل ناجحة وفعالة وتمت تغطية المواضيع الآتية: الأمور التي يبحث صاحب العمل في المرشح الأمثل، الأنواع المختلفة للمقابلات ومقابلات حديثي التخرج والطلبة، إضافةً إلى مجموعة واسعة من الأسئلة المختصة بقطاعات معينة وإجاباتها المقترحة",
+      "en": "How to run a successful job interview: what an employer looks for in the ideal candidate, the different interview formats, interviews for graduates and students, and a wide set of sector-specific questions with suggested answers."
+    },
+    "credentialId": "4926cf2209d9482798fa03b250fb4537",
+    "credentialUrl": "https://courses.edraak.org/certificates/4926cf2209d9482798fa03b250fb4537",
+    "image": "assets/certificates/edraak/edraak-06.svg"
+  },
+  {
+    "id": "edraak-07",
+    "group": "edraak",
+    "title": {
+      "en": "مبادئ البحث العلمي",
+      "ar": "مبادئ البحث العلمي"
+    },
+    "issuer": {
+      "en": "Amman Arab University",
+      "ar": "Amman Arab University"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "استعرض المساق الأسس النظرية والفلسفية للبحث العلمي، حيث تعرّف المتعلّم على أنواع المناهج البحثية في العلوم المختلفة إضافة إلى مراحل وخطوات اجراء البحوث العلمية من تحديد المشكلات البحثية وتحليلها، ومفهوم الفرضيات بنوعيها، وأدوات وأساليب جمع البيانات والمعلومات وخصائصها",
+      "en": "The theoretical and philosophical foundations of scientific research: research methods across disciplines, the stages of carrying out research from framing and analysing a research problem, the concept of hypotheses, and the tools and methods of collecting data."
+    },
+    "credentialId": "6e0ce855fd5249a1b7f7eb1cba7d188f",
+    "credentialUrl": "https://courses.edraak.org/certificates/6e0ce855fd5249a1b7f7eb1cba7d188f",
+    "image": "assets/certificates/edraak/edraak-07.svg"
+  },
+  {
+    "id": "edraak-08",
+    "group": "edraak",
+    "title": {
+      "en": "حماية الأنظمة من الاختراقات",
+      "ar": "حماية الأنظمة من الاختراقات"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "ستتعرف على أحدث الطرق وأكثرها فعالية في حماية الانظمة من الاختراقات وأهم أساليب الاختراق المنتشرة في عالم الأمن السيبراني",
+      "en": "The newest and most effective ways to protect systems from intrusion, and the attack methods most common in cybersecurity."
+    },
+    "credentialId": "5159759850d54516852dc5d831346f0b",
+    "credentialUrl": "https://courses.edraak.org/certificates/5159759850d54516852dc5d831346f0b",
+    "image": "assets/certificates/edraak/edraak-08.svg"
+  },
+  {
+    "id": "edraak-09",
+    "group": "edraak",
+    "title": {
+      "en": "مقدمة في الأمن السيبراني",
+      "ar": "مقدمة في الأمن السيبراني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "التعرف على أهم الامور الأساسية في الأمن السيبراني والجرائم الإلكترونية وانواع الهجمات والتهديدات",
+      "en": "The core ideas of cybersecurity and cybercrime, and the types of attacks and threats."
+    },
+    "credentialId": "14e1955f0b84453cb0072b3ce3480855",
+    "credentialUrl": "https://courses.edraak.org/certificates/14e1955f0b84453cb0072b3ce3480855",
+    "image": "assets/certificates/edraak/edraak-09.svg"
+  },
+  {
+    "id": "edraak-10",
+    "group": "edraak",
+    "title": {
+      "en": "مجالات العمل والمسار الوظيفي في الأمن السيبراني",
+      "ar": "مجالات العمل والمسار الوظيفي في الأمن السيبراني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "يختص هذا المساق في فهم الأدوار الوظيفية في الأمن السيبراني وما هي مجالات العمل والمسار الوظيفي في الأمن السيبراني",
+      "en": "The job roles inside cybersecurity, the fields of work, and the career path."
+    },
+    "credentialId": "2f02242c7f6b4c498e9ee747de5202bc",
+    "credentialUrl": "https://courses.edraak.org/certificates/2f02242c7f6b4c498e9ee747de5202bc",
+    "image": "assets/certificates/edraak/edraak-10.svg"
+  },
+  {
+    "id": "edraak-11",
+    "group": "edraak",
+    "title": {
+      "en": "الابتكار في العمل الحكومي",
+      "ar": "الابتكار في العمل الحكومي"
+    },
+    "issuer": {
+      "en": "The Mohammed Bin Rashid Centre for Government Innovation",
+      "ar": "The Mohammed Bin Rashid Centre for Government Innovation"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-30",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "مساق مقدم من قِبل مركز محمد بن راشد للابتكار الحكومي. ويوفّر هذا المساق منهجيات عالمية وأدواتٍ عملية لتمكين ولترسيخ ثقافة الابتكار في القطاع الحكومي وتعزيز آليات تحليل وسن سياسات عامة مبتكرة تلائم تحديات القرن الواحد والعشرين التي تواجه الحكومات.",
+      "en": "Worldwide methodologies and practical tools for building a culture of innovation in the public sector, and for analysing and drafting innovative public policy that meets the challenges governments face this century. Delivered by the Mohammed Bin Rashid Centre for Government Innovation."
+    },
+    "credentialId": "f8aebcfb88f24a668516de2e102e7d66",
+    "credentialUrl": "https://courses.edraak.org/certificates/f8aebcfb88f24a668516de2e102e7d66",
+    "image": "assets/certificates/edraak/edraak-11.svg"
+  },
+  {
+    "id": "edraak-12",
+    "group": "edraak",
+    "title": {
+      "en": "خدمة العملاء",
+      "ar": "خدمة العملاء"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 1,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلم على مفهوم خدمة العملاء وأهميتها وما هي محددات رضا الزبون، كيف يمكن لجودة الخدمات أن تؤثر على رضا العملاء، وما هي أساسيات التعامل مع العملاء ومنهجيات فهم العميل، وكيفية إدارة توقعات العملاء وأمور أخرى لضمان رفع مستوى خدمة العملاء لأي مؤسسة",
+      "en": "What customer service is and why it matters, what drives customer satisfaction, how service quality affects it, the basics of dealing with customers, methods for understanding them, and managing expectations."
+    },
+    "credentialId": "1396d598e68e4fe9b164b10f26f013d2",
+    "credentialUrl": "https://courses.edraak.org/certificates/1396d598e68e4fe9b164b10f26f013d2",
+    "image": "assets/certificates/edraak/edraak-12.svg"
+  },
+  {
+    "id": "edraak-13",
+    "group": "edraak",
+    "title": {
+      "en": "المهارات الاساسية للاسعافات الأولية",
+      "ar": "المهارات الاساسية للاسعافات الأولية"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف الطالب في المساق على كيفية التعامل مع المواقف الطارئة والحوادث بمختلف انواعها ومدى امكانية التدخل للمساعدة من عدمه، ناقش المساق كيفية التصرف في المواقف الطارئة والحوادث بمختلف انواعها: توقف القلب والتنفس، الاختناق أو الغصة ، اضطراب أو تغير درجة الوعي، الحروق والكسور والجروح والنزيف،",
+      "en": "How to handle emergencies and accidents of every kind and when intervention is possible: cardiac and respiratory arrest, choking, changed consciousness, burns, fractures, wounds and bleeding."
+    },
+    "credentialId": "a543b769e03140d19b71b6f50bbe56a9",
+    "credentialUrl": "https://courses.edraak.org/certificates/a543b769e03140d19b71b6f50bbe56a9",
+    "image": "assets/certificates/edraak/edraak-13.svg"
+  },
+  {
+    "id": "edraak-14",
+    "group": "edraak",
+    "title": {
+      "en": "نماذج وتطبيقات تكنولوجيا التعليم",
+      "ar": "نماذج وتطبيقات تكنولوجيا التعليم"
+    },
+    "issuer": {
+      "en": "Queen Rania Teacher Academy",
+      "ar": "Queen Rania Teacher Academy"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "يشمل نظريات وتطبيقات تكنولوجيا التعليم وأدوات مجانية تساعدك كمعلم على أداء مهامك بشكلٍ سهل ومتميز.",
+      "en": "Theories and applications of educational technology, and free tools that help a teacher do the job easily and well."
+    },
+    "credentialId": "58cdf5eb70674d0eb0e673b77a4f4146",
+    "credentialUrl": "https://courses.edraak.org/certificates/58cdf5eb70674d0eb0e673b77a4f4146",
+    "image": "assets/certificates/edraak/edraak-14.svg"
+  },
+  {
+    "id": "edraak-15",
+    "group": "edraak",
+    "title": {
+      "en": "بحوث الاعلام التفاعلي",
+      "ar": "بحوث الاعلام التفاعلي"
+    },
+    "issuer": {
+      "en": "Ajman University",
+      "ar": "Ajman University"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 6,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلّم على مفهوم بحوث الاعلام التفاعلي وقواعده الأساسية وتطبيقاته ومجالاته وخصائصه المميزة، ثم استخدام الأدوات المناسبة لمناهج البحث الإعلامي، ودراسة جمهور وسائل الإعلام التفاعلية والمحتوى الرقمي الإعلامي",
+      "en": "Interactive media research: its basic rules, applications, fields and distinguishing features, the right tools for media research methods, and studying interactive media audiences and digital media content."
+    },
+    "credentialId": "dcd64a4f2513426e930cfc9b93527917",
+    "credentialUrl": "https://courses.edraak.org/certificates/dcd64a4f2513426e930cfc9b93527917",
+    "image": "assets/certificates/edraak/edraak-15.svg"
+  },
+  {
+    "id": "edraak-16",
+    "group": "edraak",
+    "title": {
+      "en": "مبادئ تكنولوجية ووسائل تواصل مهنية",
+      "ar": "مبادئ تكنولوجية ووسائل تواصل مهنية"
+    },
+    "issuer": {
+      "en": "Queen Rania Teacher Academy",
+      "ar": "Queen Rania Teacher Academy"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "سنتعرف على أساسيات ومهارات التكنولوجيا الأساسية، وأدوات التواصل المهني وكيفية استخدام منصات التواصل الاجتماعي والاستفادة منها لتفعيل مجتمعات التعلم المهنية، كما سنتعرف على أساسيات السلامة والمواطنة الرقمية.",
+      "en": "Basic technology skills and professional communication tools, using social platforms to activate professional learning communities, and the basics of digital safety and digital citizenship."
+    },
+    "credentialId": "d9d6ec394742494cb6961ac9eaef1bc4",
+    "credentialUrl": "https://courses.edraak.org/certificates/d9d6ec394742494cb6961ac9eaef1bc4",
+    "image": "assets/certificates/edraak/edraak-16.svg"
+  },
+  {
+    "id": "edraak-17",
+    "group": "edraak",
+    "title": {
+      "en": "الإتيكيت المهني",
+      "ar": "الإتيكيت المهني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في هذا المساق أساسيات علم الاتيكيت بدءاً بنبذة تاريخية عنه وأصوله وفروعه وقواعده، وكيف يمكن التميّز في الاتيكيت في الانطباع الأول ولغة الجسد، وما هي فنون اتيكيت المحادثة والمظهر على المستوى الشخصي وفي مكان العمل >",
+      "en": "The basics of etiquette: its history, roots, branches and rules, standing out through first impressions and body language, and the etiquette of conversation and appearance in person and at work."
+    },
+    "credentialId": "3cb233d190cc4c3a996144d9e4d96259",
+    "credentialUrl": "https://courses.edraak.org/certificates/3cb233d190cc4c3a996144d9e4d96259",
+    "image": "assets/certificates/edraak/edraak-17.svg"
+  },
+  {
+    "id": "edraak-18",
+    "group": "edraak",
+    "title": {
+      "en": "التحليل الرقمي",
+      "ar": "التحليل الرقمي"
+    },
+    "issuer": {
+      "en": "مهارات من جوجل",
+      "ar": "مهارات من جوجل"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب كيفية قياس وتتبع جميع النشاطات على المواقع الإلكترونية باستخدام Google Analytics، خرائط التفاعل وتحليلات تطبيقات الهواتف الذكية، وكيفية استخدام Search Console لقياس تحسينات المواقع لمحركات البحث",
+      "en": "Measuring and tracking activity on websites with Google Analytics, heatmaps and mobile app analytics, and using Search Console to measure search improvements."
+    },
+    "credentialId": "9be3d419809e402ebf7cd09c2deaa29d",
+    "credentialUrl": "https://courses.edraak.org/certificates/9be3d419809e402ebf7cd09c2deaa29d",
+    "image": "assets/certificates/edraak/edraak-18.svg"
+  },
+  {
+    "id": "edraak-19",
+    "group": "edraak",
+    "title": {
+      "en": "تحسين محركات البحث",
+      "ar": "تحسين محركات البحث"
+    },
+    "issuer": {
+      "en": "مهارات من جوجل",
+      "ar": "مهارات من جوجل"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب أساسيات تحسين المواقع وتهيئتها لمحركات البحث SEO، ما هي أهم عوامل ترتيب وتصدّر النتائج على محرك جوجل، وما هي أفضل الطرق للوصول بصفحات الموقع إلى نتائج بحث جوجل، وكيف يمكن تحسين نتائج البحث المحلية باستخدام Google My Business",
+      "en": "The basics of search engine optimisation: the factors that decide ranking in Google, the best ways to get a site's pages into Google's results, and improving local results with Google My Business."
+    },
+    "credentialId": "c9170d0b85a64528be64758d59e9a91e",
+    "credentialUrl": "https://courses.edraak.org/certificates/c9170d0b85a64528be64758d59e9a91e",
+    "image": "assets/certificates/edraak/edraak-19.svg"
+  },
+  {
+    "id": "edraak-20",
+    "group": "edraak",
+    "title": {
+      "en": "Training of Trainers (TOT) - Introductory Crash Course",
+      "ar": "Training of Trainers (TOT) - Introductory Crash Course"
+    },
+    "issuer": {
+      "en": "International Board of Certified Trainers (IBCT)",
+      "ar": "المجلس الدولي للمدربين المعتمدين (IBCT)"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "دورة تأسيسية في مجال تدريب المدربين (TOT) من المجلس الدولي للمدربين المعتمدين، وهي جزء من برنامج المستوى المبتدئ لمدربي IBCT، وتعادل عشر ساعات تدريب تفاعلية. تغطي مقدمة في مجال تدريب المدربين، وكفايات المدرب المحترف، ومكونات التعلم الأساسية، ومبادئ تعلم الكبار، وأنماط التعلم VAK، وكتابة أهداف التدريب، وأنشطة كسر الجمود، ومقدمة في تطوير أنشطة التدريب.",
+      "en": "An introductory crash course in training of trainers from the International Board of Certified Trainers, part of the IBCT TOT Novice Trainer level program and equivalent to ten interactive training hours: intro to the training field, competencies of a professional trainer, key ingredients of learning, adult learning principles, VAK learning styles, writing training objectives, icebreakers and energizers, and intro to developing training activities."
+    },
+    "credentialUrl": "https://courses.edraak.org/certificates/555e83d889f342f9b0e5515bb7109ad5",
+    "image": "assets/certificates/edraak/edraak-20.svg",
+    "credentialId": "555e83d889f342f9b0e5515bb7109ad5"
+  },
+  {
+    "id": "edraak-21",
+    "group": "edraak",
+    "title": {
+      "en": "التدريس عبر الإنترنت: كن جاهزًا الآن!",
+      "ar": "التدريس عبر الإنترنت: كن جاهزًا الآن!"
+    },
+    "issuer": {
+      "en": "UCL_LU",
+      "ar": "UCL_LU"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "هذا المساق موجه للمعلمين في السياقات المختلفة الذين يودون الحصول على الدعم في التدريس عبر الإنترنت. تتناول الدورة التحديات التي تقابلنا عند التعلّم، وتوفر إطارًا علميًا لتصميم عملية تعليمية عبر الإنترنت.",
+      "en": "For teachers who want support with teaching online: the challenges learning runs into, and a scientific framework for designing an online learning process."
+    },
+    "credentialId": "57b17c08344a4db28a570bfeb96d9c22",
+    "credentialUrl": "https://courses.edraak.org/certificates/57b17c08344a4db28a570bfeb96d9c22",
+    "image": "assets/certificates/edraak/edraak-21.svg"
+  },
+  {
+    "id": "edraak-22",
+    "group": "edraak",
+    "title": {
+      "en": "إدارة القلق والصدمات النفسية",
+      "ar": "إدارة القلق والصدمات النفسية"
+    },
+    "issuer": {
+      "en": "Arab Reporters for Investigative Journalism",
+      "ar": "Arab Reporters for Investigative Journalism"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-08",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلم في هذا المساق على الدعم اللازم للصحّة العقلية للصحفيين وللناشطيين الاجتماعيين والعاملين في مجال الإعلام العربي بشكل عام لتوفير معلومات عمليّة حول كيفيّة المعالجة والتعامل مع الصدمات النفسية والاضطرابات",
+      "en": "Mental-health support for journalists, social activists and media workers in the Arab world: practical information on handling psychological trauma and stress disorders."
+    },
+    "credentialId": "17cd6c36b59b4fe7bd8d626cb4b3f002",
+    "credentialUrl": "https://courses.edraak.org/certificates/17cd6c36b59b4fe7bd8d626cb4b3f002",
+    "image": "assets/certificates/edraak/edraak-22.svg"
+  },
+  {
+    "id": "edraak-23",
+    "group": "edraak",
+    "title": {
+      "en": "أساسيات الحاسوب",
+      "ar": "أساسيات الحاسوب"
+    },
+    "issuer": {
+      "en": "Specto",
+      "ar": "Specto"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في هذه الدورة المفاهيم الضرورية في أساسيات الحاسوب والتعامل مع كافة مكوناته، كأدوات الإدخال والإخراج، ووحدات التخزين والضغط والشبكات والامن والحماية وكيفية التحكم بالحاسوب بشكل عام. الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+      "en": "The concepts behind computer basics and its components: input and output devices, storage, compression, networks, security and protection, and controlling the machine. Part of the ICDL-Base series."
+    },
+    "credentialId": "6b5a1548e038427c95100a531d4a0255",
+    "credentialUrl": "https://courses.edraak.org/certificates/6b5a1548e038427c95100a531d4a0255",
+    "image": "assets/certificates/edraak/edraak-23.svg"
+  },
+  {
+    "id": "edraak-24",
+    "group": "edraak",
+    "title": {
+      "en": "أساسيات الانترنت والمراسلات",
+      "ar": "أساسيات الانترنت والمراسلات"
+    },
+    "issuer": {
+      "en": "Specto",
+      "ar": "Specto"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب كيفية استخدام البريد الإلكتروني باستخدام Outlook بإتقان، ومفاهيم عامة وشاملة عن تصفّح الإنترنت والاتصال والتواصل، وما هي أفضل ممارسات استخدام الإنترنت بأمان، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+      "en": "Using email properly with Outlook, the general concepts of browsing, connecting and communicating online, and the best practices for using the internet safely. Part of the ICDL-Base series."
+    },
+    "credentialId": "5c571d6f738140179a40d5fb815eec40",
+    "credentialUrl": "https://courses.edraak.org/certificates/5c571d6f738140179a40d5fb815eec40",
+    "image": "assets/certificates/edraak/edraak-24.svg"
+  },
+  {
+    "id": "edraak-25",
+    "group": "edraak",
+    "title": {
+      "en": "أساسيات ممارسة الرياضة: في المنزل والنادي",
+      "ar": "أساسيات ممارسة الرياضة: في المنزل والنادي"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-08",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرف الطالب في الدورة على مفاهيم أساسية في ممارسة الرياضة، لماذا وكيف يجب الحفاظ على جسم رياضي رشيق، مع التعرف على العديد من التمارين التي يمكن إجراءها في المنزل وفي النادي الرياضي",
+      "en": "Basic concepts of exercise: why and how to keep a fit body, with a set of exercises that can be done at home or at the gym."
+    },
+    "credentialId": "5def190c801f421e8c6f41ac21618419",
+    "credentialUrl": "https://courses.edraak.org/certificates/5def190c801f421e8c6f41ac21618419",
+    "image": "assets/certificates/edraak/edraak-25.svg"
+  },
+  {
+    "id": "edraak-26",
+    "group": "edraak",
+    "title": {
+      "en": "معالج النصوص",
+      "ar": "معالج النصوص"
+    },
+    "issuer": {
+      "en": "Specto",
+      "ar": "Specto"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في هذه الدورة أساسيات التعامل مع النصوص والتنسيقات والتعديل عليها باستخدام برنامج Word، حيث غطّت الدورة مواضيع مختلفة مثل الرموز الخاصة، طرق البحث والإبدال، الأنماط والكائنات، وكيفية دمج المراسلات وتحضير المخرجات، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+      "en": "Working with text, formatting and editing in Word: special characters, find and replace, styles and objects, mail merge and preparing output. Part of the ICDL-Base series."
+    },
+    "credentialId": "4b74459aacad427f98760bc0260eae36",
+    "credentialUrl": "https://courses.edraak.org/certificates/4b74459aacad427f98760bc0260eae36",
+    "image": "assets/certificates/edraak/edraak-26.svg"
+  },
+  {
+    "id": "edraak-27",
+    "group": "edraak",
+    "title": {
+      "en": "المكافحة والتوعية بمرض السرطان",
+      "ar": "المكافحة والتوعية بمرض السرطان"
+    },
+    "issuer": {
+      "en": "King Hussein Cancer Foundation &amp; Center",
+      "ar": "King Hussein Cancer Foundation &amp; Center"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-03",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف الطالب في هذا المساق على تعريف شامل لمرض السرطان، وأعراضه وأكثر أنواعه انتشاراً في الوطن العربي والعالم، طرق الوقاية منه بمختلف أنواعه، وأهمية وكيفية المكافحة والتوعية بمرض السرطان في المجتمع، مع تركيز على سرطان الثدي وطرق الكشف المبكر عنه وسرطان القولون،",
+      "en": "Cancer: what it is, its symptoms, the types most common in the Arab world and worldwide, prevention, and how to raise awareness in the community, with a focus on breast cancer and early detection and on colon cancer."
+    },
+    "credentialId": "b1d5e67ee18f48e4ae93f2ecdc8894f9",
+    "credentialUrl": "https://courses.edraak.org/certificates/b1d5e67ee18f48e4ae93f2ecdc8894f9",
+    "image": "assets/certificates/edraak/edraak-27.svg"
+  },
+  {
+    "id": "edraak-28",
+    "group": "edraak",
+    "title": {
+      "en": "حل المشكلات واتخاذ القرارات",
+      "ar": "حل المشكلات واتخاذ القرارات"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في المساق كيفية تطوير مهارات حل المشكلات واتخاذ القرار من خلال توضيح مفهوم المشكلات وآلية وصفها وتحديدها، كما قدّم المساق أيضاً عرضًا تفصيليًا لمراحل حل المشكلة الثلاث وكيفية تطبيق الخطوات في كل مرحلة مع ضرورة التعرّف على الأدوات المختلفة والتي تسهم في حل المشكلات والتفكير بإبداع وعلى…",
+      "en": "Problem solving and decision making: what a problem is and how to describe and define it, the three stages of solving a problem and how to apply the steps in each, and the tools that help solve problems and think creatively."
+    },
+    "credentialId": "19fab9d487214e6bbc013ad8a4de589d",
+    "credentialUrl": "https://courses.edraak.org/certificates/19fab9d487214e6bbc013ad8a4de589d",
+    "image": "assets/certificates/edraak/edraak-28.svg"
+  },
+  {
+    "id": "edraak-29",
+    "group": "edraak",
+    "title": {
+      "en": "التفكير الإبداعي والابتكار والتجديد",
+      "ar": "التفكير الإبداعي والابتكار والتجديد"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في هذا المساق كيفية استكشاف واستخراج إمكانات الإبداع الكامنة داخل كل شخص فينا، ثم تطوريها كمهارات لاستخدامها بشكل فعال في حياتنا الشخصية وكيف يمكننا نقل الإبداع والاستحداث إلى مكان العمل",
+      "en": "Finding and drawing out the creative potential inside each of us, developing it as a skill for personal life, and carrying creativity and innovation into the workplace."
+    },
+    "credentialId": "f30853a2cff14b0d961a556354c0a2d6",
+    "credentialUrl": "https://courses.edraak.org/certificates/f30853a2cff14b0d961a556354c0a2d6",
+    "image": "assets/certificates/edraak/edraak-29.svg"
+  },
+  {
+    "id": "edraak-30",
+    "group": "edraak",
+    "title": {
+      "en": "التعلم والتقييم والتفاعل الرقمي",
+      "ar": "التعلم والتقييم والتفاعل الرقمي"
+    },
+    "issuer": {
+      "en": "Queen Rania Teacher Academy",
+      "ar": "Queen Rania Teacher Academy"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "سنتعرف على تطبيقات للتقييم التكويني والحصول على تغذية راجعة، وكيف يمكن اتخاذ قرار حول الأداة التكنولوجية المناسبة للموقف التعليمي والمحتوى الذي تقوم بتدريسه.",
+      "en": "Applications for formative assessment and getting feedback, and how to decide which technology tool suits a given teaching situation and the content being taught."
+    },
+    "credentialId": "e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
+    "credentialUrl": "https://courses.edraak.org/certificates/e4fc9ffa0e96415d9dde6b4cf8e2d7e0",
+    "image": "assets/certificates/edraak/edraak-30.svg"
+  },
+  {
+    "id": "edraak-31",
+    "group": "edraak",
+    "title": {
+      "en": "التواجد الرقمي الصحيح",
+      "ar": "التواجد الرقمي الصحيح"
+    },
+    "issuer": {
+      "en": "مهارات من جوجل",
+      "ar": "مهارات من جوجل"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب أفضل الممارسات للتواجد الصحيح على شبكة الإنترنت، من مواقع وتطبيقات وصفحات رسمية، وأهمية التحسين المحلي لنتائج البحث باستخدام Google My Business، والخطوات العملية لبناء محتوى رقمي مميز واستخدام حملات البريد الإلكتروني في التسويق بفعالية",
+      "en": "Best practice for a sound presence online, across official sites, apps and pages, the importance of local search optimisation with Google My Business, and the practical steps to building distinctive digital content and using email campaigns in marketing."
+    },
+    "credentialId": "f3b1d6402d9a47868522ff1dba0bd614",
+    "credentialUrl": "https://courses.edraak.org/certificates/f3b1d6402d9a47868522ff1dba0bd614",
+    "image": "assets/certificates/edraak/edraak-31.svg"
+  },
+  {
+    "id": "edraak-32",
+    "group": "edraak",
+    "title": {
+      "en": "الذكاء العاطفي",
+      "ar": "الذكاء العاطفي"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "اكتسب الطالب في هذا المساق مهارات الذكاء العاطفي وكيفية تنميته وإدراك فوائده وربطه بطبيعة ومكان العمل، كما تعرّف أيضاً على طرق اكتساب المهارات الاجتماعية والتواصل مع الآخرين بنجاح، والموازنة بين التفاؤل والتشاؤم والتأثير على الآخرين بفاعلية وتقبل الاختلاف",
+      "en": "Emotional intelligence: how to develop it, its benefits, and how it connects to the nature of the workplace, along with social skills, communicating successfully with others, balancing optimism and pessimism, and influencing others while accepting difference."
+    },
+    "credentialId": "a5272671c88b4110b67ae5a389b5dbc2",
+    "credentialUrl": "https://courses.edraak.org/certificates/a5272671c88b4110b67ae5a389b5dbc2",
+    "image": "assets/certificates/edraak/edraak-32.svg"
+  },
+  {
+    "id": "edraak-33",
+    "group": "edraak",
+    "title": {
+      "en": "على درب الحقيقة: الصحافة الاستقصائية",
+      "ar": "على درب الحقيقة: الصحافة الاستقصائية"
+    },
+    "issuer": {
+      "en": "Arab Reporters for Investigative Journalism",
+      "ar": "Arab Reporters for Investigative Journalism"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-30",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلّم في هذا المساق على أسس الصحافة الاستقصائية، متطلباتها والفرق بينها وبين الصحافة التقليدية، استكشاف المصادر وكيفية استخدامها بشكلها الأمثل، وأيضاً تطرّق المساق بشكل مفصّل إلى السرد القصصي للتحقيقات الاستقصائية والسرد القصصي التليفزيوني",
+      "en": "The foundations of investigative journalism, what it requires, how it differs from conventional journalism, finding sources and using them well, and storytelling for investigations and for television."
+    },
+    "credentialId": "f2453ecda6954ee3adcce90b404a39b8",
+    "credentialUrl": "https://courses.edraak.org/certificates/f2453ecda6954ee3adcce90b404a39b8",
+    "image": "assets/certificates/edraak/edraak-33.svg"
+  },
+  {
+    "id": "edraak-34",
+    "group": "edraak",
+    "title": {
+      "en": "التفكير الناقد",
+      "ar": "التفكير الناقد"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "هذا المساق درّب وطوّر مهارات التفكير بوضوح وعقلانية عن طريق الربط بين الأفكار للوصول إلى قرارات سليمة وحلول فعالة وخلاقة للمشاكل بصورة مستدامة",
+      "en": "Thinking clearly and rationally by connecting ideas, to reach sound decisions and effective, creative and lasting solutions to problems."
+    },
+    "credentialId": "09bbe40f2d9f42ec926591c5647f8d9a",
+    "credentialUrl": "https://courses.edraak.org/certificates/09bbe40f2d9f42ec926591c5647f8d9a",
+    "image": "assets/certificates/edraak/edraak-34.svg"
+  },
+  {
+    "id": "edraak-35",
+    "group": "edraak",
+    "title": {
+      "en": "أساسيات في الأمن السيبراني",
+      "ar": "أساسيات في الأمن السيبراني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-28",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "المعلومات الأساسية في الأمن السيبراني والمصطلحات التقنية وأهم المفاهيم في عالم الأمن السيبراني",
+      "en": "The basic information, technical terms and main concepts of cybersecurity."
+    },
+    "credentialId": "005f1f7f4921424e9babb33bbd2fd6f7",
+    "credentialUrl": "https://courses.edraak.org/certificates/005f1f7f4921424e9babb33bbd2fd6f7",
+    "image": "assets/certificates/edraak/edraak-35.svg"
+  },
+  {
+    "id": "edraak-36",
+    "group": "edraak",
+    "title": {
+      "en": "مهارات متقدمة في تكنولوجيا التعليم",
+      "ar": "مهارات متقدمة في تكنولوجيا التعليم"
+    },
+    "issuer": {
+      "en": "Queen Rania Teacher Academy",
+      "ar": "Queen Rania Teacher Academy"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 3,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "سنتعرف على مهارات تكنولوجية متقدمة من خلال وحدة التفكير الحاسوبي والبرمجة، كما يتضمن المساق على جزء للقادة التربويين بحيث يعرض كيفية صياغة رؤية وخطط عمل لاستخدام التكنولوجيا في المدرسة لتتناسب مع التطور التكنولوجي.",
+      "en": "Advanced technology skills through computational thinking and programming, plus a part for education leaders on setting a vision and action plan for using technology in school."
+    },
+    "credentialId": "c55f6cf2e3164d74a1d23af5990ff2d9",
+    "credentialUrl": "https://courses.edraak.org/certificates/c55f6cf2e3164d74a1d23af5990ff2d9",
+    "image": "assets/certificates/edraak/edraak-36.svg"
+  },
+  {
+    "id": "edraak-37",
+    "group": "edraak",
+    "title": {
+      "en": "إنترنت الأشياء",
+      "ar": "إنترنت الأشياء"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-08",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعرّف المتعلّم في المساق على إنترنت الأشياء، تاريخه وبداية ظهوره، ما هي مكونات أي نظام متصل بالإنترنت، وكيف يؤثر على حياتنا اليومية في مجالات مختلفة، مع التعرّف على المتطلبات والمكونات لهذه التكنولوجيا والهيكل العام لبنائها، مع مقارنة بين المؤيدين والمعارضين لانترنت الأشياء ووجهات نظر الطرفين",
+      "en": "The Internet of Things: its history and beginnings, the components of any connected system, how it affects daily life across fields, what it takes to build one, and the arguments for and against it."
+    },
+    "credentialId": "134d76c9f70c495d89e0792b24af0a68",
+    "credentialUrl": "https://courses.edraak.org/certificates/134d76c9f70c495d89e0792b24af0a68",
+    "image": "assets/certificates/edraak/edraak-37.svg"
+  },
+  {
+    "id": "edraak-38",
+    "group": "edraak",
+    "title": {
+      "en": "الجداول الالكترونية",
+      "ar": "الجداول الالكترونية"
+    },
+    "issuer": {
+      "en": "Specto",
+      "ar": "Specto"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 2,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلّم الطالب في هذه الدورة أساسيات استخدام تطبيق الجداول الالكترونية باستخدام برنامج Excel، حيث غطّت الدورة جوانب الصيغ والدالات الرياضية والتنسيق، وكيفية إنشاء المخططات والتدقيق والطباعة، الدورة جزء من سلسلة دورات الرخصة الدولية لقيادة الحاسوب ICDL-Base",
+      "en": "Spreadsheets in Excel: formulas, functions and formatting, building charts, auditing and printing. Part of the ICDL-Base series."
+    },
+    "credentialId": "6c7bfc5cada64c9b8ae8e4a795e91747",
+    "credentialUrl": "https://courses.edraak.org/certificates/6c7bfc5cada64c9b8ae8e4a795e91747",
+    "image": "assets/certificates/edraak/edraak-38.svg"
+  },
+  {
+    "id": "edraak-39",
+    "group": "edraak",
+    "title": {
+      "en": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة",
+      "ar": "التسويق الإلكتروني - إدارة الحملات الرقمية المدفوعة"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "hours": 4,
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "تعلم الطالب في هذا المساق أساسيات التسويق الإلكتروني وكيفية إنشاء وإدارة الحملات الإعلانية الرقمية على الشبكات الإعلانية كشبكة جوجل للإعلان وعلى محركات البحث مثل محرك جوجل، وأيضاً الحملات الرقمية على منصات التواصل الاجتماعي المختلفة مثل فيسبوك وتويتر",
+      "en": "The basics of digital marketing and how to build and run digital ad campaigns on ad networks such as Google's and on search engines, plus campaigns on social platforms such as Facebook and Twitter."
+    },
+    "credentialId": "fa3b728adfa8439caa5a6004064e5cf5",
+    "credentialUrl": "https://courses.edraak.org/certificates/fa3b728adfa8439caa5a6004064e5cf5",
+    "image": "assets/certificates/edraak/edraak-39.svg"
+  },
+  {
+    "id": "edraak-spec-cybersecurity",
+    "group": "edraak",
+    "kind": "specialisation",
+    "title": {
+      "en": "تخصص الأمن السيبراني",
+      "ar": "تخصص الأمن السيبراني"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "شهادة إتمام تخصص الأمن السيبراني من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مقدمة في الأمن السيبراني، وأساسيات في الأمن السيبراني، وحماية الأنظمة من الاختراقات، وتقنيات الهجوم والاختراق السيبراني، ومجالات العمل والمسار الوظيفي في الأمن السيبراني.",
+      "en": "Edraak's cyber security specialisation, completed in full: introduction to cyber security, cyber security fundamentals, protecting systems from breaches, cyber attack techniques, and careers and job paths in cyber security."
+    },
+    "credentialId": "b0bb559164e64d7fada7df48215b3158",
+    "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/b0bb559164e64d7fada7df48215b3158/?lang=ar",
+    "image": "assets/certificates/edraak/spec-cybersecurity.svg"
+  },
+  {
+    "id": "edraak-spec-creativity",
+    "group": "edraak",
+    "kind": "specialisation",
+    "title": {
+      "en": "تخصص الإبداع في العمل",
+      "ar": "تخصص الإبداع في العمل"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-11-03",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "شهادة إتمام تخصص الإبداع في العمل من إدراك، أتمّ فيها المتعلم مساقات التخصص كاملة: مهارات حل المشكلات واتخاذ القرارات، والذكاء العاطفي، والتفكير الناقد، والتفكير الإبداعي والتجديد.",
+      "en": "Edraak's creativity at work specialisation, completed in full: problem solving and decision making, emotional intelligence, critical thinking, and creative thinking and innovation."
+    },
+    "credentialId": "1566af7137ed46379487c1fd03c33765",
+    "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/1566af7137ed46379487c1fd03c33765/?lang=ar",
+    "image": "assets/certificates/edraak/spec-creativity.svg"
+  },
+  {
+    "id": "edraak-spec-edtech",
+    "group": "edraak",
+    "kind": "specialisation",
+    "title": {
+      "en": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات",
+      "ar": "تخصص تكنولوجيا التعليم: مبادئ، استراتيجيات، تطبيقات"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "شهادة إتمام تخصص تكنولوجيا التعليم من إدراك بالتعاون مع أكاديمية الملكة رانيا للمعلمين، أتمّ فيها المتعلم مساقات التخصص كاملة: مبادئ تكنولوجية ووسائل تواصل مهنية، ونماذج وتطبيقات تكنولوجيا التعليم، والتعلم والتقييم والتفاعل الرقمي، ومهارات متقدمة في تكنولوجيا التعليم.",
+      "en": "Edraak's education technology specialisation, run with the Queen Rania Teacher Academy: technology principles and professional communication tools, education technology models and applications, digital learning, assessment and interaction, and advanced education technology skills."
+    },
+    "credentialId": "0ed480bee49e406c930a0bf7b7a35eef",
+    "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/0ed480bee49e406c930a0bf7b7a35eef/?lang=ar",
+    "image": "assets/certificates/edraak/spec-edtech.svg"
+  },
+  {
+    "id": "edraak-spec-icdl-base",
+    "group": "edraak",
+    "kind": "specialisation",
+    "title": {
+      "en": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية",
+      "ar": "تخصص الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية"
+    },
+    "issuer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "organizer": {
+      "en": "Edraak",
+      "ar": "إدراك"
+    },
+    "date": "2021-10-29",
+    "category": "Edraak",
+    "featured": false,
+    "description": {
+      "ar": "شهادة إتمام مسار «الرخصة الدولية لقيادة الحاسوب – المهارات الأساسية» (ICDL-Base) من إدراك بالتعاون مع Specto، أتمّ فيها المتعلم مساقات المسار كاملة: أساسيات الحاسوب، ومعالجة النصوص، وجداول البيانات، وأساسيات الإنترنت. الشهادة تخص إتمام مساقات المسار على إدراك، وليست شهادة ICDL من مؤسسة ICDL.",
+      "en": "Completion of the ICDL-Base track on Edraak with Specto, covering computer essentials, word processing, spreadsheets and internet essentials in full. This certifies finishing the track's courses on Edraak; it is not an ICDL certificate from the ICDL Foundation."
+    },
+    "credentialId": "bd6021203174461b88e4b2991ad43e0a",
+    "credentialUrl": "https://programs.edraak.org/learn/verify-certificate/bd6021203174461b88e4b2991ad43e0a/?lang=ar",
+    "image": "assets/certificates/edraak/spec-icdl-base.svg"
+  }
 ]
