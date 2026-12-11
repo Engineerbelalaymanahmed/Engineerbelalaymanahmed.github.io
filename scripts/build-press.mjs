@@ -147,8 +147,8 @@ const html = `<!doctype html>
 <meta name="description" content="${esc(DESC)}">
 <meta name="author" content="${esc(t(P.name, 'en'))}">
 <meta name="theme-color" content="#000000">
-<link rel="preload" href="../fonts/tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../fonts/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="${esc(URL)}">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="${esc(NAME_EN)}">
