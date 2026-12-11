@@ -8,12 +8,17 @@ const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.s
 let lang=H.dataset.lang==='ar'?'ar':'en',site,P,S,I,api=null;const C={};
 // Data layer: the only place that knows where content lives. Set site.json "apiBase" to move to an API/CMS.
 // Counts printed in the copy come from certificates.json, never from typed digits.
-const NUMS=(a,str)=>{a=a||[];const iss=c=>((c.issuer&&(c.issuer.en||c.issuer.ar))||'').trim();return String(str)
+const NUMS=(a,str)=>{a=a||[];const iss=c=>((c.issuer&&(c.issuer.en||c.issuer.ar))||'').trim();
+ const grp=a.filter(c=>c.group==='edraak');const specs=grp.filter(c=>String(c.id).startsWith('edraak-spec')).length;
+ return String(str)
  .replace(/\{\{certCount\}\}/g,a.length)
- .replace(/\{\{issuerCount\}\}/g,new Set(a.map(iss).filter(Boolean)).size)
+ .replace(/\{\{edraakGroup\}\}/g,grp.length)
+ .replace(/\{\{edraakCourses\}\}/g,grp.length-specs)
+ .replace(/\{\{edraakSpecs\}\}/g,specs)
+ .replace(/\{\{namedIssuers\}\}/g,new Set(a.map(iss).filter(Boolean)).size)
+ .replace(/\{\{unspecifiedIssuers\}\}/g,a.filter(c=>!iss(c)).length)
  .replace(/\{\{hoursTotal\}\}/g,a.reduce((t,c)=>t+(Number(c.hours)||0),0))
- .replace(/\{\{verifyCount\}\}/g,a.filter(c=>c.credentialUrl).length)
- .replace(/\{\{edraakCount\}\}/g,a.filter(c=>iss(c)==='Edraak').length)};
+ .replace(/\{\{verifyCount\}\}/g,a.filter(c=>c.credentialUrl).length)};
 const get=n=>C[n]??=fetch(api?`${api}/${n}`:`${R}data/${DEV&&/^(certificates|projects)$/.test(n)?'samples/':''}${n}.json`).then(r=>r.ok?r.json():null).catch(()=>null);
 const t=v=>v&&typeof v==='object'?v[lang]??v.en??'':v??'';
 const ui=k=>I?.[lang]?.[k]??I?.en?.[k]??k.replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
