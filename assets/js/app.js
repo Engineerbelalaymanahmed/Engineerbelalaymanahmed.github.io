@@ -56,7 +56,7 @@ const wcard=(p,onDetails)=>{
   ?h('a',{class:'work-link',href:p.links[0].url,target:'_blank',rel:'noopener noreferrer'},t(p.links[0].label))
   :p.type==='project'?h('a',{class:'work-link',href:`${path('portfolio')}?p=${encodeURIComponent(p.slug)}`},ui('overview')):null;
  return h('article',{class:'card work'},p.banner?media:h('div',{class:'work-media'},media),body,
-  h('div',{class:'work-foot'},link,onDetails?h('button',{class:'work-more',type:'button',onclick:()=>onDetails(p)},ui('details')):null))};
+  h('div',{class:'work-foot'},link,onDetails?h('button',{class:'work-more',type:'button','aria-label':ui('details')+' — '+t(p.title),onclick:()=>onDetails(p)},ui('details')):null))};
 const WORKGROUPS=[
  {id:'channels',type:'channel',h:{en:'Nine Arabic YouTube channels',ar:'تسع قنوات يوتيوب عربية'},n:{en:'Owned and produced inside the EBAA network: idea, script, voice, illustration and publishing.',ar:'ملكي ومن إنتاج شبكة EBAA: الفكرة والكتابة والصوت والرسم والنشر.'}},
  {id:'client-work',type:'project',h:{en:'Client work',ar:'شغل لعملاء'},n:{en:'Brand identity design, delivered and published for the client.',ar:'تصميم هوية بصرية، اتسلّم واتنشر للعميل.'}},
@@ -174,7 +174,7 @@ async function certifications(){
  const num=n=>Number(n).toLocaleString('en-US');
  const link=c=>typeof c.credentialUrl==='string'&&/^https:\/\//.test(c.credentialUrl);
  const qrOf=c=>QR&&QR[c.id]?QR[c.id]:null;
- const qrEl=q=>{const s=D.createElement('span');s.className='cert-qr';s.innerHTML=q.svg;return s};
+ const qrEl=q=>{const s=D.createElement('span');s.className='cert-qr';try{const svg=new DOMParser().parseFromString(q.svg,'image/svg+xml').documentElement;if(svg&&svg.nodeName.toLowerCase()==='svg')s.appendChild(D.adoptNode(svg))}catch(e){}return s};
  const CATK={'Cybersecurity':'catCybersecurity','Business and entrepreneurship':'catBusiness','Digital Marketing':'catDigitalMarketing','Edraak':'catEdraak'};
  const catLabel=c=>CATK[c]?ui(CATK[c]):c;
  const yr=c=>String(c.date||'').slice(0,4);
@@ -238,7 +238,7 @@ async function certifications(){
    c.image?h('div',{class:'cta mt'},ext(asset(c.image),'btn',ui('fullView'))):null);
   dlg.showModal();
  };
- const card=c=>{const el=h('article',{class:'card cert-card',tabindex:'0',role:'button','aria-label':t(c.title),
+ const card=c=>{const el=h('article',{class:'card cert-card',tabindex:'0',role:'button',
    onclick:()=>open(c),onkeydown:e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}}},
    h('div',{class:'cert-thumb'},c.image?img(c.image,t(c.title)):null),
    h('div',{class:'cert-card-body'},
