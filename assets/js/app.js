@@ -475,9 +475,26 @@ function initRail(){
 
 // Only pages with a client renderer live here. The rest keep the HTML prerendered at build
 // time (scripts/prerender.mjs), so render() must not wipe it for a page with no entry.
+// The services page is prerendered in full, catalog included, so it reads with JS off.
+// This only wires the catalog's search and filters over that markup.
+function servicesEnhance(){
+ const root=D.getElementById('catalog');if(!root)return;
+ const q=root.querySelector('[data-cat-q]'),pick=root.querySelector('[data-cat-section]'),mdl=root.querySelector('[data-cat-model]'),
+  cnt=root.querySelector('[data-cat-count]'),none=root.querySelector('[data-cat-empty]');
+ if(!q||!pick||!mdl||!cnt)return;
+ const cards=[...root.querySelectorAll('[data-svc]')],groups=[...root.querySelectorAll('[data-cat-group]')],
+  hay=cards.map(c=>(c.dataset.search||'').toLowerCase());
+ const apply=()=>{const words=q.value.toLowerCase().split(/\s+/).filter(Boolean);let n=0;
+  cards.forEach((c,i)=>{const ok=(!pick.value||c.dataset.cat===pick.value)&&(!mdl.value||c.dataset.model===mdl.value)&&words.every(w=>hay[i].includes(w));c.hidden=!ok;if(ok)n++});
+  groups.forEach(g=>{g.hidden=!g.querySelector('[data-svc]:not([hidden])')});
+  cnt.textContent=n+' / '+cards.length;if(none)none.hidden=n>0};
+ q.addEventListener('input',apply);pick.addEventListener('change',apply);mdl.addEventListener('change',apply);
+ apply();
+}
 const pages={home,information,portfolio,certifications,'marketing-alexandria':marketingAlexandria};
 async function render(){
  H.lang=lang;H.dir=lang==='ar'?'rtl':'ltr';const $=i=>D.getElementById(i);
+ if(PAGE==='services'){servicesEnhance();return}
  if(!pages[PAGE])return;
  const main=$('main'), parts=(await pages[PAGE]()).filter(Boolean);
  const hero=PAGE==='home'&&main.querySelector(':scope > .hero');
