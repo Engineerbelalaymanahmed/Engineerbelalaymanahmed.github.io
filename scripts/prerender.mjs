@@ -21,17 +21,24 @@ const ARTS = (() => { try { return J('data/articles.json'); } catch { return [];
 // never from typed digits in the copy: the copy carries {{placeholders}} and this fills them.
 const NUMS = (() => {
   const issuerOf = c => ((c.issuer && (c.issuer.en || c.issuer.ar)) || '').trim();
+  const grp = CF.filter(c => c.group === 'edraak');
   const certCount = CF.length;
-  const issuerCount = new Set(CF.map(issuerOf).filter(Boolean)).size;
+  const edraakGroup = grp.length;
+  const edraakSpecs = grp.filter(c => String(c.id).startsWith('edraak-spec')).length;
+  const edraakCourses = edraakGroup - edraakSpecs;
+  const namedIssuers = new Set(CF.map(issuerOf).filter(Boolean)).size;
+  const unspecifiedIssuers = CF.filter(c => !issuerOf(c)).length;
   const hoursTotal = CF.reduce((a, c) => a + (Number(c.hours) || 0), 0);
   const verifyCount = CF.filter(c => c.credentialUrl).length;
-  const edraakCount = CF.filter(c => issuerOf(c) === 'Edraak').length;
   return s => String(s)
     .replace(/\{\{certCount\}\}/g, certCount)
-    .replace(/\{\{issuerCount\}\}/g, issuerCount)
+    .replace(/\{\{edraakGroup\}\}/g, edraakGroup)
+    .replace(/\{\{edraakCourses\}\}/g, edraakCourses)
+    .replace(/\{\{edraakSpecs\}\}/g, edraakSpecs)
+    .replace(/\{\{namedIssuers\}\}/g, namedIssuers)
+    .replace(/\{\{unspecifiedIssuers\}\}/g, unspecifiedIssuers)
     .replace(/\{\{hoursTotal\}\}/g, hoursTotal)
-    .replace(/\{\{verifyCount\}\}/g, verifyCount)
-    .replace(/\{\{edraakCount\}\}/g, edraakCount);
+    .replace(/\{\{verifyCount\}\}/g, verifyCount);
 })();
 let currentSlug = null;
 const fmtDate = (d, l = 'en') => { try { return new Date(d + 'T00:00:00Z').toLocaleDateString(l === 'ar' ? 'ar-EG' : 'en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}); } catch { return d; } };
