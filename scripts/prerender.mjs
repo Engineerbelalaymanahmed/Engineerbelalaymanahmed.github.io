@@ -17,6 +17,22 @@ const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i
 const ST = (() => { try { return J('data/stats.json'); } catch { return null; } })();
 const tl = (v, l) => v && typeof v === 'object' ? (v[l] ?? v.en ?? '') : (v ?? '');
 const ARTS = (() => { try { return J('data/articles.json'); } catch { return []; } })();
+// Numbers on the certifications and information pages come from data/certificates.json,
+// never from typed digits in the copy: the copy carries {{placeholders}} and this fills them.
+const NUMS = (() => {
+  const issuerOf = c => ((c.issuer && (c.issuer.en || c.issuer.ar)) || '').trim();
+  const certCount = CF.length;
+  const issuerCount = new Set(CF.map(issuerOf).filter(Boolean)).size;
+  const hoursTotal = CF.reduce((a, c) => a + (Number(c.hours) || 0), 0);
+  const verifyCount = CF.filter(c => c.credentialUrl).length;
+  const edraakCount = CF.filter(c => issuerOf(c) === 'Edraak').length;
+  return s => String(s)
+    .replace(/\{\{certCount\}\}/g, certCount)
+    .replace(/\{\{issuerCount\}\}/g, issuerCount)
+    .replace(/\{\{hoursTotal\}\}/g, hoursTotal)
+    .replace(/\{\{verifyCount\}\}/g, verifyCount)
+    .replace(/\{\{edraakCount\}\}/g, edraakCount);
+})();
 let currentSlug = null;
 const fmtDate = (d, l = 'en') => { try { return new Date(d + 'T00:00:00Z').toLocaleDateString(l === 'ar' ? 'ar-EG' : 'en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}); } catch { return d; } };
 const uiL = (k, l) => I[l]?.[k] ?? I.en[k] ?? k;
@@ -224,7 +240,7 @@ const pages = {
       + (meta.length ? `<dl class="about-meta">${meta.map(m => `<div><dt>${esc(m.label)}</dt><dd>${val(m.value)}</dd></div>`).join('')}</dl>` : '')
       + (profSec ? `<div class="about-profiles"><h2 class="small">${esc(profSec.h)}</h2><ul>${profSec.profiles.map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.label)}</a></li>`).join('')}</ul></div>` : '')
       + `<p class="mt"><a class="btn sm" href="{R}press/">${esc(ui('press'))}</a></p></aside>`;
-    const body = `<div class="about-body">${A.intro.map(x => `<p class="lead">${esc(x)}</p>`).join('')}${blocks.map(s => `<section class="about-block"><h2>${esc(s.h)}</h2>${s.p.map(x => `<p>${esc(x)}</p>`).join('')}</section>`).join('')}</div>`;
+    const body = `<div class="about-body">${A.intro.map(x => `<p class="lead">${esc(x)}</p>`).join('')}${blocks.map(s => `<section class="about-block"><h2>${esc(s.h)}</h2>${s.p.map(x => `<p>${esc(NUMS(x))}</p>`).join('')}</section>`).join('')}</div>`;
     return [head(A.heading), `<section class="sec about"><div class="wrap about-in">${aside}${body}</div></section>`, sec(ui('skills'), skGrid()), sec(ui('services'), svGrid())];
   },
   portfolio: () => {
@@ -289,7 +305,7 @@ const pages = {
     const groupBlock = (gr, kind) => {
       const items = CF.filter(c => c.group === gr.id && kindOf(c) === kind);
       if (!items.length) return '';
-      const body = `${gr.lead ? `<p class="lead">${esc(t(gr.lead))}</p>` : ''}${gr.details ? `<details class="cert-details"><summary>${esc(ui('certAboutIssuer'))}</summary><p class="small mut">${esc(t(gr.details))}</p></details>` : ''}${grid(items)}`;
+      const body = `${gr.lead ? `<p class="lead">${esc(NUMS(t(gr.lead)))}</p>` : ''}${gr.details ? `<details class="cert-details"><summary>${esc(ui('certAboutIssuer'))}</summary><p class="small mut">${esc(t(gr.details))}</p></details>` : ''}${grid(items)}`;
       return sec(t(gr.title), `${gr.level ? `<p class="gold small">${esc(t(gr.level))}</p>` : ''}${body}`);
     };
     const kindHead = k => k.title ? `<section class="sec rv in cert-kind"><div class="wrap"><h2 class="cert-kind-title">${esc(t(k.title))}</h2>${k.lead ? `<p class="lead">${esc(t(k.lead))}</p>` : ''}</div></section>` : '';
