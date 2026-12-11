@@ -8,6 +8,15 @@ for(const[n,req]of sets){const a=J(`data/${n}.json`),ids=new Set();
   if(x.url)ck(/^https:\/\//.test(x.url),`${n}[${i}] url must be https`);
   if(x.credentialUrl)ck(/^https:\/\//.test(x.credentialUrl),`${n}[${i}] credentialUrl must be https`)});
  if(n==='projects')ck(new Set(a.map(p=>p.slug)).size===a.length,'projects: duplicate slug')}
+const CAT=J('data/services-catalog.json'),cnums=new Set(),cids=new Set();
+CAT.categories.forEach(c=>{ck(c.title?.ar&&c.title?.en,`catalog ${c.id}: missing section title`);
+ c.services.forEach(x=>{ck(x.cat===c.id,`catalog ${x.id}: section mismatch`);ck(!cids.has(x.id),`catalog: duplicate id ${x.id}`);cids.add(x.id);
+  ck(!cnums.has(x.n),`catalog: duplicate number ${x.n}`);cnums.add(x.n);
+  for(const l of['ar','en']){ck(x.name?.[l],`catalog ${x.id}: missing name.${l}`);ck(x.desc?.[l],`catalog ${x.id}: missing desc.${l}`);ck(x.price?.[l],`catalog ${x.id}: missing price.${l}`)}
+  ck(!!CAT.models[x.model],`catalog ${x.id}: unknown pricing model ${x.model}`)})});
+ck(CAT.categories.length===7,`catalog: expected 7 sections, found ${CAT.categories.length}`);
+ck(cnums.size===61,`catalog: expected 61 services, found ${cnums.size}`);
+ck(J('data/packages.json').length===6,'packages: the six packages must stay');
 const AD='content/articles';
 if(existsSync(AD))for(const f of readdirSync(AD)){if(!/\.(ar|en)\.md$/.test(f))continue;const s2=readFileSync(join(AD,f),'utf8');
  ['title','summary','date','lang'].forEach(k=>ck(new RegExp('^'+k+':','m').test(s2),`content/articles/${f} missing ${k}`));
