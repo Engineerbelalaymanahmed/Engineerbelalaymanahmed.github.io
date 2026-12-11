@@ -9,7 +9,7 @@ import {socPath} from '../assets/js/soc-icons.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), I = J('data/i18n.json'),
-      SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'),
+      SV = J('data/services.json'), SK = J('data/skills.json'), PK = J('data/packages.json'), CT = J('data/services-catalog.json'),
       TM = J('data/terms.json'), PR = J('data/projects.json'), CF = J('data/certificates.json'),
       MKT = J('data/marketing-alexandria-page.json'),
       PRIV = J('data/privacy-page.json'),
@@ -65,6 +65,42 @@ const cta = () => sec(ui('ctaTitle'), `<div class="cta"><a class="btn p" href="{
 const svGrid = () => `<div class="grid">${SV.map(s => `<article class="card"><h3>${esc(t(s.title))}</h3><p class="mut">${esc(t(s.text))}</p></article>`).join('')}</div>`;
 const skGrid = () => `<div class="grid">${SK.map(g => `<div class="card"><h3>${esc(t(g.group))}</h3><ul class="tags">${g.items.map(x => `<li class="tag">${esc(t(x))}</li>`).join('')}</ul></div>`).join('')}</div>`;
 const chips = a => `<ul class="tags">${a.map(x => `<li class="tag">${esc(t(x))}</li>`).join('')}</ul>`;
+
+// Services catalog: every service and its price lives in data/services-catalog.json.
+// The markup here only formats it, so a price changes in one place and nowhere else.
+const cl = v => (v && typeof v === 'object' ? v[lang] ?? v.en ?? '' : v ?? '');
+const wa = txt => 'https://wa.me/201026531399?text=' + encodeURIComponent(txt);
+const svcCard = (s, catTitle) => {
+  const model = cl(CT.models[s.model] || {}), order = cl(CT.meta.order),
+        notes = (s.notes || []).map(n => `<li>${esc(cl(n))}</li>`).join(''),
+        hay = [s.name.ar, s.name.en, cl(s.desc), cl(s.price), catTitle, model].join(' '),
+        msg = lang === 'ar' ? `مرحبًا، عايز أطلب خدمة: ${cl(s.name)} — من دليل الخدمات.` : `Hello, I would like to request the service: ${cl(s.name)} — from the services catalog.`;
+  return `<article class="card svc" data-svc data-cat="${esc(s.cat)}" data-model="${esc(s.model)}" data-search="${esc(hay)}">
+<h4 class="svc-name"><span class="svc-no" aria-hidden="true">${s.n}</span> ${esc(cl(s.name))}</h4>
+<p class="mut small svc-desc">${esc(cl(s.desc))}</p>
+<p class="svc-price">${esc(cl(s.price))}</p>
+<p class="svc-meta"><span class="pill">${esc(model)}</span></p>${notes ? `<ul class="svc-notes small mut">${notes}</ul>` : ''}
+<a class="btn sm svc-btn" href="${esc(wa(msg))}" target="_blank" rel="noopener noreferrer">${esc(order)}</a></article>`;
+};
+const catSection = () => {
+  const M = CT.meta, total = CT.categories.reduce((n, c) => n + c.services.length, 0),
+        list = a => `<ul class="cat-list">${a.map(x => `<li>${esc(cl(x))}</li>`).join('')}</ul>`,
+        groups = CT.categories.map(c => `<section class="cat-group" data-cat-group aria-labelledby="cat-${esc(c.id)}">
+<div class="cat-h"><span class="cat-no" aria-hidden="true">${esc(c.num)}</span><h3 id="cat-${esc(c.id)}">${esc(cl(c.title))}</h3><p class="mut small cat-n">${c.services.length} ${esc(lang === 'ar' ? (c.services.length >= 3 && c.services.length <= 10 ? 'خدمات' : 'خدمة') : (c.services.length === 1 ? 'service' : 'services'))}</p></div>
+<div class="grid cat-grid">${c.services.map(s => svcCard(s, cl(c.title))).join('')}</div></section>`).join('');
+  return `<section class="sec rv in" id="catalog"><div class="wrap">
+<p class="gold small">${esc(cl(M.brand))}</p><h2>${esc(cl(M.title))}</h2>
+<p class="lead">${esc(cl(M.lead))}</p>
+<div class="cat-bar" role="search"><label class="sr" for="cat-q">${esc(cl(M.searchLabel))}</label>
+<input id="cat-q" type="search" data-cat-q placeholder="${esc(cl(M.searchLabel))}" autocomplete="off">
+<select data-cat-section aria-label="${esc(cl(M.allCats))}"><option value="">${esc(cl(M.allCats))}</option>${CT.categories.map(c => `<option value="${esc(c.id)}">${esc(cl(c.title))}</option>`).join('')}</select>
+<select data-cat-model aria-label="${esc(cl(M.allModels))}"><option value="">${esc(cl(M.allModels))}</option>${Object.entries(CT.models).map(([k, v]) => `<option value="${esc(k)}">${esc(cl(v))}</option>`).join('')}</select></div>
+<p class="small mut cat-count" data-cat-count aria-live="polite">${total} / ${total}</p>
+<div class="cat-groups">${groups}</div>
+<p class="empty cat-empty" data-cat-empty hidden>${esc(cl(M.noResults))}</p>
+<div class="two mt"><div class="card"><h3>${esc(cl(M.rulesTitle))}</h3>${list(CT.rules)}</div><div class="card"><h3>${esc(cl(M.termsTitle))}</h3>${list(CT.terms)}</div></div>
+<p class="small mt">${esc(cl(M.priceNote))} ${esc(cl(CT.launchNote))}</p></div></section>`;
+};
 
 const pkCard = p => {
   const f = p.features[lang] || p.features.en || [],
@@ -145,8 +181,9 @@ const pages = {
   ],
   services: () => [
     head(ui('services')),
-    sec(null, `<div class="cta"><a class="btn p" href="{R}marketing-alexandria/">${esc(lang === 'ar' ? 'تسويق إلكتروني في الإسكندرية' : 'Digital marketing in Alexandria')}</a></div>`),
+    sec(null, `<div class="cta"><a class="btn p" href="{R}marketing-alexandria/">${esc(lang === 'ar' ? 'تسويق إلكتروني في الإسكندرية' : 'Digital marketing in Alexandria')}</a><a class="btn" href="#catalog">${esc(lang === 'ar' ? 'دليل الخدمات الكامل' : 'Full service catalog')}</a></div>`),
     sec(null, svGrid()),
+    catSection(),
     sec(ui('packages'), `<div>${pkGroup('foundation', 'pkFndTitle', 'pkFndIntro', 'pkFndNote')}${pkGroup('operations', 'pkOpsTitle', 'pkOpsIntro', 'pkOpsNote')}<p class="small mut mt">${esc(ui('estNote'))}</p></div>`),
     sec(ui('termsTitle'), `<div class="two">${tmBlk('foundation')}${tmBlk('operations')}</div>`),
     sec(ui('articles'), `<p class="lead">${esc(ui('articlesIntro'))}</p><div class="cta"><a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>`)
