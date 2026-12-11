@@ -102,8 +102,8 @@
     "ar": "منصة تعليم مفتوح"
    },
    "lead": {
-    "en": "{{edraakCount}} course-completion certificates from Edraak, all from 2021. Each has its own verification page, and the credential id printed on it is the same id in the link.",
-    "ar": "{{edraakCount}} شهادة إتمام مساقات من إدراك، جميعها من عام 2021. ولكل شهادة صفحة تحقق خاصة بها، ومعرّف الشهادة المطبوع عليها هو نفسه الموجود في الرابط."
+    "en": "{{edraakGroup}} certificates on the Edraak platform ({{edraakCourses}} courses and {{edraakSpecs}} specialisations), all from 2021. Each has its own verification page, and the credential id printed on it is the same id in the link.",
+    "ar": "{{edraakGroup}} شهادة على منصة إدراك ({{edraakCourses}} دورة و{{edraakSpecs}} تخصصات)، جميعها من عام 2021. ولكل شهادة صفحة تحقق خاصة بها، ومعرّف الشهادة المطبوع عليها هو نفسه الموجود في الرابط."
    },
    "details": {
     "en": "Edraak is the Arabic open online-course platform founded by the Queen Rania Foundation, working in partnership with edX. Courses here were delivered with content partners including Microsoft, the Queen Rania Teacher Academy, Specto, Google's Maharat, Arab Reporters for Investigative Journalism, delftx and Bayt.com. Each card shows the course's own summary as Edraak publishes it on the certificate's verification page, and the training hours where the page states them.",
