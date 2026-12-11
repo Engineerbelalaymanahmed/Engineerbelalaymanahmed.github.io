@@ -36,7 +36,7 @@ export function initSecurityTool(root, L) {
       <input id="pw" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="128" placeholder="${L.placeholder}" aria-describedby="pwm">
       <button type="button" class="btn sm tool-eye" aria-pressed="false">${L.show}</button>
     </div>
-    <div class="meter" id="pwm" role="img" aria-label=""><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="meter" id="pwm" role="img" aria-label="${L.labels[0]}"><i></i><i></i><i></i><i></i><i></i></div>
     <p class="tool-score" aria-live="polite"></p>
     <ul class="tool-hints"></ul>
     <p class="tool-note small">${L.note}</p>`;
@@ -58,7 +58,7 @@ export function initSecurityTool(root, L) {
     const r = analyse(input.value, L);
     segs.forEach((s, i) => s.classList.toggle('on', r.score >= i && r.score >= 0));
     meter.className = 'meter s' + Math.max(0, r.score);
-    meter.setAttribute('aria-label', r.score < 0 ? '' : L.labels[r.score]);
+    meter.setAttribute('aria-label', L.labels[Math.max(0, r.score)]);
     scoreEl.textContent = r.score < 0 ? '' : L.labels[r.score];
     scoreEl.className = 'tool-score s' + r.score;
     hintEl.replaceChildren(...r.hints.map(h => { const li = document.createElement('li'); li.textContent = h; return li; }));
