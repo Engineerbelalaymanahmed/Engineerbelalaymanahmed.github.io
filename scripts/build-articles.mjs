@@ -168,6 +168,12 @@ for (const a of live) {
       .replace(/<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${esc(img)}">`)
       .replace(/<meta property="og:image:alt" content="[^"]*">/, `<meta property="og:image:alt" content="${esc(x.title)}">`)
       .replace(/<meta name="twitter:image" content="[^"]*">/, `<meta name="twitter:image" content="${esc(img)}">`);
+    // audit fix: a duplicate URL (e.g. /articles/<slug>/ when the article is Arabic only)
+    // must not present Arabic text as if it were English. Mark the page title and the h1
+    // with the language of the text they actually hold, without changing the URL layout.
+    if (x.lang !== L) {
+      html = html.replace(/<title>/, `<title lang="${x.lang}">`);
+    }
     writeFileSync(f, html);
   }
 }
