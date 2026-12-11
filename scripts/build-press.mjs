@@ -20,7 +20,7 @@ const MAIL = P.contact.professional.email, WA = P.contact.professional.whatsappU
 const NAV = [['', 'Home'], ['services/', 'Services'], ['information/', 'Information'], ['portfolio/', 'Portfolio'],
   ['articles/', 'Articles'], ['certifications/', 'Certifications'], ['social/', 'Social Hub'], ['contact/', 'Contact']];
 const navHtml = () => NAV.map(([href, label]) => `<a href="${R}${href}">${label}</a>`).join('');
-const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav></div></header>`;
+const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav><a id="lt" class="btn sm" href="../ar/" hreflang="ar" lang="ar">العربية</a></div></header>`;
 const footer = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="${R}assets/branding/logo-900.webp" alt="${esc(NAME_EN)} logo" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_EN)}</strong><p class="mut small">${esc(t(P.bio.short, 'en'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'en'))}. All rights reserved.</p></div><nav aria-label="Footer">${navHtml()}</nav><div><ul class="soc">${S.filter(s => s.featured).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul><p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
 
 const row = (label, value, href) => `<li class="row"><span class="lab">${esc(label)}</span>${href ? `<a href="${esc(href)}" dir="ltr">${esc(value)}</a>` : `<span>${esc(value)}</span>`}</li>`;
@@ -72,7 +72,7 @@ const contactEn = `<ul class="rows">
 
 const body = `
 <section class="phead"><div class="wrap">
-  <h1>الملف الصحفي · Press kit</h1>
+  <h1><span lang="ar" dir="rtl">الملف الصحفي</span> · <span lang="en" dir="ltr">Press kit</span></h1>
   ${arBlock(`<p class="lead">بيانات وأصول جاهزة للنشر عن ${esc(NAME_AR)} وعلامته التجارية EBAA. كل بند هنا يمكن التحقق منه من صفحات الموقع، والروابط موجودة معه.</p>`)}
   ${enBlock(`<p class="lead">Ready-to-publish facts and assets for ${esc(NAME_EN)} and his brand EBAA. Each item links to the page on this site that supports it.</p>`)}
 </div></section>
@@ -141,12 +141,14 @@ const html = `<!doctype html>
 <html lang="en" dir="ltr" data-root="${R}" data-page="press">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${esc(TITLE)}</title>
 <meta name="description" content="${esc(DESC)}">
 <meta name="author" content="${esc(t(P.name, 'en'))}">
 <meta name="theme-color" content="#000000">
+<link rel="preload" href="../fonts/tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="${esc(URL)}">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="${esc(NAME_EN)}">
