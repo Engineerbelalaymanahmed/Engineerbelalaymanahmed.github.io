@@ -7,6 +7,13 @@ const ls=(k,v)=>{try{return v===undefined?localStorage.getItem(k):localStorage.s
 // never from a stored preference, so a shared link always opens in the language it names.
 let lang=H.dataset.lang==='ar'?'ar':'en',site,P,S,I,api=null;const C={};
 // Data layer: the only place that knows where content lives. Set site.json "apiBase" to move to an API/CMS.
+// Counts printed in the copy come from certificates.json, never from typed digits.
+const NUMS=(a,str)=>{a=a||[];const iss=c=>((c.issuer&&(c.issuer.en||c.issuer.ar))||'').trim();return String(str)
+ .replace(/\{\{certCount\}\}/g,a.length)
+ .replace(/\{\{issuerCount\}\}/g,new Set(a.map(iss).filter(Boolean)).size)
+ .replace(/\{\{hoursTotal\}\}/g,a.reduce((t,c)=>t+(Number(c.hours)||0),0))
+ .replace(/\{\{verifyCount\}\}/g,a.filter(c=>c.credentialUrl).length)
+ .replace(/\{\{edraakCount\}\}/g,a.filter(c=>iss(c)==='Edraak').length)};
 const get=n=>C[n]??=fetch(api?`${api}/${n}`:`${R}data/${DEV&&/^(certificates|projects)$/.test(n)?'samples/':''}${n}.json`).then(r=>r.ok?r.json():null).catch(()=>null);
 const t=v=>v&&typeof v==='object'?v[lang]??v.en??'':v??'';
 const ui=k=>I?.[lang]?.[k]??I?.en?.[k]??k.replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
@@ -132,7 +139,7 @@ async function home(){
  sec(ui('going'),h('div',{},h('p',{class:'big'},t(P.journeyStatement)),h('div',{class:'cta mt'},btn(path('information'),ui('information')),btn(rootPath('press'),ui('press')),btn(path('social'),ui('social')))))]}
 
 async function information(){
- const [sv,sk]=await Promise.all([get('services'),get('skills')]);
+ const [sv,sk,CFi]=await Promise.all([get('services'),get('skills'),get('certificates')]);
  const A=(P.about&&(P.about[lang]||P.about.en))||null;
  if(!A)return[head(ui('information')),sec(ui('about'),h('p',{class:'big'},t(P.bio.long))),sec(ui('services'),svGrid(sv||[]))];
  const meta=A.sections.find(s=>s.meta&&s.meta.length)?.meta||[];
@@ -143,7 +150,7 @@ async function information(){
   meta.length?h('dl',{class:'about-meta'},meta.map(m=>h('div',{},h('dt',{},m.label),h('dd',{},/^https?:/.test(m.value)?h('a',{href:m.value,dir:'ltr'},m.value.replace(/^https?:\/\//,'')):/@/.test(m.value)?h('a',{href:'mailto:'+m.value,dir:'ltr'},m.value):m.value)))):null,
   profiles.length?h('div',{class:'about-profiles'},h('h2',{class:'small'},A.sections.find(s=>s.profiles&&s.profiles.length).h),h('ul',{},profiles.map(x=>h('li',{},h('a',{href:x.url,target:'_blank',rel:'noopener noreferrer'},x.label))))):null,
   h('p',{class:'mt'},btn(rootPath('press'),ui('press')))));
- const body=rv(h('div',{class:'about-body'},A.intro.map(x=>h('p',{class:'lead'},x)),blocks.map(s=>h('section',{class:'about-block'},h('h2',{},s.h),s.p.map(x=>h('p',{},x))))));
+ const body=rv(h('div',{class:'about-body'},A.intro.map(x=>h('p',{class:'lead'},x)),blocks.map(s=>h('section',{class:'about-block'},h('h2',{},s.h),s.p.map(x=>h('p',{},NUMS(CFi,x)))))));
  return[head(A.heading),h('section',{class:'sec about'},h('div',{class:'wrap about-in'},aside,body)),
   sec(ui('skills'),skGrid(sk||[])),sec(ui('services'),svGrid(sv||[])),
   P.journey?.length?sec(ui('journey'),tl(P.journey)):null,P.experience?.length?sec(ui('experience'),tl(P.experience)):null]}
@@ -261,7 +268,7 @@ async function certifications(){
    groups.forEach(gr=>{const g=h('div',{class:'cert-grid'}),cnt=h('p',{class:'mut small cert-count'});
     const s=rv(h('section',{class:'sec cert-group'},h('div',{class:'wrap'},
      h('div',{class:'cert-group-head'},h('h2',{},t(gr.title)),h('p',{class:'gold small'},t(gr.level)),cnt),
-     gr.lead?h('p',{class:'lead'},t(gr.lead)):null,
+     gr.lead?h('p',{class:'lead'},NUMS(all,t(gr.lead))):null,
      gr.details?h('details',{class:'cert-details'},h('summary',{},ui('certAboutIssuer')),h('p',{class:'small mut'},t(gr.details))):null,
      g)));
     s.classList.add('in');sections.push(s);boxes.push({kind:k.id,group:gr.id,g,s,cnt})});
