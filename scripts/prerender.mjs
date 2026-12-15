@@ -135,9 +135,9 @@ const tmBlk = g => TM[g] ? `<div class="card"><h3>${esc(ui(g === 'foundation' ? 
 
 
 const artCardHtml = a => {
-  const x = a.langs.en || a.langs.ar || {};
+  const x = a.langs[lang] || a.langs.en || a.langs.ar || {};
   const tags = (x.tags || a.tags || []);
-  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h3 dir="auto">${esc(x.title)}</h3><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
+  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}${DIRS[lang]}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h3 dir="auto">${esc(x.title)}</h3><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
 };
 const shareRowHtml = (a, x) => {
   const u = `${SITE.replace(/\/$/, '')}/articles/${a.slug}/`, tt = x.title;
