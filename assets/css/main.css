@@ -541,3 +541,12 @@ h2[data-scramble]{position:relative}h2.scrambling>span:first-child{opacity:0}.sc
    the open attribute plus this overlay, so drawers still open and close. */
 dialog.dlg-fb{position:fixed;inset:0;margin:auto;z-index:120;box-shadow:0 0 0 100vmax rgba(0,0,0,.85)}
 body.dlg-open{overflow:hidden}
+
+/* ---- matrix backdrop ------------------------------------------------------ */
+#mx{position:fixed;inset:0;z-index:0;display:block;pointer-events:none;opacity:.55;
+  transition:opacity .7s ease;will-change:opacity}
+#mx.mx-read{opacity:.2}
+#mx[hidden]{display:none}
+@media (max-width:699px){#mx{opacity:.68}#mx.mx-read{opacity:.26}}
+header,main,footer{z-index:1}
+@media (prefers-reduced-motion: reduce){#mx{display:none}}
