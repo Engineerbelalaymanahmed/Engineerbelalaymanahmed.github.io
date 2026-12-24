@@ -4,12 +4,16 @@
 // Run from repo root after scripts/prerender.mjs: node scripts/build-press.mjs
 import {readFileSync, writeFileSync, mkdirSync} from 'fs';
 import {SITE} from './site.mjs';
+import {socPath} from '../assets/js/soc-icons.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), PR = J('data/projects.json'),
       CF = J('data/certificates.json'), PK = J('data/packages.json'), SK = J('data/skills.json');
 const R = '{{R}}';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+// Same brand mark as the rest of the site: the footer row and the /social/ cards
+// draw the real logo, never a two-letter stand-in.
+const socSvg = p => { const d = socPath(p); return d ? `<svg class="soc-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${d}"/></svg>` : ''; };
 const t = (v, l) => (v && typeof v === 'object') ? (v[l] ?? v.en ?? '') : (v ?? '');
 
 const NAME_EN = t(P.professionalName, 'en'), NAME_AR = t(P.professionalName, 'ar');
@@ -21,7 +25,7 @@ const NAV = [['', 'Home'], ['services/', 'Services'], ['information/', 'Informat
   ['articles/', 'Articles'], ['certifications/', 'Certifications'], ['social/', 'Social Hub'], ['contact/', 'Contact']];
 const navHtml = () => NAV.map(([href, label]) => `<a href="${R}${href}">${label}</a>`).join('');
 const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav><a id="lt" class="btn sm" href="{{R}}ar/press/" hreflang="ar" lang="ar">العربية</a></div></header>`;
-const footer = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="${R}assets/branding/logo-900.webp" alt="${esc(NAME_EN)} logo" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_EN)}</strong><p class="mut small">${esc(t(P.bio.short, 'en'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'en'))}. All rights reserved.</p></div><nav aria-label="Footer">${navHtml()}</nav><div><ul class="soc">${S.filter(s => s.featured).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul><p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
+const footer = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="${R}assets/branding/logo-900.webp" alt="${esc(NAME_EN)} logo" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_EN)}</strong><p class="mut small">${esc(t(P.bio.short, 'en'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'en'))}. All rights reserved.</p></div><nav aria-label="Footer">${navHtml()}</nav><div><ul class="soc">${S.filter(s => s.featured).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="soc-round" aria-hidden="true">${socSvg(s.platform)}</span></a></li>`).join('')}</ul><p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
 
 const row = (label, value, href) => `<li class="row"><span class="lab">${esc(label)}</span>${href ? `<a href="${esc(href)}" dir="ltr">${esc(value)}</a>` : `<span>${esc(value)}</span>`}</li>`;
 const sec = (title, body) => `<section class="sec"><div class="wrap">${title ? `<h2>${title}</h2>` : ''}${body}</div></section>`;
@@ -130,7 +134,7 @@ const navHtmlAr = () => NAV_AR.map(([href, label]) => `<a href="{{R}}${href}">${
 
 const headerAr = `<header id="hdr"><div class="wrap bar"><a class="brand" href="{{R}}ar/"><img src="{{R}}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_AR)}</span></a><nav aria-label="القائمة الرئيسية">${navHtmlAr()}</nav><a id="lt" class="btn sm" href="{{R}}press/" hreflang="en" lang="en">English</a></div></header>`;
 
-const socialList = `<ul class="soc">${S.filter(x => x.featured).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(x.platform)}</span><span class="mono" aria-hidden="true">${esc(x.icon)}</span></a></li>`).join('')}</ul>`;
+const socialList = `<ul class="soc">${S.filter(x => x.featured).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(x.platform)}</span><span class="soc-round" aria-hidden="true">${socSvg(x.platform)}</span></a></li>`).join('')}</ul>`;
 
 const footerAr = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="{{R}}assets/branding/logo-900.webp" alt="${esc(NAME_AR)}" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_AR)}</strong><p class="mut small">${esc(t(P.bio.short, 'ar'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'ar'))}. جميع الحقوق محفوظة.</p></div><nav aria-label="تذييل الصفحة">${navHtmlAr()}</nav><div>${socialList}<p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
 

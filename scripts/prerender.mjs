@@ -73,7 +73,7 @@ const NAV = ['home', 'services', 'information', 'portfolio', 'articles', 'certif
 // Real brand mark per platform, drawn inline so it inherits the card colour.
 const socSvg = (platform, cls = 'soc-ico') => { const d = socPath(platform); return d ? `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${d}"/></svg>` : ''; };
 const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
-  `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono soc-round" aria-hidden="true">${socSvg(s.platform)}</span></a></li>`).join('')}</ul>`;
+  `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="soc-round" aria-hidden="true">${socSvg(s.platform)}</span></a></li>`).join('')}</ul>`;
 const logoHtml = (eager) => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="${eager?'eager':'lazy'}" decoding="${eager?'sync':'async'}"${eager?' fetchpriority="high"':''}></div>`;
 
 const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}"><img src="{R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(t(P.professionalName))}</span></a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>

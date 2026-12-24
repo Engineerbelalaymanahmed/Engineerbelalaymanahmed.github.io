@@ -23,7 +23,10 @@ const get=n=>C[n]??=fetch(api?`${api}/${n}`:`${R}data/${DEV&&/^(certificates|pro
 const t=v=>v&&typeof v==='object'?v[lang]??v.en??'':v??'';
 const ui=k=>I?.[lang]?.[k]??I?.en?.[k]??k.replace(/([A-Z])/g,' $1').replace(/^./,c=>c.toUpperCase());
 const safe=u=>/^(https?:|mailto:|tel:|\/|\.|\?|#)/i.test(u)?u:'#';
-const h=(tag,a={},...k)=>{const e=D.createElement(tag);for(const[n,v]of Object.entries(a)){if(v==null||v===false)continue;if(n==='class')e.className=v;else if(n.startsWith('on'))e.addEventListener(n.slice(2),v);else e.setAttribute(n,n==='href'?safe(v):v===true?'':v)}e.append(...k.flat(9).filter(c=>c!=null&&c!==false));return e};
+// Inline brand marks are SVG: they must be created in the SVG namespace, or the
+// browser treats <svg> as an unknown HTML tag and paints nothing.
+const SVGNS='http://www.w3.org/2000/svg';
+const h=(tag,a={},...k)=>{const svg=tag==='svg'||tag==='path',e=svg?D.createElementNS(SVGNS,tag):D.createElement(tag);for(const[n,v]of Object.entries(a)){if(v==null||v===false)continue;if(n==='class'){if(svg)e.setAttribute('class',v);else e.className=v}else if(n.startsWith('on'))e.addEventListener(n.slice(2),v);else e.setAttribute(n,n==='href'?safe(v):v===true?'':v)}e.append(...k.flat(9).filter(c=>c!=null&&c!==false));return e};
 const ext=(u,c,...k)=>h('a',{href:u,class:c,target:'_blank',rel:'noopener noreferrer'},...k);
 const path=p=>R+(lang==='ar'?'ar/':'')+(p==='home'?'':p+'/');
 const otherLangPath=p=>R+(lang==='ar'?'':'ar/')+(p==='home'?'':p+'/');
@@ -41,7 +44,7 @@ const btn=(href,txt,p)=>h('a',{class:'btn'+(p?' p':''),href},txt);
 const chips=a=>h('ul',{class:'tags'},a.map(x=>h('li',{class:'tag'},t(x))));
 const logo=(eager)=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',eager?{width:900,height:600,loading:'eager',decoding:'sync',fetchpriority:'high'}:{width:900,height:600}));
 const socIco=(platform,cls='soc-ico')=>{const d=socPath(platform);return d?h('svg',{class:cls,viewBox:'0 0 24 24','aria-hidden':'true',focusable:'false'},h('path',{d})):h('span',{class:cls});};
-const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono soc-round','aria-hidden':'true'},socIco(s.platform))))));
+const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'soc-round','aria-hidden':'true'},socIco(s.platform))))));
 const setSt=v=>{const el=D.getElementById('st');if(el)el.textContent=v};
 const copyText=async txt=>{
  try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(txt);return true}}catch{}
