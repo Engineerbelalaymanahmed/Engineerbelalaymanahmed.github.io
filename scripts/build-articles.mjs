@@ -77,6 +77,20 @@ const altLinks = (enPath, arPath) => [
   `<link rel="alternate" hreflang="ar" href="${SITE}${arPath}">`,
   `<link rel="alternate" hreflang="x-default" href="${SITE}${enPath}">`
 ].join('\n');
+
+// Search engines cut a meta description around 155-160 characters. A summary is
+// written for the page, not for the SERP, so trim it at the last sentence end (or
+// word break) inside the limit instead of letting Google cut mid-word.
+const clampDesc = (str, max = 158) => {
+  const t = String(str || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const slice = t.slice(0, max + 1);
+  const cut = Math.max(slice.lastIndexOf('. '), slice.lastIndexOf('؟ '), slice.lastIndexOf('! '));
+  if (cut > max * 0.55) return slice.slice(0, cut + 1).trim();
+  const space = slice.lastIndexOf(' ');
+  return (space > 0 ? slice.slice(0, space) : slice).replace(/[،,;:]$/, '').trim() + '…';
+};
+
 const shell = (dir, root, page, title, desc, path, lang = 'en', alt = '') => {
   mkdirSync(dir, {recursive: true});
   writeFileSync(`${dir}/index.html`, tpl
@@ -89,7 +103,7 @@ const shell = (dir, root, page, title, desc, path, lang = 'en', alt = '') => {
     .replaceAll('{{SITE}}', SITE).replaceAll('{{PATH}}', path).replaceAll('{{ALT}}', alt));
 };
 shell('articles', '../', 'articles', `Articles - ${NAME}`, 'Articles and research on digital marketing, brands and cybersecurity.', 'articles/', 'en', altLinks('articles/', 'ar/articles/'));
-shell('ar/articles', '../../', 'articles', 'المقالات | EBAA', 'مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني.', 'ar/articles/', 'ar', altLinks('articles/', 'ar/articles/'));
+shell('ar/articles', '../../', 'articles', 'المقالات | المهندس بلال أيمن أحمد', 'مقالات وأبحاث في التسويق الرقمي والعلامات التجارية والأمن السيبراني.', 'ar/articles/', 'ar', altLinks('articles/', 'ar/articles/'));
 const OG = (a, x, canonicalPath, L) => {
   const base = SITE.replace(/\/$/, ''), url = `${base}/${canonicalPath}`;
   // Always the raster the build generates for this article, never the source art: social
@@ -152,7 +166,7 @@ for (const a of live) {
           // Depth-derived, so /ar/articles/<slug>/ reaches assets three levels up, not two.
           root = '../'.repeat(dir.split('/').filter(Boolean).length);
     shell(dir, root, 'article',
-      `${x.title} | ${x.lang === 'ar' ? 'EBAA' : NAME}`, x.summary || x.title, canonical, L, alt);
+      `${x.title} | ${x.lang === 'ar' ? 'EBAA' : NAME}`, clampDesc(x.summary || x.title), canonical, L, alt);
     // Each language page replaces the site-level Open Graph type and carries its own
     // Article and BreadcrumbList structured data, in that page's language.
     const f = `${dir}/index.html`;

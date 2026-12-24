@@ -1,18 +1,115 @@
 [
  {
+  "slug": "cve-2026-23871-whatsapp-ad-reply-ip",
+  "date": "2026-12-14",
+  "tags": [
+   "Cybersecurity",
+   "WhatsApp",
+   "CISA",
+   "Security Updates"
+  ],
+  "cover": "assets/articles/cve-2026-23871-whatsapp-ad-reply-ip/cover.svg",
+  "og": "assets/articles/cve-2026-23871-whatsapp-ad-reply-ip/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "en",
+  "langs": {
+   "ar": {
+    "title": "ثغرة في واتساب بتكشف IP بتاعك من رسالة رد على إعلان: CVE-2026-23871",
+    "summary": "ثغرة CVE-2026-23871 في واتساب أندرويد وواتساب بزنس: قصور في التحقق من روابط ردود إعلانات Click to WhatsApp ممكن يكشف عنوان IP الجهاز. الإصلاح في 2.26.17.4، والثغرة في قايمة CISA للثغرات المستغلة فعليًا.",
+    "lang": "ar",
+    "file": "content/articles/cve-2026-23871-whatsapp-ad-reply-ip.ar.md",
+    "words": 641,
+    "tags": [
+     "الأمن السيبراني",
+     "واتساب",
+     "CISA",
+     "تحديثات أمنية"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 4
+   },
+   "en": {
+    "title": "A WhatsApp bug leaked your IP from an ad reply: CVE-2026-23871",
+    "summary": "CVE-2026-23871 in WhatsApp for Android and WhatsApp Business: insufficient validation of Click to WhatsApp ad reply links can expose the device's IP address. Fixed in 2.26.17.4, and the flaw is on CISA's list of vulnerabilities known to be exploited.",
+    "lang": "en",
+    "file": "content/articles/cve-2026-23871-whatsapp-ad-reply-ip.en.md",
+    "words": 784,
+    "tags": [
+     "Cybersecurity",
+     "WhatsApp",
+     "CISA",
+     "Security Updates"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
+   }
+  }
+ },
+ {
+  "slug": "ucp-checkout-youtube-ads",
+  "date": "2026-12-11",
+  "tags": [
+   "Google Ads",
+   "YouTube",
+   "E-commerce",
+   "UCP",
+   "Digital Marketing"
+  ],
+  "cover": "assets/articles/ucp-checkout-youtube-ads/cover.svg",
+  "og": "assets/articles/ucp-checkout-youtube-ads/cover.svg",
+  "platforms": [],
+  "draft": false,
+  "primary": "en",
+  "langs": {
+   "ar": {
+    "title": "جوجل فتحت الشراء المباشر جوه إعلانات يوتيوب: UCP وصل للموبايل والتلفزيون في أمريكا",
+    "summary": "من 10 ديسمبر 2026، جوجل بتطرح شراء مبني على Universal Commerce Protocol جوه إعلانات يوتيوب في أمريكا، على الموبايل وشاشات التلفزيون، والدفع بـGoogle Pay من غير ما المشتري يسيب الفيديو. الشراء شغال جوه حملات Demand Gen وPerformance Max، والمنتجات بتيجي من Google Merchant Center feed.",
+    "lang": "ar",
+    "file": "content/articles/ucp-checkout-youtube-ads.ar.md",
+    "words": 588,
+    "tags": [
+     "جوجل أدز",
+     "يوتيوب",
+     "تجارة إلكترونية",
+     "UCP",
+     "تسويق رقمي"
+    ],
+    "byline": "بلال أيمن أحمد، مؤسس EBAA",
+    "minutes": 3
+   },
+   "en": {
+    "title": "Google turned YouTube ads into a checkout: UCP reaches mobile and TV in the US",
+    "summary": "Since 10 December 2026, Google has been rolling out checkout built on the Universal Commerce Protocol inside YouTube ads in the US, on mobile and on TV screens, paid with Google Pay without the buyer leaving the video. It runs inside Demand Gen and Performance Max campaigns, and products come from the Google Merchant Center feed.",
+    "lang": "en",
+    "file": "content/articles/ucp-checkout-youtube-ads.en.md",
+    "words": 737,
+    "tags": [
+     "Google Ads",
+     "YouTube",
+     "E-commerce",
+     "UCP",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
+   }
+  }
+ },
+ {
   "slug": "jlila51-v0-1-1",
   "date": "2026-12-10",
   "tags": [
-   "الأمن السيبراني",
+   "Cybersecurity",
    "OSINT",
-   "بايثون",
-   "مفتوح المصدر"
+   "Python",
+   "Open Source"
   ],
   "cover": "assets/articles/jlila51-v0-1-1/cover.svg",
   "og": "assets/articles/jlila51-v0-1-1/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "Jlila51 v0.1.1: إطار بايثون للتحليل الأمني المصرّح به، من التدقيق إلى أول إصدار عام",
@@ -28,6 +125,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 6
+   },
+   "en": {
+    "title": "Jlila51 v0.1.1: a Python framework for authorized security analysis, from audit to first public release",
+    "summary": "The first public release of Jlila51 on GitHub: a Python framework for OSINT and authorized security analysis, six modules and one core serving a CLI, a REST API and a desktop UI. 157 tests pass on Python 3.11 and 3.12, a pre-release audit fixed 11 defects, and the known limits are stated plainly.",
+    "lang": "en",
+    "file": "content/articles/jlila51-v0-1-1.en.md",
+    "words": 1319,
+    "tags": [
+     "Cybersecurity",
+     "OSINT",
+     "Python",
+     "Open Source"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 7
    }
   }
  },
@@ -35,16 +147,16 @@
   "slug": "ask-advisor-google-ads",
   "date": "2026-12-08",
   "tags": [
-   "جوجل",
-   "جوجل أدز",
-   "ذكاء اصطناعي",
-   "تسويق رقمي"
+   "Google",
+   "Google Ads",
+   "AI",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/ask-advisor-google-ads/cover.svg",
   "og": "assets/articles/ask-advisor-google-ads/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "Ask Advisor: وكيل ذكاء اصطناعي جوه حساب Google Ads بيعدّل الحملات بموافقتك",
@@ -60,6 +172,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "Ask Advisor: an AI agent inside your Google Ads account edits campaigns with your approval",
+    "summary": "Google documented in the Google Ads Help Center that Ask Advisor is now a conversational agent built on Gemini capabilities inside the account itself. It answers your questions about campaign performance, diagnoses performance and policy problems, suggests copy and images, and can change settings on a specific campaign such as pausing, budget, targeting and name, with your approval. The tool is still beta, is not available in MCC accounts, and the final review of invoices, identity verification and appeals stays with you.",
+    "lang": "en",
+    "file": "content/articles/ask-advisor-google-ads.en.md",
+    "words": 697,
+    "tags": [
+     "Google",
+     "Google Ads",
+     "AI",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -67,16 +194,16 @@
   "slug": "pomelli-promo-videos",
   "date": "2026-12-08",
   "tags": [
-   "جوجل",
-   "تسويق رقمي",
-   "فيديو",
-   "ذكاء اصطناعي"
+   "Google",
+   "Digital Marketing",
+   "Video",
+   "AI"
   ],
   "cover": "assets/articles/pomelli-promo-videos/cover.svg",
   "og": "assets/articles/pomelli-promo-videos/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "Pomelli: جوجل لابز خلت صورك وكليبات موبايلك تتحول لإعلان قصير",
@@ -92,6 +219,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 2
+   },
+   "en": {
+    "title": "Pomelli: Google Labs turns your photos and phone clips into a short ad",
+    "summary": "Google announced on 7 December 2026 that Pomelli, the tool from Google Labs, now makes a vertical promo video from photos of your shop or product, a highlight reel from phone clips, and motion from a still image, with music, fonts and brand colors. The tool is experimental, free and available in English only, and there is no guarantee the result sells on its own.",
+    "lang": "en",
+    "file": "content/articles/pomelli-promo-videos.en.md",
+    "words": 537,
+    "tags": [
+     "Google",
+     "Digital Marketing",
+     "Video",
+     "AI"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -99,16 +241,16 @@
   "slug": "demand-gen-display-ad-group",
   "date": "2026-12-07",
   "tags": [
-   "جوجل أدز",
+   "Google Ads",
    "Demand Gen",
-   "تسويق رقمي",
-   "إعدادات الحملات"
+   "Digital Marketing",
+   "Campaign Settings"
   ],
   "cover": "assets/articles/demand-gen-display-ad-group/cover.svg",
   "og": "assets/articles/demand-gen-display-ad-group/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل أدز نقلت إعداد Display في Demand Gen من الحملة لمستوى المجموعة الإعلانية",
@@ -124,6 +266,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "Google Ads moved the Display setting in Demand Gen from the campaign to the ad group",
+    "summary": "From the week of 1 December 2026, the campaign-level Display setting in Demand Gen campaigns defaults to true for new campaigns, and control moved entirely to ad group level. Trying to turn it off from the campaign returns an error. Delivery for new campaigns stays as it was, because ad group channel controls leave Display off unless you turn it on yourself. The automatic migration touched only old campaigns where Display was off at campaign level, and their ad groups whose only channel was Display moved to paused, which they were not running anyway.",
+    "lang": "en",
+    "file": "content/articles/demand-gen-display-ad-group.en.md",
+    "words": 590,
+    "tags": [
+     "Google Ads",
+     "Demand Gen",
+     "Digital Marketing",
+     "Campaign Settings"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -131,16 +288,16 @@
   "slug": "google-favorites",
   "date": "2026-12-07",
   "tags": [
-   "جوجل",
-   "سيو",
-   "ظهور في البحث",
-   "ذكاء اصطناعي"
+   "Google",
+   "SEO",
+   "Search Visibility",
+   "AI"
   ],
   "cover": "assets/articles/google-favorites/cover.svg",
   "og": "assets/articles/google-favorites/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "Favorites: جوجل جمعت Preferred Sources وFollows في ميزة واحدة، وحطت زر على موقعك",
@@ -156,6 +313,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 2
+   },
+   "en": {
+    "title": "Favorites: Google merged Preferred Sources and Follows into one feature, and put a button on your site",
+    "summary": "Google announced on 1 December 2026 that Preferred Sources and Follows in Discover became one feature called Favorites. Someone who favorites your site sees more of your content in search results, and inside AI Mode and AI Overviews it can appear as a supporting link with a Favorite badge. A Favorite button on your site makes it easier for a visitor to add the site to their Favorites list and come back to your page.",
+    "lang": "en",
+    "file": "content/articles/google-favorites.en.md",
+    "words": 543,
+    "tags": [
+     "Google",
+     "SEO",
+     "Search Visibility",
+     "AI"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -163,23 +335,23 @@
   "slug": "google-ads-ai-campaign-localization",
   "date": "2026-12-06",
   "tags": [
-   "جوجل أدز",
-   "حملات البحث",
-   "ترجمة",
-   "تسويق رقمي"
+   "Google Ads",
+   "Search Campaigns",
+   "Translation",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/google-ads-ai-campaign-localization/cover.svg",
   "og": "assets/articles/google-ads-ai-campaign-localization/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل أدز بقت تترجم حملة البحث كاملة بالذكاء الاصطناعي: إيه اللي بتعمله وإيه اللي لازم تاخد بالك منه",
     "summary": "أداة AI campaign localization في Google Ads بتعمل حملة جديدة مستقلة بلغة تانية، وتترجم العناوين والأوصاف والكلمات المفتاحية والاستهداف، وتشيل النص من الصور وتحط الرسالة المترجمة كأصل إضافي. المصدر لازم إنجليزي أمريكي، والعربي مش من اللغات المستهدفة، والميزانية بتتنسخ من غير تحويل عملة.",
     "lang": "ar",
     "file": "content/articles/google-ads-ai-campaign-localization.ar.md",
-    "words": 507,
+    "words": 518,
     "tags": [
      "جوجل أدز",
      "حملات البحث",
@@ -188,6 +360,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "Google Ads now translates a whole Search campaign with AI: what it does and what to watch for",
+    "summary": "The AI campaign localization tool in Google Ads creates a new, separate campaign in another language, translates headlines, descriptions, keywords and targeting, strips text from images and adds the translated message as a supplemental asset. The source has to be English (US), Arabic is not among the target languages, and budgets are copied without any currency conversion.",
+    "lang": "en",
+    "file": "content/articles/google-ads-ai-campaign-localization.en.md",
+    "words": 708,
+    "tags": [
+     "Google Ads",
+     "Search Campaigns",
+     "Translation",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
    }
   }
  },
@@ -195,16 +382,16 @@
   "slug": "youtube-insights",
   "date": "2026-12-06",
   "tags": [
-   "جوجل أدز",
-   "يوتيوب",
-   "تسويق رقمي",
-   "محتوى"
+   "Google Ads",
+   "YouTube",
+   "Digital Marketing",
+   "Content"
   ],
   "cover": "assets/articles/youtube-insights/cover.svg",
   "og": "assets/articles/youtube-insights/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "YouTube Insights: جوجل بتفتح لك الترند والجمهور على يوتيوب قبل ما يبان",
@@ -220,6 +407,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "YouTube Insights: Google opens up YouTube trends and audiences before they surface",
+    "summary": "Google announced YouTube Insights on 3 December 2026, the official evolution of Insights Finder: rising trends with Google AI, creator conversations, paid and organic brand presence in beta, and a deeper view of the audience. According to the help page, access needs one of 26 supported markets and $10,000 in spend over 90 days, or a managed account.",
+    "lang": "en",
+    "file": "content/articles/youtube-insights.en.md",
+    "words": 759,
+    "tags": [
+     "Google Ads",
+     "YouTube",
+     "Digital Marketing",
+     "Content"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
    }
   }
  },
@@ -227,16 +429,16 @@
   "slug": "google-ads-channel-prioritization",
   "date": "2026-12-05",
   "tags": [
-   "جوجل أدز",
-   "ميزانية",
-   "شركاء البحث",
-   "تسويق رقمي"
+   "Google Ads",
+   "Budget",
+   "Search Partners",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/google-ads-channel-prioritization/cover.svg",
   "og": "assets/articles/google-ads-channel-prioritization/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل أدز بتديك أولوية للقنوات: ابدأ الاختبار قبل فبراير 2027",
@@ -252,6 +454,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "Google Ads now gives you channel priorities: start testing before February 2027",
+    "summary": "Google is rolling out a new control in Google Ads: you set each channel to high or low priority, and set a budget percentage for the low-priority ones. And in February 2027, Search campaigns running the Display Network move to the new system automatically.",
+    "lang": "en",
+    "file": "content/articles/google-ads-channel-prioritization.en.md",
+    "words": 655,
+    "tags": [
+     "Google Ads",
+     "Budget",
+     "Search Partners",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -259,16 +476,16 @@
   "slug": "google-ads-ai-overviews-match-types",
   "date": "2026-12-04",
   "tags": [
-   "جوجل أدز",
-   "ذكاء اصطناعي",
-   "كلمات مفتاحية",
-   "تسويق رقمي"
+   "Google Ads",
+   "AI",
+   "Keywords",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/google-ads-ai-overviews-match-types/cover.svg",
   "og": "assets/articles/google-ads-ai-overviews-match-types/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "إعلانك في AI Overviews وAI Mode: Exact وPhrase بيظهروا بس لو الكلمة فيها نية شراء مباشرة",
@@ -284,6 +501,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 2
+   },
+   "en": {
+    "title": "Your ad in AI Overviews and AI Mode: exact and phrase only show up when the query carries direct buying intent",
+    "summary": "Google's official page says Search, Shopping and Performance Max campaigns are automatically eligible to appear in AI Overviews and AI Mode. But exact and phrase match only match the query directly, not exploratory questions.",
+    "lang": "en",
+    "file": "content/articles/google-ads-ai-overviews-match-types.en.md",
+    "words": 442,
+    "tags": [
+     "Google Ads",
+     "AI",
+     "Keywords",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 2
    }
   }
  },
@@ -291,16 +523,16 @@
   "slug": "google-ads-featured-actions",
   "date": "2026-12-04",
   "tags": [
-   "جوجل أدز",
-   "واتساب",
-   "ليدز",
-   "تسويق رقمي"
+   "Google Ads",
+   "WhatsApp",
+   "Leads",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/google-ads-featured-actions/cover.svg",
   "og": "assets/articles/google-ads-featured-actions/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل بتحط زرار اتصال وواتساب فوق صفحتك: featured actions في Google Ads",
@@ -316,6 +548,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 2
+   },
+   "en": {
+    "title": "Google puts a call and WhatsApp button on top of your page: featured actions in Google Ads",
+    "summary": "Google opened a limited beta for a bar that appears inside the Google Search app for visitors coming from your ad, with call, WhatsApp and request demo actions. It turns on automatically for eligible campaigns, and you control it from account settings.",
+    "lang": "en",
+    "file": "content/articles/google-ads-featured-actions.en.md",
+    "words": 528,
+    "tags": [
+     "Google Ads",
+     "WhatsApp",
+     "Leads",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -323,16 +570,16 @@
   "slug": "meta-28-day-app-value-optimization",
   "date": "2026-12-03",
   "tags": [
-   "إعلانات ميتا",
-   "إعلانات التطبيقات",
+   "Meta Ads",
+   "App Ads",
    "ROAS",
-   "تسويق رقمي"
+   "Digital Marketing"
   ],
   "cover": "assets/articles/meta-28-day-app-value-optimization/cover.svg",
   "og": "assets/articles/meta-28-day-app-value-optimization/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "ميتا بقت تحسّن إعلانات التطبيقات على قيمة 28 يوم: إيه اللي اتغير وإزاي تختبره",
@@ -348,6 +595,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 1
+   },
+   "en": {
+    "title": "Meta now optimizes app ads on 28-day value: what changed and how to test it",
+    "summary": "Since 2 December, Meta added a 28-day window for optimizing in-app purchase value, alongside the 7-day window. It is available for eligible Android campaigns, and iOS is in testing.",
+    "lang": "en",
+    "file": "content/articles/meta-28-day-app-value-optimization.en.md",
+    "words": 318,
+    "tags": [
+     "Meta Ads",
+     "App Ads",
+     "ROAS",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 2
    }
   }
  },
@@ -356,15 +618,15 @@
   "date": "2026-12-03",
   "tags": [
    "Search Console",
-   "الذكاء الاصطناعي",
-   "سيو",
-   "تحليلات"
+   "AI",
+   "SEO",
+   "Analytics"
   ],
   "cover": "assets/articles/search-console-generative-ai-reports/cover.svg",
   "og": "assets/articles/search-console-generative-ai-reports/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل هتقولك كام كليك جالك من ذكاء البحث: تحديثات Search Console الجديدة",
@@ -380,6 +642,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 2
+   },
+   "en": {
+    "title": "Google will tell you how many clicks AI search sent you: the new Search Console updates",
+    "summary": "Since 1 December, the AI reports in Search Console show clicks and click-through rate, not impressions only. There are also reports for Instagram, TikTok, YouTube and X accounts, plus query groups and property sets rolling out gradually.",
+    "lang": "en",
+    "file": "content/articles/search-console-generative-ai-reports.en.md",
+    "words": 444,
+    "tags": [
+     "Search Console",
+     "AI",
+     "SEO",
+     "Analytics"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 2
    }
   }
  },
@@ -389,13 +666,13 @@
   "tags": [
    "Google Ads",
    "Demand Gen",
-   "تسويق رقمي"
+   "Digital Marketing"
   ],
   "cover": "assets/articles/google-ads-demand-gen-minimum-budget/cover.svg",
   "og": "assets/branding/og.jpg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل قفلت باب الميزانيات الصغيرة: الحد الأدنى بقى 5 دولار في اليوم",
@@ -410,6 +687,20 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 4
+   },
+   "en": {
+    "title": "Google closed the door on tiny budgets: the minimum is now $5 a day",
+    "summary": "Google set a $5 daily minimum for Demand Gen campaigns, and drafts below that figure will not publish. What changed, what Google did not say, and what to do now.",
+    "lang": "en",
+    "file": "content/articles/google-ads-demand-gen-minimum-budget.en.md",
+    "words": 870,
+    "tags": [
+     "Google Ads",
+     "Demand Gen",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
    }
   }
  },
@@ -417,16 +708,16 @@
   "slug": "muse-agent-sues-meta",
   "date": "2026-12-02",
   "tags": [
-   "وكلاء الذكاء الاصطناعي",
-   "ميتا",
-   "قانون",
-   "بيزنس صغير"
+   "AI Agents",
+   "Meta",
+   "Law",
+   "Small Business"
   ],
   "cover": "assets/articles/muse-agent-sues-meta/cover.svg",
   "og": "assets/articles/muse-agent-sues-meta/cover.svg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "وكيل ذكاء اصطناعي رفع قضية على ميتا: صاحب شركة في ساوث كارولينا ووكيله في محكمة",
@@ -442,6 +733,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "An AI agent sued Meta: a company owner in South Carolina and his agent in court",
+    "summary": "A business owner in South Carolina gave his AI agent access to his Facebook pages. Meta treated it as a breach and locked the pages for about a week, and the agent was the one who replied and filed a lawsuit. What happened, and what it means for anyone running a business.",
+    "lang": "en",
+    "file": "content/articles/muse-agent-sues-meta.en.md",
+    "words": 615,
+    "tags": [
+     "AI Agents",
+     "Meta",
+     "Law",
+     "Small Business"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 3
    }
   }
  },
@@ -451,14 +757,14 @@
   "tags": [
    "Google Ads",
    "Performance Max",
-   "إعلانات",
-   "تسويق رقمي"
+   "Advertising",
+   "Digital Marketing"
   ],
   "cover": "assets/articles/pmax-image-extraction-default/cover.svg",
   "og": "",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "جوجل هتسحب صور من صفحتك تلقائيًا في Performance Max من 4 ديسمبر",
@@ -474,6 +780,21 @@
     ],
     "byline": "بلال أيمن أحمد، مؤسس EBAA",
     "minutes": 3
+   },
+   "en": {
+    "title": "Google will pull images from your page automatically in Performance Max from 4 December",
+    "summary": "From Friday 4 December 2026, any new Performance Max campaign will have landing page image extraction turned on, even if the setting is off at account level. What changes, what to check before Friday, and how to turn it off if you do not want it.",
+    "lang": "en",
+    "file": "content/articles/pmax-image-extraction-default.en.md",
+    "words": 760,
+    "tags": [
+     "Google Ads",
+     "Performance Max",
+     "Advertising",
+     "Digital Marketing"
+    ],
+    "byline": "Belal Ayman Ahmed, founder of EBAA",
+    "minutes": 4
    }
   }
  },
@@ -485,7 +806,7 @@
   "og": "assets/articles/foundation-vs-operations/cover-og.jpg",
   "platforms": [],
   "draft": false,
-  "primary": "ar",
+  "primary": "en",
   "langs": {
    "ar": {
     "title": "التأسيس مش التشغيل: إزاي تختار باقة حضور رقمي من غير ما تدفع في الاتجاه الغلط",
@@ -496,6 +817,16 @@
     "tags": [],
     "byline": "المهندس بلال أيمن أحمد، مؤسس EBAA، مهندس أمن سيبراني وباحث في التسويق الرقمي",
     "minutes": 5
+   },
+   "en": {
+    "title": "Foundation is not operations: how to pick a digital presence package without paying in the wrong direction",
+    "summary": "Six packages in two families: a one-time foundation and a monthly operations retainer. What changes between the packages, what is not included, and the questions to ask before you pay.",
+    "lang": "en",
+    "file": "content/articles/foundation-vs-operations.en.md",
+    "words": 1176,
+    "tags": [],
+    "byline": "Engineer Belal Ayman Ahmed, founder of EBAA, cybersecurity engineer and digital marketing researcher",
+    "minutes": 6
    }
   }
  }

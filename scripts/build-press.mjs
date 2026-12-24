@@ -8,7 +8,7 @@ import {SITE} from './site.mjs';
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const P = J('data/profile.json'), S = J('data/social-links.json'), PR = J('data/projects.json'),
       CF = J('data/certificates.json'), PK = J('data/packages.json'), SK = J('data/skills.json');
-const R = '../';
+const R = '{{R}}';
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const t = (v, l) => (v && typeof v === 'object') ? (v[l] ?? v.en ?? '') : (v ?? '');
 
@@ -20,7 +20,7 @@ const MAIL = P.contact.professional.email, WA = P.contact.professional.whatsappU
 const NAV = [['', 'Home'], ['services/', 'Services'], ['information/', 'Information'], ['portfolio/', 'Portfolio'],
   ['articles/', 'Articles'], ['certifications/', 'Certifications'], ['social/', 'Social Hub'], ['contact/', 'Contact']];
 const navHtml = () => NAV.map(([href, label]) => `<a href="${R}${href}">${label}</a>`).join('');
-const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav><a id="lt" class="btn sm" href="../ar/" hreflang="ar" lang="ar">العربية</a></div></header>`;
+const header = `<header id="hdr"><div class="wrap bar"><a class="brand" href="${R}"><img src="${R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_EN)}</span></a><nav aria-label="Main">${navHtml()}</nav><a id="lt" class="btn sm" href="{{R}}ar/press/" hreflang="ar" lang="ar">العربية</a></div></header>`;
 const footer = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="${R}assets/branding/logo-900.webp" alt="${esc(NAME_EN)} logo" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_EN)}</strong><p class="mut small">${esc(t(P.bio.short, 'en'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'en'))}. All rights reserved.</p></div><nav aria-label="Footer">${navHtml()}</nav><div><ul class="soc">${S.filter(s => s.featured).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(s.platform)}</span><span class="mono" aria-hidden="true">${esc(s.icon)}</span></a></li>`).join('')}</ul><p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
 
 const row = (label, value, href) => `<li class="row"><span class="lab">${esc(label)}</span>${href ? `<a href="${esc(href)}" dir="ltr">${esc(value)}</a>` : `<span>${esc(value)}</span>`}</li>`;
@@ -119,67 +119,94 @@ ${sec('للتواصل · Contact', `<div class="two">${arBlock(contactAr)}${enBl
 ${sec(null, `<div class="cta"><a class="btn p" href="${R}contact/">${esc('تواصل / Get in touch')}</a><a class="btn" href="${R}articles/">${esc('المقالات / Articles')}</a></div>`)}
 `;
 
-const TITLE = `Press kit - ${NAME_EN} (EBAA)`;
-const DESC = `Press kit for ${NAME_EN} (EBAA): biography in Arabic and English, work, certifications, downloadable headshot and brand assets, and press contact details.`;
-const URL = `${SITE}press/`;
-const ld = {
+const TITLE_EN = `Press kit - ${NAME_EN} (EBAA)`;
+const DESC_EN = `Press kit for ${NAME_EN} (EBAA): biography in Arabic and English, work, certifications, downloadable headshot and brand assets, and press contact details.`;
+const TITLE_AR = `الملف الصحفي - ${NAME_AR} (EBAA)`;
+const DESC_AR = `ملف صحفي عن ${NAME_AR} (EBAA): نبذة بالعربية والإنجليزية، الأعمال، الشهادات، صورة شخصية وشعار قابلين للتحميل، وبيانات التواصل الصحفي.`;
+
+const NAV_AR = [['', 'الرئيسية'], ['services/', 'الخدمات'], ['information/', 'المعلومات'], ['portfolio/', 'الأعمال'],
+  ['articles/', 'المقالات'], ['certifications/', 'الشهادات'], ['social/', 'الحسابات'], ['contact/', 'تواصل']];
+const navHtmlAr = () => NAV_AR.map(([href, label]) => `<a href="{{R}}${href}">${label}</a>`).join('');
+
+const headerAr = `<header id="hdr"><div class="wrap bar"><a class="brand" href="{{R}}ar/"><img src="{{R}}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(NAME_AR)}</span></a><nav aria-label="القائمة الرئيسية">${navHtmlAr()}</nav><a id="lt" class="btn sm" href="{{R}}press/" hreflang="en" lang="en">English</a></div></header>`;
+
+const socialList = `<ul class="soc">${S.filter(x => x.featured).map(x => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer"><span class="sr">${esc(x.platform)}</span><span class="mono" aria-hidden="true">${esc(x.icon)}</span></a></li>`).join('')}</ul>`;
+
+const footerAr = `<footer id="ftr"><div class="wrap foot"><div class="plate"><img src="{{R}}assets/branding/logo-900.webp" alt="${esc(NAME_AR)}" width="900" height="600" loading="lazy" decoding="async"></div><div><strong>${esc(NAME_AR)}</strong><p class="mut small">${esc(t(P.bio.short, 'ar'))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name, 'ar'))}. جميع الحقوق محفوظة.</p></div><nav aria-label="تذييل الصفحة">${navHtmlAr()}</nav><div>${socialList}<p class="small"><a href="mailto:${esc(MAIL)}" dir="ltr">${esc(MAIL)}</a></p></div></div></footer>`;
+
+const ldFor = (url, title, desc, lang) => ({
   '@context': 'https://schema.org', '@graph': [
-    {'@type': 'ProfilePage', '@id': URL + '#page', url: URL, name: TITLE, description: DESC,
-      inLanguage: ['ar', 'en'], isPartOf: {'@id': SITE + '#website'},
+    {'@type': 'ProfilePage', '@id': url + '#page', url, name: title, description: desc,
+      inLanguage: lang === 'ar' ? ['ar', 'en'] : ['en', 'ar'], isPartOf: {'@id': SITE + '#website'},
       about: {'@id': SITE + '#person'}, mainEntity: {'@id': SITE + '#person'}},
     {'@type': 'Person', '@id': SITE + '#person', name: t(P.name, 'en'), alternateName: [NAME_EN, NAME_AR, t(P.name, 'ar')],
       jobTitle: 'Digital Marketing Strategist', description: t(P.bio.medium, 'en'), url: SITE,
       image: SITE + 'assets/profile/profile-800.webp', email: MAIL, worksFor: {'@id': SITE + '#org'},
-      sameAs: S.map(s => s.url).filter(Boolean)},
+      sameAs: S.map(x => x.url).filter(Boolean)},
     {'@type': 'Organization', '@id': SITE + '#org', name: 'EBAA', url: SITE,
       logo: {'@type': 'ImageObject', url: SITE + 'assets/branding/logo-900.webp', width: 900, height: 600},
       founder: {'@id': SITE + '#person'}}
   ]
-};
+});
 
-const html = `<!doctype html>
-<html lang="en" dir="ltr" data-root="${R}" data-page="press">
+const page = (lang) => {
+  const isAr = lang === 'ar', R_ = isAr ? '../../' : '../';
+  const title = isAr ? TITLE_AR : TITLE_EN,
+        desc = isAr ? DESC_AR : DESC_EN,
+        url = `${SITE}${isAr ? 'ar/' : ''}press/`,
+        skip = isAr ? 'تخطَّ إلى المحتوى' : 'Skip to content';
+  const ld = JSON.stringify(ldFor(url, title, desc, lang));
+  const html = `<!doctype html>
+<html lang="${lang}" dir="${isAr ? 'rtl' : 'ltr'}" data-root="{{R}}" data-page="press">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; manifest-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>${esc(TITLE)}</title>
-<meta name="description" content="${esc(DESC)}">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}">
 <meta name="author" content="${esc(t(P.name, 'en'))}">
 <meta name="theme-color" content="#000000">
-<link rel="preload" href="../assets/fonts/tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="../assets/fonts/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="canonical" href="${esc(URL)}">
+<link rel="preload" href="{{R}}assets/fonts/tajawal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{R}}assets/fonts/tajawal-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="canonical" href="${esc(url)}">
+<link rel="alternate" hreflang="en" href="${esc(SITE)}press/">
+<link rel="alternate" hreflang="ar" href="${esc(SITE)}ar/press/">
+<link rel="alternate" hreflang="x-default" href="${esc(SITE)}press/">
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="${esc(NAME_EN)}">
-<meta property="og:title" content="${esc(TITLE)}">
-<meta property="og:description" content="${esc(DESC)}">
-<meta property="og:url" content="${esc(URL)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(desc)}">
+<meta property="og:url" content="${esc(url)}">
 <meta property="og:image" content="${esc(SITE)}assets/branding/og-identity.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(NAME_EN)} - EBAA - press kit">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale" content="${isAr ? 'ar_EG' : 'en_US'}">
+<meta property="og:locale:alternate" content="${isAr ? 'en_US' : 'ar_EG'}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(TITLE)}">
-<meta name="twitter:description" content="${esc(DESC)}">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${esc(SITE)}assets/branding/og-identity.jpg">
-<link rel="icon" href="${R}assets/icons/favicon.png" type="image/png" sizes="48x48">
-<link rel="apple-touch-icon" href="${R}assets/icons/apple-touch-icon.png" sizes="180x180">
-<link rel="manifest" href="${R}site.webmanifest">
-<link rel="stylesheet" href="${R}assets/css/main.css">
-<script type="application/ld+json">${JSON.stringify(ld)}</script>
+<link rel="icon" href="{{R}}assets/icons/favicon.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="{{R}}assets/icons/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="{{R}}site.webmanifest">
+<link rel="stylesheet" href="{{R}}assets/css/main.css">
+<script type="application/ld+json">${ld}</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-${header}
+<a class="skip" href="#main">${skip}</a>
+${isAr ? headerAr : header}
 <main id="main" tabindex="-1">${body}</main>
-${footer}
+${isAr ? footerAr : footer}
 </body>
 </html>
 `;
+  return html.replaceAll('{{R}}', R_);
+};
 
 mkdirSync('press', {recursive: true});
-writeFileSync('press/index.html', html);
-console.log(`press: press/index.html written (${html.length} bytes; ${pkgCount} packages, ${certCount} certificates, ${projCount} projects, ${certIssuers.length} issuer names)`);
+mkdirSync('ar/press', {recursive: true});
+const en = page('en'), ar = page('ar');
+writeFileSync('press/index.html', en);
+writeFileSync('ar/press/index.html', ar);
+console.log(`press: press/index.html (${en.length} bytes) + ar/press/index.html (${ar.length} bytes); ${pkgCount} packages, ${certCount} certificates, ${projCount} projects, ${certIssuers.length} issuer names`);

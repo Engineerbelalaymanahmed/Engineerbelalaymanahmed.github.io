@@ -122,13 +122,13 @@ const catSection = () => {
 <div class="cat-groups">${groups}</div>
 <p class="empty cat-empty" data-cat-empty hidden>${esc(cl(M.noResults))}</p>
 <div class="two mt"><div class="card"><h3>${esc(cl(M.rulesTitle))}</h3>${list(CT.rules)}</div><div class="card"><h3>${esc(cl(M.termsTitle))}</h3>${list(CT.terms)}</div></div>
-<p class="small mt">${esc(cl(M.priceNote))} ${esc(cl(CT.launchNote))}</p></div></section>`;
+<p class="small mt">${esc(cl(M.priceNote))}</p></div></section>`;
 };
 
 const pkCard = p => {
   const f = p.features[lang] || p.features.en || [],
-        wa = 'https://wa.me/201026531399?text=' + encodeURIComponent('Hello, I am interested in the ' + t(p.name) + '.');
-  return `<article class="card pk">${p.image ? `<a href="{R}${esc(p.image)}" target="_blank" rel="noopener noreferrer" class="pk-img"><img src="{R}${esc(p.image)}" alt="${esc(t(p.name))}" loading="lazy" decoding="async"></a>` : ''}<h3>${esc(t(p.name))}</h3><p class="price">${num(p.price)} ${esc(ui('egp'))}</p><p class="bill mut small">${esc(ui(p.billing))}</p><ul class="feat">${f.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${p.adBudget ? `<p class="small mut">${esc(ui('adBudget'))}: ${num(p.adBudget)} ${esc(ui('egp'))}${p.adBudgetPeriod === 'monthly' ? ' ' + esc(ui('monthly')) : ''}</p>` : ''}${p.estReach ? `<p class="small mut">${esc(ui('estReach'))}: ${p.estReach.map(num).join(' - ')} · ${esc(ui('estImpr'))}: ${p.estImpr.map(num).join(' - ')}</p>` : ''}${p.outcome ? `<p class="small mut">${esc(ui('outcomeLbl'))}: ${esc(t(p.outcome))}</p>` : ''}${p.audience ? `<p class="small mut">${esc(ui('audienceLbl'))}: ${esc(t(p.audience))}</p>` : ''}<a class="btn sm" href="${wa}" target="_blank" rel="noopener noreferrer">${esc(ui('orderWhats'))}</a></article>`;
+        wa = 'https://wa.me/201026531399?text=' + encodeURIComponent((lang === 'ar' ? 'مرحبًا، أريد الاستفسار عن باقة ' : 'Hello, I am interested in the ') + t(p.name) + '.');
+  return `<article class="card pk">${p.image ? `<a href="{R}${esc(p.image)}" target="_blank" rel="noopener noreferrer" class="pk-img"><img src="{R}${esc(p.image)}" alt="${esc(t(p.name))}" loading="lazy" decoding="async"></a>` : ''}<h3>${esc(t(p.name))}</h3><p class="price">${num(p.price)} ${esc(ui('egp'))}</p><p class="bill mut small">${esc(ui(p.billing))}</p><ul class="feat">${f.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${p.adBudget ? `<p class="small mut">${esc(ui('adBudget'))}: ${num(p.adBudget)} ${esc(ui('egp'))}${p.adBudgetPeriod === 'monthly' ? ' ' + esc(ui('monthly')) : ''}</p>` : ''}${p.outcome ? `<p class="small mut">${esc(ui('outcomeLbl'))}: ${esc(t(p.outcome))}</p>` : ''}${p.audience ? `<p class="small mut">${esc(ui('audienceLbl'))}: ${esc(t(p.audience))}</p>` : ''}<a class="btn sm" href="${wa}" target="_blank" rel="noopener noreferrer">${esc(ui('orderWhats'))}</a></article>`;
 };
 const pkGroup = (g, tk, ik, nk) => `<div class="pkgroup"><h3 class="mt">${esc(ui(tk))}</h3><p class="mut">${esc(ui(ik))}</p><p class="small mut">${esc(ui(nk))}</p><div class="grid">${PK.filter(p => p.group === g).map(pkCard).join('')}</div></div>`;
 const tmBlk = g => TM[g] ? `<div class="card"><h3>${esc(ui(g === 'foundation' ? 'pkFndTitle' : 'pkOpsTitle'))}</h3><ul class="feat">${(TM[g][lang] || TM[g].en || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
@@ -137,7 +137,7 @@ const tmBlk = g => TM[g] ? `<div class="card"><h3>${esc(ui(g === 'foundation' ? 
 const artCardHtml = a => {
   const x = a.langs[lang] || a.langs.en || a.langs.ar || {};
   const tags = (x.tags || a.tags || []);
-  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}${DIRS[lang]}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h3 dir="auto">${esc(x.title)}</h3><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
+  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h3 dir="auto">${esc(x.title)}</h3><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
 };
 const shareRowHtml = (a, x) => {
   const u = `${SITE.replace(/\/$/, '')}/articles/${a.slug}/`, tt = x.title;

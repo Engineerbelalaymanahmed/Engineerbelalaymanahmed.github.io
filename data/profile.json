@@ -51,7 +51,7 @@
   },
   "journeyStatement": {
     "en": "This platform documents my journey, ideas, projects, and continuous learning.",
-    "ar": "وتمثل هذه المنصة توثيقًا لرحلتي، وأفكاري، ومشاريعي، وتطوري المستمر."
+    "ar": "تمثل هذه المنصة توثيقًا لرحلتي، وأفكاري، ومشاريعي، وتطوري المستمر."
   },
   "journey": [
     {
@@ -93,7 +93,7 @@
       },
       "text": {
         "ar": "بعد سنوات من التعلّم والتطوير في مجالين مختلفين ومتكاملين، قررت الانتقال من مرحلة تطوير المهارات إلى بناء علامتي التجارية: EBAA — Engineer Belal Ayman Ahmed. رؤيتي هي بناء كيان مهني يقدّم خدمات التسويق الرقمي، وإدارة صفحات التواصل الاجتماعي، وإعداد المحتوى، وبناء الهوية الرقمية، والإعلانات المدفوعة، والحلول الرقمية التي تساعد المشروعات على تطوير حضورها وتحقيق النمو. وبالتوازي مع ذلك واصلت التدريب: أكملت معسكر الأمن السيبراني للفريق الأزرق (Blue Team Cyber Security Boot Camp) في المعهد القومي للاتصالات (NTI)، وهو مسار مدته أربعة أشهر ضمن برنامج شباب مصر الرقمية - الجاهز للتوظيف (HireReady)، ودرست الإدارة المالية في الشركات الناشئة ضمن مشروع رواد 2030 بوزارة التخطيط والتنمية الاقتصادية.",
-        "en": "After years of learning and growth across two different but complementary fields, I decided to move from building skills to building my own brand: EBAA — Engineer Belal Ayman Ahmed. My vision is a professional practice that delivers digital marketing, social media management, content production, digital identity, paid advertising and digital solutions that help businesses grow their presence and their results. Alongside that I kept training: I completed the Blue Team Cyber Security Boot Camp at the National Telecommunication Institute (NTI), a four-month track of the Digital Egypt Youth HireReady programme, and I studied financial management for startups through the Riyada 2030 project of the Ministry of Planning and Economic Development."
+        "en": "After years of learning and growth across two different but complementary fields, I decided to move from building skills to building my own brand: EBAA — Engineer Belal Ayman Ahmed. My vision is a professional practice that delivers digital marketing, social media management, content production, digital identity, paid advertising and digital solutions that help businesses grow their presence and their results. Alongside that I kept training: I completed the Blue Team Cyber Security Boot Camp at the National Telecommunication Institute (NTI), a four-month track of the Digital Egypt Youth HireReady programme, and I studied financial management for startups through the Rowad 2030 project of the Ministry of Planning and Economic Development."
       }
     }
   ],
@@ -146,7 +146,7 @@
           "h": "About Me",
           "p": [
             "His studies began with computer fundamentals, networking, operating systems and Linux, followed by information security, ethical hacking and vulnerability analysis. He later moved into digital marketing, with a focus on social media management, paid campaigns and visual identity.",
-            "He works online with clients in Egypt, Saudi Arabia, the United Arab Emirates, Kuwait and Morocco. Client reception and meetings in Alexandria are available by prior appointment at The Circle Roushdy coworking space, 15 Syria Street, first floor."
+            "He works online and receives clients in Alexandria by prior appointment, at The Circle Roushdy coworking space, 15 Syria Street, first floor."
           ],
           "meta": [],
           "profiles": []
@@ -162,7 +162,7 @@
         {
           "h": "Certificates",
           "p": [
-            "Between 2021 and 2026, he earned {{certCount}} certificates from {{namedIssuers}} named organizations, totaling {{hoursTotal}} documented hours. His cybersecurity training at the National Telecommunication Institute (NTI), through Digital Egypt Youth / HireReady, comprised 540 hours and a final score of 91%. He also holds nine Rowad 2030 certificates and certificates from HP LIFE and إدراك, including 79 documented hours from إدراك. {{verifyCount}} certificates have public verification pages on issuer platforms, and {{unspecifiedIssuers}} certificates do not name an issuing body."
+            "Between 2021 and 2026, he earned {{certCount}} certificates from {{namedIssuers}} named organizations, totaling {{hoursTotal}} documented hours. His cybersecurity training at the National Telecommunication Institute (NTI), through Digital Egypt Youth / HireReady, comprised 540 hours and a final score of 91%. He also holds nine Rowad 2030 certificates and certificates from HP LIFE and Edraak, including 79 documented hours from Edraak. {{verifyCount}} certificates have public verification pages on issuer platforms, and {{unspecifiedIssuers}} certificates do not name an issuing body."
           ],
           "meta": [],
           "profiles": []
@@ -235,7 +235,7 @@
           "h": "من أنا",
           "p": [
             "بدأ مساره بدراسة أساسيات الحاسوب والشبكات وأنظمة التشغيل ولينكس، ثم أمن المعلومات والاختبار الأخلاقي للاختراق وتحليل الثغرات. وانتقل لاحقًا إلى التسويق الرقمي، مع التركيز على إدارة سوشيال ميديا والحملات الممولة والهوية البصرية.",
-            "يعمل عبر الإنترنت مع عملاء في مصر والسعودية والإمارات والكويت والمغرب. ويستقبل العملاء ويعقد الاجتماعات في الإسكندرية بالحجز المسبق داخل مساحة عمل مشتركة في ذا سيركل رشدي، 15 شارع سوريا، الدور الأول."
+            "يعمل عبر الإنترنت، ويستقبل العملاء ويعقد الاجتماعات في الإسكندرية بالحجز المسبق داخل مساحة عمل مشتركة في ذا سيركل رشدي، 15 شارع سوريا، الدور الأول."
           ],
           "meta": [],
           "profiles": []

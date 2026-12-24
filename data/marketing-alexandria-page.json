@@ -1,7 +1,7 @@
 {
   "ar": {
     "h1": "تسويق إلكتروني في الإسكندرية",
-    "lead": "أساعد الأنشطة والمشاريع في الإسكندرية تبني حضور رقمي منظم: هوية بصرية، محتوى، إدارة صفحات، وإعلانات ممولة، بميزانية مكتوبة من الأول ومن غير وعود بأرقام مش مضمونة. وبشتغل أونلاين مع عملاء بره مصر كمان: السعودية والإمارات والكويت والمغرب.",
+    "lead": "أساعد الأنشطة والمشاريع في الإسكندرية تبني حضور رقمي منظم: هوية بصرية، محتوى، إدارة صفحات، وإعلانات ممولة، بميزانية مكتوبة من الأول ومن غير وعود بأرقام مش مضمونة. وبشتغل أونلاين مع أنشطة في أي محافظة.",
     "intro": [
       "أنا بلال أيمن أحمد، استراتيجي تسويق رقمي من الإسكندرية. بشتغل مع المشاريع المحلية والناشئة اللي عندها خدمة كويسة، بس حضورها على الإنترنت مش واضح: صفحة مفتوحة وشغالة بشكل عشوائي، محتوى متقطع، وإعلانات بتتصرف من غير خطة.",
       "شغلي إن الحضور ده يبقى منظم وقابل للقياس: هوية بصرية موحدة، خطة محتوى مكتوبة، إدارة صفحات برد سريع على الاستفسارات، وحملات ممولة بميزانية واضحة وتقرير في الآخر. كل ده بيتكتب في عرض قبل ما تدفع حاجة."
@@ -46,7 +46,7 @@
       }
     ],
     "localTitle": "الإسكندرية وأونلاين",
-    "local": "أنا مقرّي في الإسكندرية وبشتغل مع أنشطة محلية فيها، منها مطاعم. الشغل من داخل المدينة بيفرق في حاجتين: بفهم جمهور المدينة وسلوكه، وبتكلم بنفس اللغة اللي بتتكلم بيها مع عميلك. وبشتغل أونلاين مع عملاء في السعودية والإمارات والكويت والمغرب وباقي محافظات مصر، بنفس الخطة ونفس التقرير، والتواصل كله أونلاين.",
+    "local": "أنا مقرّي في الإسكندرية وبشتغل مع أنشطة محلية فيها، منها مطاعم. الشغل من داخل المدينة بيفرق في حاجتين: بفهم جمهور المدينة وسلوكه، وبتكلم بنفس اللغة اللي بتتكلم بيها مع عميلك. وبشتغل أونلاين مع أنشطة في باقي محافظات مصر، بنفس الخطة ونفس التقرير، والتواصل كله أونلاين.",
     "packagesTitle": "الباقات والأسعار",
     "packages": "الأسعار منشورة على الموقع: باقات التأسيس مرة واحدة من 7,260 جنيه، وباقات التشغيل الشهري من 7,260 جنيه. كل باقة مكتوب فيها اللي داخل واللي مش داخل، والميزانية الإعلانية المضمنة فيها، ومدة المودريتور.",
     "packagesBtn": "شوف الباقات بالتفصيل",
@@ -54,7 +54,7 @@
     "faq": [
       {
         "q": "بتشتغل مع أنشطة بره إسكندرية؟",
-        "a": "أيوه. بشتغل أونلاين مع عملاء في كل مكان: باقي محافظات مصر، والسعودية والإمارات والكويت والمغرب. التنفيذ أونلاين بالكامل، والزيارة الميدانية بتتحدد لو النشاط في الإسكندرية ومحتاج تصوير أو متابعة على الأرض."
+        "a": "أيوه. بشتغل أونلاين مع أنشطة في باقي محافظات مصر. التنفيذ أونلاين بالكامل، والزيارة الميدانية بتتحدد لو النشاط في الإسكندرية ومحتاج تصوير أو متابعة على الأرض."
       },
       {
         "q": "هل في ضمان نتائج؟",
@@ -76,7 +76,7 @@
   },
   "en": {
     "h1": "Digital marketing in Alexandria",
-    "lead": "I help businesses in Alexandria build an organised digital presence: brand identity, content, social media management and paid campaigns, with the budget written down before anything starts. I also work online with clients outside Egypt: Saudi Arabia, the UAE, Kuwait and Morocco.",
+    "lead": "I help businesses in Alexandria build an organised digital presence: brand identity, content, social media management and paid campaigns, with the budget written down before anything starts. I also work online with businesses in any governorate.",
     "intro": [
       "I am Belal Ayman Ahmed, a digital marketing strategist based in Alexandria. I work with local and small businesses that deliver well but show it poorly online: an open page running on improvisation, content that stops and starts, and ad spend with no plan behind it.",
       "My work is to make that presence organised and measurable: one visual identity, a written content plan, pages managed with fast replies to enquiries, and paid campaigns with a clear budget and a report at the end. All of it is written into a quote before you pay anything.",
