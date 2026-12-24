@@ -1724,7 +1724,7 @@ var cloudStore = {
   clearDemo: function () { return Promise.resolve(false); },
   listComments: function (limit) {
     return cloud.from('comments')
-      .select('id,article_slug,article_title,author_name,author_email,body,created_at')
+      .select('id,article_slug,article_title,author_name,body,created_at')
       .order('created_at', { ascending: false })
       .limit(limit || 200)
       .then(function (r) { if (r.error) throw r.error; return r.data || []; });
