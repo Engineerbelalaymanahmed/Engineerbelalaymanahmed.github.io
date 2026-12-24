@@ -543,7 +543,7 @@ dialog.dlg-fb{position:fixed;inset:0;margin:auto;z-index:120;box-shadow:0 0 0 10
 body.dlg-open{overflow:hidden}
 
 /* ---- matrix backdrop ------------------------------------------------------ */
-#mx{position:fixed;inset:0;z-index:0;display:block;pointer-events:none;opacity:.55;
+#mx{position:fixed;inset:0;z-index:0;display:block;pointer-events:none;opacity:.5;
   transition:opacity .7s ease;will-change:opacity}
 #mx.mx-read{opacity:.2}
 #mx[hidden]{display:none}

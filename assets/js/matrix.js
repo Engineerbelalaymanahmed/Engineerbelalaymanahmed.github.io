@@ -57,7 +57,7 @@
     // fade the existing pixels toward transparent instead of painting black,
     // so the page background stays exactly as it was
     ctx.globalCompositeOperation = 'destination-out';
-    ctx.fillStyle = 'rgba(0,0,0,0.055)';
+    ctx.fillStyle = 'rgba(0,0,0,0.07)';
     ctx.fillRect(0, 0, W, H);
     ctx.globalCompositeOperation = 'source-over';
   }
