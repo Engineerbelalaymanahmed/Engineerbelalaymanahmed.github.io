@@ -29,12 +29,13 @@
 
   function size() {
     dpr = Math.min(window.devicePixelRatio || 1, narrow() ? 1.5 : 2);
-    W = window.innerWidth;
-    H = window.innerHeight;
+    // clientWidth/Height exclude the scrollbar, which is what a fixed element
+    // actually spans; using innerWidth here pushed the canvas sideways in RTL.
+    var root = document.documentElement;
+    W = root.clientWidth || window.innerWidth;
+    H = root.clientHeight || window.innerHeight;
     canvas.width = Math.floor(W * dpr);
     canvas.height = Math.floor(H * dpr);
-    canvas.style.width = W + 'px';
-    canvas.style.height = H + 'px';
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
     var fontSize = narrow() ? 14 : 16;
