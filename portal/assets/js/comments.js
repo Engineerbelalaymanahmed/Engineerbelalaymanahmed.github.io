@@ -165,6 +165,19 @@
         });
     }
 
+    // Loading never shows an error. A reader who has not done anything yet
+    // should see the article and a quiet comment box, nothing else. If the
+    // fetch fails we retry in the background and say nothing.
+    function loadQuietly() {
+      fetchComments().catch(function () {
+        setTimeout(function () {
+          fetchComments().catch(function () {
+            setTimeout(function () { fetchComments().catch(function () {}); }, 6000);
+          });
+        }, 2500);
+      });
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = form.name.value.trim();
@@ -196,9 +209,7 @@
 
     function start() {
       client = window.supabase.createClient(API.url, API.key);
-      fetchComments().catch(function () {
-        listEl.innerHTML = '<p class="ebc-empty">' + esc(T.err_generic) + '</p>';
-      });
+      loadQuietly();
       // a deleted comment disappears from the page without a reload
       setInterval(function () { fetchComments().catch(function () {}); }, 45000);
     }
@@ -221,7 +232,8 @@
       });
     }
     ready.then(start).catch(function () {
-      listEl.innerHTML = '<p class="ebc-empty">' + esc(T.err_generic) + '</p>';
+      // the widget stays silent; a failed submit is the only thing that speaks
+      if (btn) btn.disabled = false;
     });
   }
 
