@@ -68,7 +68,7 @@ const mdIntro = s => {
   return `${lead ? `<p class="mut">${esc(lead)}</p>` : ''}<${tag} class="fld mut">${lis.join('')}</${tag}>`;
 };
 const num = n => Number(n).toLocaleString('en-US');
-const NAV = ['home', 'services', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact'];
+const NAV = ['home', 'services', 'information', 'portfolio', 'articles', 'certifications', 'social', 'contact', 'portal'];
 
 // Real brand mark per platform, drawn inline so it inherits the card colour.
 const socSvg = (platform, cls = 'soc-ico') => { const d = socPath(platform); return d ? `<svg class="${cls}" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${d}"/></svg>` : ''; };
@@ -77,10 +77,10 @@ const socialsHtml = () => `<ul class="soc">${S.filter(s => s.featured).map(s =>
 const logoHtml = (eager) => `<div class="plate"><img src="{R}assets/branding/logo-900.webp" alt="${esc(t(P.professionalName))} logo" width="900" height="600" loading="${eager?'eager':'lazy'}" decoding="${eager?'sync':'async'}"${eager?' fetchpriority="high"':''}></div>`;
 
 const headerHtml = (page, xl) => `<div class="wrap bar"><a class="brand" href="{R}"><img src="{R}assets/branding/crown.webp" alt="" width="100" height="68"><span>${esc(t(P.professionalName))}</span></a><nav aria-label="${lang === 'ar' ? 'القائمة الرئيسية' : 'Main'}">${NAV.map(p =>
-  `<a href="{R}${p === 'home' ? '' : p + '/'}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
+  `<a href="${p === 'portal' ? '{R}portal/' : `{R}${p === 'home' ? '' : p + '/'}`}"${p === page ? ' aria-current="page"' : ''}>${esc(ui(p))}</a>`).join('')}</nav><a id="lt" class="btn sm" href="${xl}" hreflang="${other(lang)}" lang="${other(lang)}">${lang === 'ar' ? 'English' : 'العربية'}</a></div>`;
 
 const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc(t(P.professionalName))}</strong><p class="mut small">${esc(t(P.bio.short))}</p><p class="small">${esc(tl(P.contact.address.line1, lang))} · ${esc(tl(P.contact.address.line2, lang))}</p><p class="mut small">© ${new Date().getFullYear()} ${esc(t(P.name))}. ${esc(ui('rights'))}.</p></div><nav aria-label="Footer">${[...NAV, 'privacy'].map(p =>
-  `<a href="{R}${p === 'home' ? '' : p + '/'}">${esc(ui(p))}</a>`).join('')}</nav><div>${socialsHtml()}<p class="small"><a href="mailto:${esc(P.contact.professional.email)}" dir="ltr">${esc(P.contact.professional.email)}</a></p></div></div>`;
+  `<a href="${p === 'portal' ? '{R}portal/' : `{R}${p === 'home' ? '' : p + '/'}`}">${esc(ui(p))}</a>`).join('')}</nav><div>${socialsHtml()}<p class="small"><a href="mailto:${esc(P.contact.professional.email)}" dir="ltr">${esc(P.contact.professional.email)}</a></p></div></div>`;
 
 const sec = (title, body, cls = '') => `<section class="sec rv in${cls ? ' ' + cls : ''}"><div class="wrap">${title ? `<h2 data-scramble>${esc(title)}</h2>` : ''}${body}</div></section>`;
 const head = (x, L) => `<section class="phead"><div class="wrap"><h1${L ? ` lang="${L}" dir="${L === 'ar' ? 'rtl' : 'ltr'}"` : ''}>${esc(x)}</h1></div></section>`;
@@ -288,7 +288,7 @@ const pages = {
     const byline = `<div class="byline"><img class="avatar" src="{R}assets/profile/profile-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="96" height="96" loading="eager" decoding="async"><div class="byline-txt"><a class="byline-name" href="{R}information/">${esc(tl(P.professionalName, x.lang))}</a><p class="small mut">${esc(x.byline || tl(P.bio.short, x.lang))}</p><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(uiL('minRead', x.lang))}</span>${a.draft ? `<span class="badge">${esc(uiL('draftNote', x.lang))}</span>` : ''}</p></div></div>`;
     const cover = a.cover ? `<figure class="art-cover"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="eager" decoding="async"></figure>` : '';
     const author = `<aside class="card author"><img class="avatar lg" src="{R}assets/profile/profile-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="800" height="800" loading="lazy" decoding="async"><div><p class="gold small">${esc(ui('writtenBy'))}</p><h3>${esc(tl(P.professionalName, x.lang))}</h3><p class="mut small">${esc(tl(P.bio.official, x.lang))}</p><div class="cta"><a class="btn" href="{R}information/">${esc(ui('about'))}</a><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a></div>${socialsHtml()}</div></aside>`;
-    return [head(x.title, x.lang), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="cta mt"><a class="btn p" href="{R}services/">${esc(ui('services'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a></div><div class="art-lang">${other ? `<a class="btn sm" href="{R}${DIRS[other]}articles/${a.slug}/" hreflang="${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div></div>`),
+    return [head(x.title, x.lang), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="cta mt"><a class="btn p" href="{R}services/">${esc(ui('services'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a></div><div class="art-lang">${other ? `<a class="btn sm" href="{R}${DIRS[other]}articles/${a.slug}/" hreflang="${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div><div id="ebaa-comments" data-slug="${esc(a.slug)}" data-title="${esc(x.title)}"></div><script src="/portal/assets/js/comments.js" defer></script></div>`),
       rel.length ? sec(ui('moreArticles'), `<div class="art-list">${rel.map(artCardHtml).join('')}</div>`) : null];
   },
   certifications: () => {
@@ -344,8 +344,10 @@ const pages = {
 };
 
 const pageTargets = [];
+// The portal is a link in the nav, not a page this generator builds: /portal/ is a static app.
+const NAV_PAGES = NAV.filter(p => p !== 'portal');
 for (const L of ['en', 'ar']) {
-  for (const p of NAV) {
+  for (const p of NAV_PAGES) {
     const dir = `${DIRS[L]}${p === 'home' ? '' : `${p}/`}`,
           up = dir.split('/').filter(Boolean).length;
     pageTargets.push({
@@ -398,6 +400,7 @@ for (const t of targets) {
   // The press kit is one bilingual page at /press/, outside the language folders, so its
   // links point at the site root rather than at the current language.
   const fill = s => String(s).replaceAll('{R}assets/', `${root}assets/`)
+    .replaceAll('{R}portal/', `${root}portal/`)
     .replaceAll('{R}press/', `${root}press/`)
     .replaceAll('{R}', linkRoot);
   const parts = [...pages[page]().filter(Boolean), ...(page === 'contact' ? [] : [cta()])].map(fill);
