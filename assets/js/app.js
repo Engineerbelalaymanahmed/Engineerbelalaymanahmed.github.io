@@ -42,7 +42,11 @@ const chips=a=>h('ul',{class:'tags'},a.map(x=>h('li',{class:'tag'},t(x))));
 const logo=(eager)=>h('div',{class:'plate'},img('assets/branding/logo-900.webp',t(P.professionalName)+' logo',eager?{width:900,height:600,loading:'eager',decoding:'sync',fetchpriority:'high'}:{width:900,height:600}));
 const socIco=(platform,cls='soc-ico')=>{const d=socPath(platform);return d?h('svg',{class:cls,viewBox:'0 0 24 24','aria-hidden':'true',focusable:'false'},h('path',{d})):h('span',{class:cls});};
 const socials=()=>h('ul',{class:'soc'},S.filter(s=>s.featured).map(s=>h('li',{},ext(s.url,null,h('span',{class:'sr'},s.platform),h('span',{class:'mono soc-round','aria-hidden':'true'},socIco(s.platform))))));
-const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'btn sm','aria-label':`${base} ${label}`,onclick:async()=>{try{await navigator.clipboard.writeText(txt);b.textContent=ui('copied');D.getElementById('st').textContent=ui('copied')}catch{b.textContent='!'}setTimeout(()=>{b.textContent=base;D.getElementById('st').textContent=''},1600)}},base);return b};
+const setSt=v=>{const el=D.getElementById('st');if(el)el.textContent=v};
+const copyText=async txt=>{
+ try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(txt);return true}}catch{}
+ try{const ta=D.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.position='fixed';ta.style.top='-1000px';D.body.appendChild(ta);ta.select();const ok=D.execCommand('copy');D.body.removeChild(ta);return ok}catch{return false}};
+const copy=(txt,label,txt0)=>{const base=txt0||ui('copy'),b=h('button',{class:'btn sm','aria-label':`${base} ${label}`,onclick:async()=>{const ok=await copyText(txt);b.textContent=ok?ui('copied'):ui('copyFail');setSt(ok?ui('copied'):ui('copyFail'));setTimeout(()=>{b.textContent=base;setSt('')},1600)}},base);return b};
 const NAV=['home','services','information','portfolio','articles','certifications','social','contact','portal'];
 const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateString(l==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch{return d}};
 const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
@@ -89,13 +93,23 @@ const toolSection=()=>sec(ui('toolTitle'),h('div',{class:'tool-wrap'},h('p',{cla
 
 // Counts come from data/stats.json, which scripts/stats.mjs generates by counting the real
 // data files and the pages actually built. No figure on the page is typed by hand.
+// <dialog>.showModal() only exists from iOS Safari 15.4 / Chrome 37. Older phones
+// (and some in-app WebViews) get a fixed overlay instead of a dead button.
+const canModal=typeof HTMLDialogElement!=='undefined'&&typeof HTMLDialogElement.prototype.showModal==='function';
+const openDlg=d=>{if(canModal){d.showModal();return}
+ d.setAttribute('open','');d.classList.add('dlg-fb');D.body.classList.add('dlg-open');
+ const esc=e=>{if(e.key==='Escape'){closeDlg(d);D.removeEventListener('keydown',esc)}};
+ D.addEventListener('keydown',esc);d._esc=esc};
+const closeDlg=d=>{if(canModal){d.close();return}
+ d.removeAttribute('open');d.classList.remove('dlg-fb');D.body.classList.remove('dlg-open');
+ if(d._esc){D.removeEventListener('keydown',d._esc);d._esc=null}};
 const STATROWS=[['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 function dashboard(projects,st){
  if(!projects||!projects.length)return null;
  const groups=WORKGROUPS.map(g=>({...g,items:projects.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
  const dlg=h('dialog',{class:'drawer',id:'pdlg','aria-labelledby':'drawer-title'});
  const open=p=>{dlg.replaceChildren(h('div',{class:'drawer-in'},
-   h('button',{class:'btn sm drawer-x',type:'button',onclick:()=>dlg.close()},ui('close')),h('h2',{id:'drawer-title'},t(p.title)),detail(p)));dlg.showModal()};
+   h('button',{class:'btn sm drawer-x',type:'button',onclick:()=>closeDlg(dlg)},ui('close')),h('h2',{id:'drawer-title'},t(p.title)),detail(p)));openDlg(dlg)};
  const stats=st?h('div',{class:'dash',id:'work-explorer'},STATROWS.filter(([k])=>st[k]!=null).map(([k,l])=>
   h('div',{class:'stat'},h('b',{class:'count','data-count':st[k]},Number(st[k]).toLocaleString('en-US')),h('span',{},ui(l))))):null;
  const state={q:'',group:'all',sort:'featured'};
@@ -195,6 +209,8 @@ async function certifications(){
  const totalHours=all.reduce((s,c)=>s+(Number(c.hours)||0),0);
  const linked=all.filter(link).length;
  const star=all.find(c=>c.featured)||all[0];
+
+ const big=all.reduce((m,c)=>Number(c.hours||0)>Number(m.hours||0)?c:m,all[0]);
  const fact=(k,v)=>v?h('div',{},h('dt',{},k),h('dd',{},v)):null;
  const stat=(v,l,note)=>h('li',{class:'cert-stat'},h('b',{},v),h('span',{},l),note?h('small',{class:'mut'},note):null);
 
@@ -203,13 +219,13 @@ async function certifications(){
   h('div',{class:'cert-hero-txt'},
    h('p',{class:'gold small'},ui('certifications')),
    h('h1',{},ui('certifications')),
-   h('p',{class:'lead'},lang==='ar'
-     ? `${num(all.length)} شهادة من ${num(issuers.length)} جهة مانحة، بين ${years[0]} و${years[years.length-1]}. أكبرها مسار الأمن السيبراني من المعهد القومي للاتصالات: ${num(star.hours)} ساعة.`
-     : `${num(all.length)} certificates from ${num(issuers.length)} issuing bodies, between ${years[0]} and ${years[years.length-1]}. The largest is the cybersecurity track from Egypt's National Telecommunication Institute: ${num(star.hours)} hours.`),
+   h('p',{class:'lead'},!years.length?null:lang==='ar'
+     ? `${num(all.length)} شهادة من ${num(issuers.length)} جهة مانحة، بين ${years[0]} و${years[years.length-1]}. أكبرها ${t(big.title)}: ${num(big.hours)} ساعة.`
+     : `${num(all.length)} certificates from ${num(issuers.length)} issuing bodies, between ${years[0]} and ${years[years.length-1]}. The largest is ${t(big.title)}: ${num(big.hours)} hours.`),
    h('ul',{class:'cert-stats'},
     stat(num(all.length),ui('certStatCerts')),
     stat(num(issuers.length),ui('certStatIssuers')),
-    stat(h('span',{dir:'ltr'},`${years[0]}–${years[years.length-1]}`),ui('certStatSpan')),
+    years.length?stat(h('span',{dir:'ltr'},`${years[0]}–${years[years.length-1]}`),ui('certStatSpan')):null,
     stat(num(totalHours),ui('certStatHours'),ui('certHoursNote'))),
    CG?.verifyNote?h('p',{class:'small mut'},t(CG.verifyNote)):null))));
 
@@ -231,11 +247,11 @@ async function certifications(){
  flag.classList.add('in');
 
  const dlg=h('dialog',{'aria-label':ui('certifications')});
- dlg.addEventListener('click',e=>e.target===dlg&&dlg.close());
+ dlg.addEventListener('click',e=>e.target===dlg&&closeDlg(dlg));
  const open=c=>{
   const q=qrOf(c);
   dlg.replaceChildren(
-   h('div',{class:'dlg-head'},h('h2',{},t(c.title)),h('button',{class:'btn sm',onclick:()=>dlg.close()},ui('close'))),
+   h('div',{class:'dlg-head'},h('h2',{},t(c.title)),h('button',{class:'btn sm',onclick:()=>closeDlg(dlg)},ui('close'))),
    h('dl',{class:'cert-facts'},
     fact(ui('issuer'),t(c.issuer)),fact(ui('organizer'),t(c.organizer)),
     fact(ui('date'),c.date?fmtDate(c.date):ui('certNoDate')),
@@ -248,7 +264,7 @@ async function certifications(){
    link(c)?h('div',{class:'cert-verify'},q?qrEl(q):null,ext(c.credentialUrl,'btn p',ui('certVerifyYes')))
           :h('p',{class:'cert-noverify small'},ui('certVerifyNo')),
    c.image?h('div',{class:'cta mt'},ext(asset(c.image),'btn',ui('fullView'))):null);
-  dlg.showModal();
+  openDlg(dlg);
  };
  const card=c=>{const el=h('article',{class:'card cert-card',tabindex:'0',role:'button',
    onclick:()=>open(c),onkeydown:e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(c)}}},

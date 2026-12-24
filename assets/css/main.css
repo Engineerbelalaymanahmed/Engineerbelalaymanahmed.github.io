@@ -530,3 +530,8 @@ h2[data-scramble]{position:relative}h2.scrambling>span:first-child{opacity:0}.sc
 /* language switch keeps a stable box: the Arabic webfont swap used to reflow the header (CLS 0.28 on /press/) */
 #lt{font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;min-width:86px;justify-content:center}
 @media(min-width:761px) and (max-width:1180px){.bar{row-gap:4px}.bar .brand{flex:1 1 auto;min-width:0}.bar #lt{order:2;flex:none}.bar>nav{order:3;width:100%;justify-content:flex-start}}
+
+/* Browsers without <dialog>.showModal() (iOS Safari < 15.4): the JS falls back to
+   the open attribute plus this overlay, so drawers still open and close. */
+dialog.dlg-fb{position:fixed;inset:0;margin:auto;z-index:120;box-shadow:0 0 0 100vmax rgba(0,0,0,.85)}
+body.dlg-open{overflow:hidden}

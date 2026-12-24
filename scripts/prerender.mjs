@@ -344,7 +344,7 @@ const pages = {
 };
 
 const pageTargets = [];
-// The portal is a link in the nav, not a page this generator builds: /portal/ is a static app.
+// The portal is a nav link, not a page this generator builds: /portal/ is a static app.
 const NAV_PAGES = NAV.filter(p => p !== 'portal');
 for (const L of ['en', 'ar']) {
   for (const p of NAV_PAGES) {
