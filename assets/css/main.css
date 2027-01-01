@@ -614,3 +614,15 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
 /* Comments follow the page: the widget is RTL by default, English pages are not. */
 html[lang=en] .ebc{direction:ltr;text-align:left;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
 html[lang=en] .ebc .ebc-head{flex-direction:row}
+
+/* Phone navigation: a menu button, because a row of nine items cut the last
+   label in half. The nav stays visible for anyone without JavaScript; the
+   button only exists once the script has added it. */
+.navbtn{display:none}
+@media(max-width:760px){
+  .bar.has-navbtn .navbtn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 12px;margin-inline-start:8px;border:1px solid var(--line);border-radius:var(--r);background:none;color:var(--fg);font:inherit;font-size:.9rem;cursor:pointer}
+  .bar.has-navbtn .navbtn:hover{border-color:var(--gold)}
+  .bar.has-navbtn>nav{display:none}
+  .bar.has-navbtn[data-nav-open="1"]>nav{display:flex;order:4;width:100%;flex-wrap:wrap;overflow:visible;gap:0 2px;border-top:1px solid var(--line);margin-top:6px;padding-block:4px}
+  .bar.has-navbtn[data-nav-open="1"]>nav a{padding-block:10px}
+}
