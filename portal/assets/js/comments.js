@@ -33,6 +33,31 @@
     ago: 'من'
   };
 
+  var T_EN = {
+    title: 'Comments',
+    empty: 'No comments yet. Be the first to comment.',
+    name: 'Your name',
+    email: 'Your email (optional)',
+    body: 'Write your comment',
+    send: 'Post comment',
+    sending: 'Sending...',
+    sent: 'Your comment is live. Thank you!',
+    err_name: 'Please write your name first.',
+    err_body: 'Please write your comment first.',
+    err_rate: 'Give it a moment before commenting again.',
+    err_spam: 'That comment was rejected. Try again without several links.',
+    err_generic: 'We cannot send the comment right now. Try again.',
+    just_now: 'just now',
+    minute: 'min',
+    hour: 'hour',
+    day: 'day',
+    ago: ''
+  };
+
+  var LANG = (document.documentElement.lang || 'ar').toLowerCase();
+  var IS_AR = LANG.indexOf('ar') === 0;
+  if (!IS_AR) { for (var key in T_EN) T[key] = T_EN[key]; }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -49,12 +74,13 @@
 
   function ago(iso) {
     var d = new Date(iso), now = Date.now(), diff = Math.max(0, now - d.getTime()) / 1000;
+    var fmt = function (n, unit) { return IS_AR ? (T.ago + ' ' + n + ' ' + unit) : (n + ' ' + unit + ' ago'); };
     if (diff < 60) return T.just_now;
-    if (diff < 3600) return T.ago + ' ' + Math.floor(diff / 60) + ' ' + T.minute;
-    if (diff < 86400) return T.ago + ' ' + Math.floor(diff / 3600) + ' ' + T.hour;
-    if (diff < 86400 * 30) return T.ago + ' ' + Math.floor(diff / 86400) + ' ' + T.day;
+    if (diff < 3600) return fmt(Math.floor(diff / 60), T.minute);
+    if (diff < 86400) return fmt(Math.floor(diff / 3600), T.hour);
+    if (diff < 86400 * 30) return fmt(Math.floor(diff / 86400), T.day);
     try {
-      return d.toLocaleDateString('ar-EG', { year: 'numeric', month: 'long', day: 'numeric' });
+      return d.toLocaleDateString(IS_AR ? 'ar-EG' : 'en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
     } catch (e) { return d.toISOString().slice(0, 10); }
   }
 
@@ -102,9 +128,8 @@
     var slug = slugFor(host);
     var title = host.getAttribute('data-title') || (document.title || '').slice(0, 200);
 
-    var style = document.createElement('style');
-    style.textContent = CSS;
-    document.head.appendChild(style);
+    /* The widget CSS lives in assets/css/main.css, so the article CSP needs no
+       style hash and no inline style is ever injected. */
 
     host.className = 'ebc';
     host.innerHTML =

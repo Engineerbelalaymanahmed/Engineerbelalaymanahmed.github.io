@@ -20,7 +20,7 @@ var PAY = {
 };
 
 var state = {
-  lang: localStorage.getItem('ebaa.lang') || 'ar',
+  lang: (function () { var q = ''; try { q = new URLSearchParams(location.search).get('lang') || ''; } catch (e) { } if (q === 'en' || q === 'ar') { try { localStorage.setItem('ebaa.lang', q); } catch (e) { } return q; } return localStorage.getItem('ebaa.lang') || 'ar'; })(),
   user: null,
   q: '',
   cat: 'all',
@@ -388,10 +388,10 @@ function hashPass(p) {
 
 var SEED = {
   users: [
-    { id: 'u-owner', email: 'engineerbelalaymanahmed@gmail.com', pass: 'ebaa2026', full_name: 'بلال أيمن أحمد',
-      phone: '01026531399', business: 'EBAA', role: 'owner', created_at: '2026-12-20T09:00:00.000Z' },
-    { id: 'u-client', email: 'client@ebaa.demo', pass: 'ebaa2026', full_name: 'نورا الحلواني',
-      phone: '01001234567', business: 'حلويات نور', role: 'client', created_at: '2026-12-21T11:20:00.000Z' }
+    { id: 'u-owner', email: 'owner@ebaa.demo', pass: 'demo-owner-only', full_name: 'صاحب العمل (تجريبي)',
+      phone: '', business: 'EBAA', role: 'owner', created_at: '2026-12-20T09:00:00.000Z' },
+    { id: 'u-client', email: 'client@ebaa.demo', pass: 'demo-client-only', full_name: 'عميل تجريبي',
+      phone: '', business: 'حلويات نور', role: 'client', created_at: '2026-12-21T11:20:00.000Z' }
   ],
   orders: [
     { id: 'o-seed-1', order_no: 'EB-2026-0001', user_id: 'u-client', item_id: 'svc-10', item_type: 'service',
@@ -787,9 +787,9 @@ function authShell(inner) {
 function demoBox() {
   if (BACKEND && !cloudDown) return '';
   return '<div class="demo-box"><h4>' + esc(t('demo_title')) + '</h4>' +
-    '<div class="demo-row"><span>' + esc(t('demo_owner')) + '</span><b>engineerbelalaymanahmed@gmail.com · ebaa2026</b></div>' +
+    '<div class="demo-row"><span>' + esc(t('demo_owner')) + '</span><b>owner@ebaa.demo · demo-owner-only</b></div>' +
     '<div class="row" style="margin-top:10px">' +
-      '<button class="btn ghost sm" type="button" data-act="quick" data-email="engineerbelalaymanahmed@gmail.com">' +
+      '<button class="btn ghost sm" type="button" data-act="quick" data-email="owner@ebaa.demo">' +
       esc(t('quick_login')) + '</button></div>' +
     '<p class="xs mut" style="margin-top:10px">' + esc(t('login_demo_hint')) + '</p></div>';
 }
@@ -1427,7 +1427,7 @@ document.addEventListener('click', function (e) {
   }
   else if (act === 'signout') { dataAccess.signOut().then(function () { state.user = null; location.hash = '#/login'; render(); }); }
   else if (act === 'quick') {
-    dataAccess.signIn(el.getAttribute('data-email'), 'ebaa2026').then(function (u) {
+    dataAccess.signIn(el.getAttribute('data-email'), 'demo-owner-only').then(function (u) {
       state.user = u; location.hash = '#/dashboard'; render();
     }).catch(function () { toast(t('login_err'), true); });
   }

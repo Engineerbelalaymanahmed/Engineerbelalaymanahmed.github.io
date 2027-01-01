@@ -85,7 +85,7 @@ const footerHtml = () => `<div class="wrap foot">${logoHtml()}<div><strong>${esc
 const sec = (title, body, cls = '') => `<section class="sec rv in${cls ? ' ' + cls : ''}"><div class="wrap">${title ? `<h2 data-scramble>${esc(title)}</h2>` : ''}${body}</div></section>`;
 const head = (x, L) => `<section class="phead"><div class="wrap"><h1${L ? ` lang="${L}" dir="${L === 'ar' ? 'rtl' : 'ltr'}"` : ''}>${esc(x)}</h1></div></section>`;
 const cta = () => sec(ui('ctaTitle'), `<div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div>`, 'center');
-const svGrid = () => `<div class="grid">${SV.map(s => `<article class="card"><h3>${esc(t(s.title))}</h3><p class="mut">${esc(t(s.text))}</p></article>`).join('')}</div>`;
+const svGrid = () => `<div class="grid">${SV.map(s => `<article class="card"><h2 class="h3">${esc(t(s.title))}</h2><p class="mut">${esc(t(s.text))}</p></article>`).join('')}</div>`;
 const skGrid = () => `<div class="grid">${SK.map(g => `<div class="card"><h3>${esc(t(g.group))}</h3><ul class="tags">${g.items.map(x => `<li class="tag">${esc(t(x))}</li>`).join('')}</ul></div>`).join('')}</div>`;
 const chips = a => `<ul class="tags">${a.map(x => `<li class="tag">${esc(t(x))}</li>`).join('')}</ul>`;
 
@@ -99,7 +99,7 @@ const svcCard = (s, catTitle) => {
         hay = [s.name.ar, s.name.en, cl(s.desc), cl(s.price), catTitle, model].join(' '),
         msg = lang === 'ar' ? `مرحبًا، عايز أطلب خدمة: ${cl(s.name)} — من دليل الخدمات.` : `Hello, I would like to request the service: ${cl(s.name)} — from the services catalog.`;
   return `<article class="card svc" data-svc data-cat="${esc(s.cat)}" data-model="${esc(s.model)}" data-search="${esc(hay)}">
-<h4 class="svc-name"><span class="svc-no" aria-hidden="true">${s.n}</span> ${esc(cl(s.name))}</h4>
+<h3 class="svc-name"><span class="svc-no" aria-hidden="true">${s.n}</span> ${esc(cl(s.name))}</h3>
 <p class="mut small svc-desc">${esc(cl(s.desc))}</p>
 <p class="svc-price">${esc(cl(s.price))}</p>
 <p class="svc-meta"><span class="pill">${esc(model)}</span></p>${notes ? `<ul class="svc-notes small mut">${notes}</ul>` : ''}
@@ -137,7 +137,7 @@ const tmBlk = g => TM[g] ? `<div class="card"><h3>${esc(ui(g === 'foundation' ? 
 const artCardHtml = a => {
   const x = a.langs[lang] || a.langs.en || a.langs.ar || {};
   const tags = (x.tags || a.tags || []);
-  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h3 dir="auto">${esc(x.title)}</h3><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
+  return `<a class="art-card${a.cover ? ' has-cover' : ''}" href="{R}articles/${a.slug}/">${a.cover ? `<span class="art-thumb"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="lazy" decoding="async"></span>` : ''}<div class="art-body"><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(ui('minRead'))}</span>${a.draft ? `<span class="badge">${esc(ui('draftNote'))}</span>` : ''}</p><h2 class="h3" dir="auto">${esc(x.title)}</h2><p class="mut" dir="auto">${esc(x.summary)}</p>${tags.length ? `<ul class="tags">${tags.map(g => `<li class="tag">${esc(g)}</li>`).join('')}</ul>` : ''}</div></a>`;
 };
 const shareRowHtml = (a, x) => {
   const u = `${SITE.replace(/\/$/, '')}/articles/${a.slug}/`, tt = x.title;
@@ -172,7 +172,7 @@ const toolHtml = () => sec(ui('toolTitle'), `<div class="tool-wrap"><p class="le
 const STATROWS = [['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 const dashHtml = () => {
   if (!ST) return '';
-  const groups = WG.map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length);
+  const groups = WG.map(g => ({...g, items: PR.filter(p => p.type === g.type)})).filter(g => g.items.length && g.type !== 'channel');
   if (!groups.length) return '';
   const stats = `<div class="dash" id="work-explorer">${STATROWS.filter(([k]) => ST[k] != null).map(([k, l]) =>
     `<div class="stat"><b class="count" data-count="${ST[k]}">${num(ST[k])}</b><span>${esc(ui(l))}</span></div>`).join('')}</div>`;
@@ -232,7 +232,7 @@ const pages = {
     return [
       head(p.title),
       sec(null, `<p class="lead">${esc(p.intro)}</p><p class="mut small">${esc(p.updated)}</p>`),
-      sec(null, p.sections.map(x => `<div class="card"><h3>${esc(x.t)}</h3><p class="mut">${esc(x.d)}</p></div>`).join(''))
+      sec(null, p.sections.map(x => `<div class="card"><h2 class="h3">${esc(x.t)}</h2><p class="mut">${esc(x.d)}</p></div>`).join(''))
     ];
   },
   information: () => {
@@ -336,8 +336,11 @@ const pages = {
       pRow = (l, v) => `<li class="row"><span class="lab">${esc(ui(l))}</span><span dir="ltr">${esc(v)}</span></li>`;
     return [
       head(ui('contact')),
-      sec(null, `<div class="two"><div class="card pro"><h2 class="h3">${esc(ui('professional'))}</h2><ul class="rows">${row('email', c.professional.email, 'mailto:' + c.professional.email)}${row('phone', c.professional.phone, 'tel:' + c.professional.whatsapp.replace(/\s/g, ''))}${row('whatsapp', c.professional.whatsapp, c.professional.whatsappUrl)}${c.professional.telegram ? row('telegram', c.professional.telegram, 'https://t.me/' + c.professional.telegram.slice(1)) : ''}</ul></div>${c.payment ? `<div class="card pay"><h2 class="h3">${esc(ui('paymentMethods'))}</h2><ul class="rows">${c.payment.vodafoneCash ? pRow('vodafoneCash', c.payment.vodafoneCash) : ''}${c.payment.instapay ? pRow('instapay', c.payment.instapay) : ''}</ul></div>` : ''}</div>`),
+      sec(null, `<div class="two"><div class="card pro"><h2 class="h3">${esc(ui('professional'))}</h2><ul class="rows">${row('email', c.professional.email, 'mailto:' + c.professional.email)}${row('phone', c.professional.whatsapp, 'tel:' + c.professional.whatsapp.replace(/\s/g, ''))}${row('whatsapp', c.professional.whatsapp, c.professional.whatsappUrl)}${c.professional.telegram ? row('telegram', c.professional.telegram, 'https://t.me/' + c.professional.telegram.slice(1)) : ''}</ul></div>${c.payment ? `<div class="card pay"><h2 class="h3">${esc(ui('paymentMethods'))}</h2><ul class="rows">${c.payment.vodafoneCash ? pRow('vodafoneCash', c.payment.vodafoneCash) : ''}${c.payment.instapay ? pRow('instapay', c.payment.instapay) : ''}</ul></div>` : ''}</div>`),
       c.address ? sec(ui('addressTitle'), `<div class="card"><p><strong>${esc(tl(c.address.venue, lang))}</strong></p><p>${esc(tl(c.address.line1, lang))}<br>${esc(tl(c.address.line2, lang))}</p><p class="mut small">${esc(tl(c.address.note, lang))}</p><p class="mt"><a class="btn" href="${esc(c.mapsUrl)}" target="_blank" rel="noopener noreferrer">${esc(ui('openMap'))}</a></p><iframe src="https://maps.google.com/maps?q=The+Circle+Roushdy+15+Syria+Street+Alexandria&z=16&output=embed" width="100%" height="320" class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${esc(ui('addressTitle'))}"></iframe></div>`) : '',
+      sec(null, `<p class="mut small">${lang === 'ar'
+        ? 'مفيش فورم على الصفحة دي بقصد: الرسائل بتوصل على الإيميل أو واتساب أو تليجرام، والرد بيجي من شخص مش من نظام آلي.'
+        : 'There is no form on this page on purpose: messages arrive by email, WhatsApp or Telegram, and a person replies, not a system.'}</p>`),
       sec(ui('social'), `<div>${socialsHtml()}<p class="mt"><a class="btn" href="{R}social/">${esc(ui('social'))}</a></p></div>`)
     ];
   }
@@ -400,7 +403,7 @@ for (const t of targets) {
   // The press kit is one bilingual page at /press/, outside the language folders, so its
   // links point at the site root rather than at the current language.
   const fill = s => String(s).replaceAll('{R}assets/', `${root}assets/`)
-    .replaceAll('{R}portal/', `${root}portal/`)
+    .replaceAll('{R}portal/', `${root}portal/?lang=${lang}`)
     .replaceAll('{R}press/', `${root}press/`)
     .replaceAll('{R}', linkRoot);
   const parts = [...pages[page]().filter(Boolean), ...(page === 'contact' ? [] : [cta()])].map(fill);

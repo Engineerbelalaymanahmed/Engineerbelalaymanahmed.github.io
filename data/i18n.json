@@ -157,7 +157,7 @@
   "hSeq": "It follows a keyboard or number sequence.",
   "hShort": "Short passwords fall fast.",
   "workJump": "Jump to work explorer",
-  "portal": "Order a service"
+  "portal": "Client portal"
  },
  "ar": {
   "home": "الرئيسية",
@@ -232,7 +232,7 @@
   "adBudget": "ميزانية إعلانية مضمّنة",
   "estReach": "الوصول التقديري",
   "estImpr": "الانطباعات التقديرية",
-  "orderWhats": "اطلب عبر واتساب",
+  "orderWhats": "اطلب على واتساب",
   "estNote": "أرقام الوصول والانطباعات تقديرية وليست ضمانًا.",
   "birthdate": "تاريخ الميلاد",
   "onetime": "دفعة واحدة، والتجديد اختياري",
@@ -317,6 +317,6 @@
   "hSeq": "فيها تسلسل لوحة مفاتيح أو أرقام.",
   "hShort": "الكلمات القصيرة بتتكسر بسرعة.",
   "workJump": "انتقل لاستكشاف الأعمال",
-  "portal": "اطلب خدمة"
+  "portal": "بوابة العملاء"
  }
 }

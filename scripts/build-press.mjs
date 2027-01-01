@@ -61,14 +61,14 @@ const factsEn = `<ul class="rows">
 </ul>`;
 const contactAr = `<ul class="rows">
   ${row('البريد المهني', MAIL, 'mailto:' + MAIL)}
-  ${row('الهاتف', PHONE, 'tel:' + PHONE)}
+  ${row('الهاتف', P.contact.professional.whatsapp, 'tel:' + P.contact.professional.whatsapp.replace(/\s/g, ''))}
   ${row('واتساب', WA_TXT, WA)}
   ${row('تيليجرام', TEL, 'https://t.me/' + TEL.replace(/^@/, ''))}
   ${row('لينكدإن', 'linkedin.com/in/engineerbelalaymanahmed', 'https://www.linkedin.com/in/engineerbelalaymanahmed')}
 </ul><p class="small mut">للتصريحات والمقابلات والاستفسارات الصحفية.</p>`;
 const contactEn = `<ul class="rows">
   ${row('Professional email', MAIL, 'mailto:' + MAIL)}
-  ${row('Phone', PHONE, 'tel:' + PHONE)}
+  ${row('Phone', P.contact.professional.whatsapp, 'tel:' + P.contact.professional.whatsapp.replace(/\s/g, ''))}
   ${row('WhatsApp', WA_TXT, WA)}
   ${row('Telegram', TEL, 'https://t.me/' + TEL.replace(/^@/, ''))}
   ${row('LinkedIn', 'linkedin.com/in/engineerbelalaymanahmed', 'https://www.linkedin.com/in/engineerbelalaymanahmed')}
@@ -108,8 +108,8 @@ ${sec('الشهادات · Certifications', `<div class="two">
 ${sec('أصول للاستخدام الصحفي · Press assets', `
   ${arBlock(`<p class="mut">الصور والشعار متاحة للاستخدام في التغطية الصحفية مع الإشارة إلى المصدر: ${esc(SITE.replace(/^https?:\/\//, ''))}.</p>`)}
   <div class="grid">
-    ${asset('صورة شخصية — أصلية / Headshot (original)', 'JPEG · 1600×1600', 'assets/profile/profile-800.webp')}
-    ${asset('صورة شخصية — ويب / Headshot (web)', 'WebP · 800×800', 'assets/profile/profile-800.webp')}
+    ${asset('صورة شخصية / Headshot', 'WebP · 800×800', 'assets/profile/profile-800.webp')}
+    ${asset('صورة شخصية — مقاس أصغر / Headshot (smaller)', 'WebP · 640×640', 'assets/profile/profile-640.webp')}
     ${asset('شعار EBAA / Logo', 'WebP · 900×600', 'assets/branding/logo-900.webp')}
     ${asset('صورة المشاركة / Social image', 'JPEG · 1200×630', 'assets/branding/og-identity.jpg')}
   </div>

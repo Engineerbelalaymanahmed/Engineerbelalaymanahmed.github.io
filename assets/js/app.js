@@ -54,10 +54,10 @@ const NAV=['home','services','information','portfolio','articles','certification
 const fmtDate=(d,l=lang)=>{try{return new Date(d+'T00:00:00Z').toLocaleDateString(l==='ar'?'ar-EG':'en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'})}catch{return d}};
 const uiL=(k,l)=>I?.[l]?.[k]??I?.en?.[k]??k;
 const header=()=>h('div',{class:'wrap bar'},h('a',{class:'brand',href:path('home')},img('assets/branding/crown.webp','',{width:100,height:68,loading:'eager'}),h('span',{},t(P.professionalName))),
- h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:p==='portal'?R+'portal/':path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
+ h('nav',{'aria-label':'Main'},NAV.map(p=>h('a',{href:p==='portal'?R+'portal/?lang='+lang:path(p),'aria-current':p===PAGE?'page':null},ui(p)))),
  h('a',{id:'lt',class:'btn sm',href:otherLangPath(PAGE),hreflang:lang==='ar'?'en':'ar',lang:lang==='ar'?'en':'ar'},lang==='ar'?'English':'العربية'));
 const footer=()=>h('div',{class:'wrap foot'},logo(),h('div',{},h('strong',{},t(P.professionalName)),h('p',{class:'mut small'},t(P.bio.short)),h('p',{class:'mut small'},`© ${new Date().getFullYear()} ${t(P.name)}. ${ui('rights')}.`),h('p',{class:'small'},`${t(P.contact.address.line1)} · ${t(P.contact.address.line2)}`)),
- h('nav',{'aria-label':'Footer'},[...NAV,'privacy'].map(p=>h('a',{href:p==='portal'?R+'portal/':path(p)},ui(p)))),h('div',{},socials(),h('p',{class:'small'},h('a',{href:'mailto:'+P.contact.professional.email,dir:'ltr'},P.contact.professional.email))));
+ h('nav',{'aria-label':'Footer'},[...NAV,'privacy'].map(p=>h('a',{href:p==='portal'?R+'portal/?lang='+lang:path(p)},ui(p)))),h('div',{},socials(),h('p',{class:'small'},h('a',{href:'mailto:'+P.contact.professional.email,dir:'ltr'},P.contact.professional.email))));
 const cta=()=>sec(ui('ctaTitle'),h('div',{class:'cta'},btn(path('contact'),ui('contactCta'),1),btn(path('social'),ui('social'))),'center');
 const grid=a=>h('div',{class:'grid'},a);
 const svGrid=sv=>grid(sv.map(s=>h('article',{class:'card'},h('h3',{},t(s.title)),h('p',{class:'mut'},t(s.text)))));
@@ -253,7 +253,7 @@ async function certifications(){
  dlg.addEventListener('click',e=>e.target===dlg&&closeDlg(dlg));
  const open=c=>{
   const q=qrOf(c);
-  dlg.replaceChildren(
+  const parts=[
    h('div',{class:'dlg-head'},h('h2',{},t(c.title)),h('button',{class:'btn sm',onclick:()=>closeDlg(dlg)},ui('close'))),
    h('dl',{class:'cert-facts'},
     fact(ui('issuer'),t(c.issuer)),fact(ui('organizer'),t(c.organizer)),
@@ -266,7 +266,8 @@ async function certifications(){
    c.image?img(c.image,t(c.title),{loading:'eager'}):null,
    link(c)?h('div',{class:'cert-verify'},q?qrEl(q):null,ext(c.credentialUrl,'btn p',ui('certVerifyYes')))
           :h('p',{class:'cert-noverify small'},ui('certVerifyNo')),
-   c.image?h('div',{class:'cta mt'},ext(asset(c.image),'btn',ui('fullView'))):null);
+   c.image?h('div',{class:'cta mt'},ext(asset(c.image),'btn',ui('fullView'))):null];
+  dlg.replaceChildren(...parts.filter(Boolean));
   openDlg(dlg);
  };
  const card=c=>{const el=h('article',{class:'card cert-card',tabindex:'0',role:'button',

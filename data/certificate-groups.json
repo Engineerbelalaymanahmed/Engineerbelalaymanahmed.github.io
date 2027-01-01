@@ -4,8 +4,8 @@
   "en": "Certificates are grouped by training area, each with what it actually covers. Where the issuer runs a public verification page, the card carries the verification link and the credential id; where there is no public verification, the card says so plainly."
  },
  "verifyNote": {
-  "ar": "54 من 64 شهادة لها صفحة تحقق عامة على منصة الجهة المانحة (HP LIFE وإدراك). شهادة المعهد القومي للاتصالات وشهادات رواد 2030 التسع ليس لها رابط تحقق عام، وصورة الشهادة هي المرجع.",
-  "en": "54 of the 64 certificates have a public verification page on the issuer's platform (HP LIFE and Edraak). The National Telecommunication Institute certificate and the nine Rowad 2030 certificates have no public verification link; the certificate scan is the record."
+  "en": "All 64 certificates are published here with their scans. 54 of them also have a public verification page on the issuer’s platform, HP LIFE and Edraak. The NTI certificate and the nine Rowad 2030 certificates have no public verification link, so the scan is the record.",
+  "ar": "كل الشهادات الـ64 منشورة هنا مع صورها. 54 منها لها صفحة تحقق عامة على منصة الجهة المانحة، HP LIFE وإدراك. شهادة المعهد القومي للاتصالات وشهادات رواد 2030 التسع ليس لها رابط تحقق عام، فصورة الشهادة هي المرجع."
  },
  "kinds": [
   {
