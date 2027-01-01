@@ -273,8 +273,42 @@
       .catch(function () { /* stays hidden */ });
   }
 
+  /* --------------------------------------------------------------- phone nav */
+  function mountNav() {
+    var bar = document.querySelector('header .bar');
+    if (!bar || bar.classList.contains('has-navbtn')) return;
+    var nav = bar.querySelector('nav');
+    if (!nav) return;
+    if (!nav.id) nav.id = 'mainnav';
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'navbtn';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', nav.id);
+    btn.appendChild(el('span', 'navbtn-ico', '\u2630'));
+    btn.appendChild(el('span', 'navbtn-txt', IS_AR ? '\u0627\u0644\u0642\u0627\u0626\u0645\u0629' : 'Menu'));
+    btn.firstChild.setAttribute('aria-hidden', 'true');
+    bar.insertBefore(btn, nav);
+    bar.classList.add('has-navbtn');
+    var setOpen = function (open) {
+      bar.setAttribute('data-nav-open', open ? '1' : '0');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    setOpen(false);
+    btn.addEventListener('click', function () {
+      setOpen(bar.getAttribute('data-nav-open') !== '1');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
+    });
+  }
+
   function boot() {
     var i;
+    mountNav();
     var consults = document.querySelectorAll('[data-ebaa-consult]');
     for (i = 0; i < consults.length; i++) mountConsult(consults[i]);
     var views = document.querySelectorAll('[data-ebaa-views]');
