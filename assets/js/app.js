@@ -529,7 +529,7 @@ function servicesEnhance(){
  heads.forEach((hd,i)=>{const g=hd.closest('[data-cat-group]');
   hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded',i===0?'true':'false');
   if(i!==0)g.setAttribute('data-fold','1');
-  const flip=()=>{if(!narrow())return;const open=g.getAttribute('data-fold')!=='1';g.setAttribute('data-fold',open?'0':'1');hd.setAttribute('aria-expanded',open?'true':'false')};
+  const flip=()=>{if(!narrow())return;const next=g.getAttribute('data-fold')==='1';g.setAttribute('data-fold',next?'0':'1');hd.setAttribute('aria-expanded',next?'true':'false')};
   hd.addEventListener('click',flip);
   hd.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
  });
