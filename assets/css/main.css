@@ -603,3 +603,9 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
 .tst .who strong{display:block;font-size:.95rem;font-weight:650}
 .tst .who .small{display:block}
 .tst .av{width:38px;height:38px;border-radius:50%;background:var(--gold);color:#111;display:grid;place-items:center;font-weight:700;flex:0 0 auto;font-size:.95rem}
+
+/* Phone widths: the sticky header must be opaque. The translucent, blurred header is a
+   desktop effect; at 390px the page reads straight through it while scrolling. */
+@media(max-width:760px){
+  header{background:var(--bg)}
+}
