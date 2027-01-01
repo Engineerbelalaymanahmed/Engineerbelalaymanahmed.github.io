@@ -109,7 +109,7 @@ const closeDlg=d=>{if(canModal){d.close();return}
 const STATROWS=[['channels','statChannels'],['hours','statHours'],['certificates','statCerts'],['pages','statPages']];
 function dashboard(projects,st){
  if(!projects||!projects.length)return null;
- const groups=WORKGROUPS.map(g=>({...g,items:projects.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
+ const groups=WORKGROUPS.map(g=>({...g,items:projects.filter(p=>p.type===g.type)})).filter(g=>g.items.length&&g.type!=='channel');
  const dlg=h('dialog',{class:'drawer',id:'pdlg','aria-labelledby':'drawer-title'});
  const open=p=>{dlg.replaceChildren(h('div',{class:'drawer-in'},
    h('button',{class:'btn sm drawer-x',type:'button',onclick:()=>closeDlg(dlg)},ui('close')),h('h2',{id:'drawer-title'},t(p.title)),detail(p)));openDlg(dlg)};
