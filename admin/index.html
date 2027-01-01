@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; connect-src 'self' https://qhtsitayqvambmjckxnj.supabase.co; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>لوحة الإدارة | EBAA</title>
+<link rel="icon" href="/assets/icons/favicon.png" type="image/png" sizes="48x48">
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="adm">
+<main class="wrap adm-wrap">
+
+  <header class="adm-head">
+    <p class="gold small">EBAA</p>
+    <h1>لوحة إدارة الموقع</h1>
+    <p class="small mut">قراءات المقالات، آراء العملاء، طلبات الاستشارة، وإشعارات الأوردرات. الصفحة دي لصاحب الموقع بس.</p>
+  </header>
+
+  <section id="login" class="card adm-login" hidden>
+    <h2 class="h3">تسجيل الدخول</h2>
+    <form id="login-form" class="adm-form" novalidate>
+      <label for="l-email">الإيميل</label>
+      <input id="l-email" type="email" autocomplete="username" required>
+      <label for="l-pass">الباسورد</label>
+      <input id="l-pass" type="password" autocomplete="current-password" required>
+      <button class="btn p" type="submit">دخول</button>
+      <p id="login-msg" class="small" role="status"></p>
+    </form>
+  </section>
+
+  <section id="app" hidden>
+    <nav class="adm-tabs" role="tablist" aria-label="أقسام اللوحة">
+      <button class="tab" role="tab" data-tab="views" aria-selected="true">القراءات</button>
+      <button class="tab" role="tab" data-tab="testimonials" aria-selected="false">آراء العملاء</button>
+      <button class="tab" role="tab" data-tab="leads" aria-selected="false">الاستشارات</button>
+      <button class="tab" role="tab" data-tab="notify" aria-selected="false">الإشعارات</button>
+      <button class="tab adm-out" id="signout" type="button">خروج</button>
+    </nav>
+
+    <div id="panel-views" class="adm-panel" role="tabpanel">
+      <h2 class="h3">أكتر المقالات قراءة</h2>
+      <p class="small mut">عدّاد مجهول: قراءة واحدة لكل مقال في كل جلسة، من غير أي بيانات عن القارئ.</p>
+      <div id="views-body" class="adm-body">…</div>
+    </div>
+
+    <div id="panel-testimonials" class="adm-panel" role="tabpanel" hidden>
+      <h2 class="h3">إضافة رأي عميل</h2>
+      <p class="small mut">القسم في الموقع بيظهر بس لما يكون فيه رأي منشور. لو مسحت الكل، القسم بيختفي تاني.</p>
+      <form id="tst-form" class="adm-form" novalidate>
+        <label for="t-name">اسم العميل</label>
+        <input id="t-name" type="text" maxlength="80" required>
+        <label for="t-role">صفته أو اسم شركته (اختياري)</label>
+        <input id="t-role" type="text" maxlength="80">
+        <label for="t-ar">الرأي بالعربي</label>
+        <textarea id="t-ar" rows="3" maxlength="600"></textarea>
+        <label for="t-en">الرأي بالإنجليزي (اختياري)</label>
+        <textarea id="t-en" rows="3" maxlength="600"></textarea>
+        <label for="t-rate">التقييم</label>
+        <select id="t-rate">
+          <option value="">من غير نجوم</option>
+          <option value="5">5 نجوم</option>
+          <option value="4">4 نجوم</option>
+          <option value="3">3 نجوم</option>
+        </select>
+        <label class="adm-check"><input id="t-pub" type="checkbox" checked> منشور على الموقع</label>
+        <button class="btn p" type="submit">أضف الرأي</button>
+        <p id="tst-msg" class="small" role="status"></p>
+      </form>
+      <h3 class="mt">الآراء الموجودة</h3>
+      <div id="tst-body" class="adm-body">…</div>
+    </div>
+
+    <div id="panel-leads" class="adm-panel" role="tabpanel" hidden>
+      <h2 class="h3">طلبات الاستشارة</h2>
+      <p class="small mut">كل طلب فيه الاسم ورقم الواتساب وسطر عن الشغل. اضغط على الرقم عشان تكلمه على واتساب.</p>
+      <div id="leads-body" class="adm-body">…</div>
+    </div>
+
+    <div id="panel-notify" class="adm-panel" role="tabpanel" hidden>
+      <h2 class="h3">إشعار فوري على تليجرام</h2>
+      <p class="small mut">أول ما أوردر جديد يدخل البوابة، هيوصلك على تليجرام على طول. مجاني بالكامل.</p>
+      <ol class="adm-steps">
+        <li>افتح تليجرام وابعت رسالة لـ <b>@BotFather</b> فيها <code>/newbot</code>، واختار اسم للبوت.</li>
+        <li>هيبعتلك توكن شكله <code>123456789:AAE...</code> — الصقه تحت واضغط "حفظ التوكن".</li>
+        <li>افتح البوت اللي عملته وابعتله أي رسالة (زي <code>hi</code>).</li>
+        <li>ارجع هنا واضغط "ربط الإشعارات".</li>
+        <li>اضغط "تجربة" — لو وصلتك رسالة على تليجرام، خلاص، الإشعارات شغالة.</li>
+      </ol>
+      <p id="nt-status" class="adm-state">…</p>
+      <form id="nt-form" class="adm-form" novalidate>
+        <label for="nt-token">توكن البوت</label>
+        <input id="nt-token" type="password" autocomplete="off" placeholder="123456789:AAE...">
+        <div class="adm-row">
+          <button class="btn p" type="submit">حفظ التوكن</button>
+          <button class="btn" id="nt-link" type="button">ربط الإشعارات</button>
+          <button class="btn" id="nt-test" type="button">تجربة</button>
+        </div>
+        <p id="nt-msg" class="small" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <p id="status" class="small mut adm-status" role="status"></p>
+</main>
+<script src="/portal/assets/vendor/supabase.js"></script>
+<script src="/admin/admin.js" defer></script>
+</body>
+</html>
