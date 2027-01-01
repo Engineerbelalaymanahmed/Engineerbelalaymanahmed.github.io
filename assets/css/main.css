@@ -579,7 +579,7 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
 /* ==========================================================================
    Site features — consultation booking, testimonials
    ========================================================================== */
-.consult-sec .two{align-items:center}
+.consult-sec .two{align-items:start}
 .cons{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,3vw,32px);position:relative}
 .cons-form{display:grid;gap:14px}
 .cons .fld{display:grid;gap:6px}
