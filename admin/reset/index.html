@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: https:; connect-src 'self' https://qhtsitayqvambmjckxnj.supabase.co; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>تعيين باسورد جديد | EBAA</title>
+<link rel="icon" href="/assets/icons/favicon.png" type="image/png" sizes="48x48">
+<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body class="adm">
+<main class="wrap adm-wrap">
+  <header class="adm-head">
+    <p class="gold small">EBAA</p>
+    <h1>تعيين باسورد جديد</h1>
+    <p class="small mut">الصفحة دي بتفتح من لينك الإيميل بس. لو وصلت هنا لوحدك، ارجع للبوابة واطلب لينك جديد.</p>
+  </header>
+
+  <section class="card adm-login">
+    <p id="state" class="adm-state">بنتحقق من اللينك…</p>
+
+    <form id="reset-form" class="adm-form" hidden novalidate>
+      <label for="p1">الباسورد الجديد</label>
+      <input id="p1" type="password" autocomplete="new-password" minlength="8" required>
+      <label for="p2">تأكيد الباسورد</label>
+      <input id="p2" type="password" autocomplete="new-password" minlength="8" required>
+      <p class="small mut">8 حروف على الأقل.</p>
+      <button class="btn p" type="submit">احفظ الباسورد</button>
+      <p id="msg" class="small" role="status"></p>
+    </form>
+
+    <p id="after" class="small" hidden></p>
+  </section>
+</main>
+<script src="/portal/assets/vendor/supabase.js"></script>
+<script src="/admin/reset/reset.js" defer></script>
+</body>
+</html>
