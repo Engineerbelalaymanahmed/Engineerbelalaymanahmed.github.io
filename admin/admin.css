@@ -41,3 +41,6 @@
 .adm-status.err{color:#E0766B}
 .adm-status.ok{color:#7BC47F}
 @media(max-width:560px){.adm-table{font-size:.88rem}.adm-table th,.adm-table td{padding:8px 6px}}
+
+/* `hidden` must win over the layout display rules above. */
+.adm-form[hidden],.adm-state[hidden],.adm-wrap [hidden]{display:none!important}
