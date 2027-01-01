@@ -1,7 +1,7 @@
 {
   "en": {
     "title": "Privacy Policy",
-    "updated": "Last updated: December 2026",
+    "updated": "Last updated: January 2027",
     "intro": "This policy covers this website and the private video upload tool operated by Engineer Belal Ayman Ahmed (EBAA). It describes, plainly, what is and is not done with information.",
     "sections": [
       {
@@ -13,8 +13,8 @@
         "d": "The tool is used by the owner alone, to upload his own videos to his own YouTube channel through the YouTube Data API. It is not offered to the public and no other person can use it. It does not upload or manage content for anyone else."
       },
       {
-        "t": "No data about visitors",
-        "d": "This website does not collect, store or share personal data about visitors. There is no account, no sign-up form, no comment system and no contact form that stores anything. Emails and WhatsApp messages sent to the owner are received by him directly and are used only to reply."
+        "t": "What is collected",
+        "d": "In three cases only: (1) if you book a consultation, your name, WhatsApp number, one line about your business and the time that suits you are stored, and used only to confirm the time and reply to you. (2) if you comment on an article, your name, your email if you choose to give it, and the comment text are stored, and the comment is published on that article. (3) an anonymous read counter per article: a number only, with nothing about the reader. There are no accounts, no behavioural tracking, and no data is sold or shared with anyone. You can ask for your data to be deleted at any time at engineerbelalaymanahmed@gmail.com."
       },
       {
         "t": "What the upload tool stores",
@@ -26,7 +26,7 @@
       },
       {
         "t": "Cookies and analytics",
-        "d": "This site itself sets no tracking cookies, runs no analytics, no advertising and no profiling. The contact page embeds a Google map; that map loads content from Google, and Google's own privacy policy applies to it."
+        "d": "This site sets no tracking cookies and runs no Google Analytics, no advertising and no profiling. The article read counter adds one number per article per day without storing anything about the reader, so no consent banner is needed. The contact page embeds a Google map; that map loads content from Google, and Google's own privacy policy applies to it."
       },
       {
         "t": "Changes to this policy",
@@ -36,7 +36,7 @@
   },
   "ar": {
     "title": "سياسة الخصوصية",
-    "updated": "آخر تحديث: ديسمبر 2026",
+    "updated": "آخر تحديث: يناير 2027",
     "intro": "الصفحة دي بتوضح بشكل مباشر إيه اللي بيحصل وإيه اللي مبيحصلش بخصوص المعلومات، على الموقع ده وعلى أداة رفع الفيديو الخاصة بالمهندس بلال أيمن أحمد (EBAA).",
     "sections": [
       {
@@ -48,8 +48,8 @@
         "d": "الأداة بيستخدمها صاحب الحساب بنفسه فقط، عشان يرفع فيديوهاته هو على قناته هو على يوتيوب من خلال YouTube Data API. الأداة مش متاحة للعامة ومحدش تاني بيقدر يستخدمها، ومش بترفع أو تدير محتوى لأي حد تاني."
       },
       {
-        "t": "مفيش بيانات عن الزوار",
-        "d": "الموقع مبيجمعش ومبيخزّنش ومبيشاركش أي بيانات شخصية عن الزوار. مفيش حسابات، ولا فورم تسجيل، ولا تعليقات، ولا فورم تواصل بيخزّن أي حاجة. الإيميلات ورسايل الواتساب اللي بتوصل لصاحب الموقع بتوصله مباشرة وبتُستخدم للرد بس."
+        "t": "البيانات اللي بتتجمع",
+        "d": "في ثلاث حالات بس: (1) لو حجزت استشارة، بيتخزن الاسم ورقم الواتساب وسطر عن شغلك والوقت اللي يناسبك، وده بيُستخدم لتأكيد الميعاد والرد عليك بس. (2) لو كتبت تعليق على مقال، بيتخزن الاسم والإيميل لو كتبته ونص التعليق، والتعليق بيتنشر على المقال. (3) عدّاد قراءات مجهول لكل مقال: رقم بس، من غير أي بيانات عن القارئ. مفيش حسابات، ومفيش تتبّع للسلوك، ومفيش بيع أو مشاركة لأي بيانات مع أي حد. تقدر تطلب مسح بياناتك في أي وقت على engineerbelalaymanahmed@gmail.com."
       },
       {
         "t": "الأداة بتخزّن إيه",
@@ -61,7 +61,7 @@
       },
       {
         "t": "الكوكيز والتحليلات",
-        "d": "الموقع نفسه مش بيحط كوكيز تتبّع، ومفيش تحليلات ولا إعلانات ولا تتبّع للسلوك. صفحة التواصل فيها خريطة من جوجل، والخريطة دي بتحمّل محتوى من جوجل وسياسة خصوصية جوجل هي اللي بتنطبق عليها."
+        "d": "الموقع مش بيحط كوكيز تتبّع، ومفيش تحليلات من جوجل ولا إعلانات ولا تتبّع للسلوك. عدّاد قراءات المقالات بيحسب رقم لكل مقال في اليوم من غير ما يخزّن أي حاجة عن القارئ، عشان كده مش محتاج بانر موافقة. صفحة التواصل فيها خريطة من جوجل، والخريطة دي بتحمّل محتوى من جوجل وسياسة خصوصية جوجل هي اللي بتنطبق عليها."
       },
       {
         "t": "تغييرات على السياسة",
