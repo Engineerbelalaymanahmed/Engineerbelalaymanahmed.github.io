@@ -16,6 +16,7 @@
   --fs-14:0.875rem;--fs-16:1rem;--fs-18:1.125rem;--fs-24:1.5rem;--fs-32:2rem;--fs-48:3rem;--fs-64:4rem;
   /* layout */
   --container:1200px;
+  --hdr-h:86px;
   --gutter:24px;
   --sec-y:clamp(56px,7vw,104px);
   /* motion */
@@ -37,7 +38,7 @@ header{position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top);bac
 nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav a{padding:8px 10px;border-radius:99px;text-decoration:none;color:var(--mut);white-space:nowrap;font-size:.95rem}
 nav a:hover,nav a[aria-current]{color:var(--fg)}nav a[aria-current]{box-shadow:inset 0 -2px var(--gold);border-radius:0}
-@media(max-width:760px){nav{order:3;width:100%;flex-wrap:wrap;overflow-x:visible}}
+@media(max-width:760px){:root{--hdr-h:100px}nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto}header .bar{min-height:52px}}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border-radius:var(--r);border:1px solid var(--gold);background:none;color:inherit;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;transition:background var(--t-fast) var(--ease),color var(--t-fast) var(--ease),border-color var(--t-fast) var(--ease)}
 .btn.p{background:var(--gold);color:#111}.btn:hover{background:var(--gold2);border-color:var(--gold2);color:#111}.btn.sm{min-height:36px;padding:0 14px;font-size:.85rem}
 .hero{padding:clamp(48px,7vw,104px) 0}
@@ -550,7 +551,7 @@ body.dlg-open{overflow:hidden}
 #mx.mx-read{opacity:.2}
 #mx[hidden]{display:none}
 @media (max-width:699px){#mx{opacity:.68}#mx.mx-read{opacity:.26}}
-header,main,footer{z-index:1}
+main,footer{z-index:1}
 @media (prefers-reduced-motion: reduce){#mx{display:none}}
 
 
@@ -573,7 +574,7 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
   #catalog .cat-h::after{content:'\2212';position:absolute;inset-inline-end:.2rem;top:0;color:var(--gold);font-size:1.35rem;line-height:1.4}
   #catalog [data-cat-group][data-fold="1"] .cat-h::after{content:'+'}
   #catalog [data-cat-group][data-fold="1"] .cat-grid{display:none}
-  #catalog .cat-bar{position:sticky;top:64px;z-index:6;background:var(--bg);padding-block:.5rem}
+  #catalog .cat-bar{position:sticky;top:var(--hdr-h,86px);z-index:6;background:var(--bg);padding-block:.5rem}
 }
 
 /* ==========================================================================
@@ -609,3 +610,7 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
 @media(max-width:760px){
   header{background:var(--bg)}
 }
+
+/* Comments follow the page: the widget is RTL by default, English pages are not. */
+html[lang=en] .ebc{direction:ltr;text-align:left;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+html[lang=en] .ebc .ebc-head{flex-direction:row}
