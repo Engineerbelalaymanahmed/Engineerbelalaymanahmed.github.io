@@ -62,5 +62,6 @@ const entry = u => `<url><loc>${u.en}</loc>${link('en', u.en)}${link('ar', u.ar)
 // /press/ is one bilingual page with no counterpart, so it goes in without alternates.
 const pressEntry = `<url><loc>${SITE}press/</loc><xhtml:link rel="alternate" hreflang="en" href="${SITE}press/"/><xhtml:link rel="alternate" hreflang="ar" href="${SITE}ar/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}press/"/></url>\n<url><loc>${SITE}ar/press/</loc><xhtml:link rel="alternate" hreflang="en" href="${SITE}press/"/><xhtml:link rel="alternate" hreflang="ar" href="${SITE}ar/press/"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}press/"/></url>`;
 writeFileSync('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.map(entry).join('\n')}\n${pressEntry}\n</urlset>\n`);
-writeFileSync('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
+// /admin/ is the owner console: never indexed, never linked from the site.
+writeFileSync('robots.txt', `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${SITE}sitemap.xml\n`);
 console.log(`shells: ${PAGES.length * LANGS.length} pages (${PAGES.length} en + ${PAGES.length} ar), sitemap ${urls.length * 2} URLs with hreflang pairs`);

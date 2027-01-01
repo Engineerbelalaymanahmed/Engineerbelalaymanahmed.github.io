@@ -125,10 +125,13 @@ const catSection = () => {
 <p class="small mt">${esc(cl(M.priceNote))}</p></div></section>`;
 };
 
+// A card image may live in the repo (relative, prefixed with {R}) or in Supabase Storage
+// (absolute). Binaries that carry real weight stay out of the repo; see docs/SITE-DATA.md.
+const media = s => /^https?:/i.test(String(s)) ? String(s) : `{R}${s}`;
 const pkCard = p => {
   const f = p.features[lang] || p.features.en || [],
         wa = 'https://wa.me/201026531399?text=' + encodeURIComponent((lang === 'ar' ? 'مرحبًا، أريد الاستفسار عن باقة ' : 'Hello, I am interested in the ') + t(p.name) + '.');
-  return `<article class="card pk">${p.image ? `<a href="{R}${esc(p.image)}" target="_blank" rel="noopener noreferrer" class="pk-img"><img src="{R}${esc(p.image)}" alt="${esc(t(p.name))}" loading="lazy" decoding="async"></a>` : ''}<h3>${esc(t(p.name))}</h3><p class="price">${num(p.price)} ${esc(ui('egp'))}</p><p class="bill mut small">${esc(ui(p.billing))}</p><ul class="feat">${f.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${p.adBudget ? `<p class="small mut">${esc(ui('adBudget'))}: ${num(p.adBudget)} ${esc(ui('egp'))}${p.adBudgetPeriod === 'monthly' ? ' ' + esc(ui('monthly')) : ''}</p>` : ''}${p.outcome ? `<p class="small mut">${esc(ui('outcomeLbl'))}: ${esc(t(p.outcome))}</p>` : ''}${p.audience ? `<p class="small mut">${esc(ui('audienceLbl'))}: ${esc(t(p.audience))}</p>` : ''}<a class="btn sm" href="${wa}" target="_blank" rel="noopener noreferrer">${esc(ui('orderWhats'))}</a></article>`;
+  return `<article class="card pk">${p.image ? `<a href="${esc(media(p.image))}" target="_blank" rel="noopener noreferrer" class="pk-img"><img src="${esc(media(p.image))}" alt="${esc(t(p.name))}" width="820" height="820" loading="lazy" decoding="async"></a>` : ''}<h3>${esc(t(p.name))}</h3><p class="price">${num(p.price)} ${esc(ui('egp'))}</p><p class="bill mut small">${esc(ui(p.billing))}</p><ul class="feat">${f.map(x => `<li>${esc(x)}</li>`).join('')}</ul>${p.adBudget ? `<p class="small mut">${esc(ui('adBudget'))}: ${num(p.adBudget)} ${esc(ui('egp'))}${p.adBudgetPeriod === 'monthly' ? ' ' + esc(ui('monthly')) : ''}</p>` : ''}${p.outcome ? `<p class="small mut">${esc(ui('outcomeLbl'))}: ${esc(t(p.outcome))}</p>` : ''}${p.audience ? `<p class="small mut">${esc(ui('audienceLbl'))}: ${esc(t(p.audience))}</p>` : ''}<a class="btn sm" href="${wa}" target="_blank" rel="noopener noreferrer">${esc(ui('orderWhats'))}</a></article>`;
 };
 const pkGroup = (g, tk, ik, nk) => `<div class="pkgroup"><h3 class="mt">${esc(ui(tk))}</h3><p class="mut">${esc(ui(ik))}</p><p class="small mut">${esc(ui(nk))}</p><div class="grid">${PK.filter(p => p.group === g).map(pkCard).join('')}</div></div>`;
 const tmBlk = g => TM[g] ? `<div class="card"><h3>${esc(ui(g === 'foundation' ? 'pkFndTitle' : 'pkOpsTitle'))}</h3><ul class="feat">${(TM[g][lang] || TM[g].en || []).map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
@@ -191,6 +194,49 @@ const dashHtml = () => {
   return sec(ui('dashTitle'), `<p class="lead">${esc(ui('dashLead'))}</p>${stats}${cards}<p class="small mut mt">${esc(ui('dashNote'))}</p><p class="mt"><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></p>`, 'work-explorer');
 };
 
+// ---- Consultation booking, testimonials and article reads -----------------
+// The three client-side pieces live in assets/js/ebaa-db.js. The booking form
+// posts to request_consultation, the only thing an anonymous visitor may do
+// with that table; the testimonial section stays hidden, and removes itself,
+// until the owner publishes one.
+const CONS = {
+  ar: {
+    eyebrow: 'استشارة 20 دقيقة',
+    title: 'احجز 20 دقيقة نتكلم في شغلك',
+    lead: 'مكالمة واحدة قصيرة، نحدد فيها إيه اللي واقف في طريق شغلك وإيه أول خطوة تتعمل. مجانًا، ومن غير أي التزام.',
+    points: ['نشوف حضورك الحالي على السوشيال ميديا ونقط الضعف فيه',
+      'نحدد أهم مشكلة بتضيع عليك عملاء',
+      'تخرج بخطوة واحدة واضحة تبدأ بيها بكرة'],
+    note: 'المواعيد بتتأكد على واتساب، والرد بيجي مني أنا مش من نظام آلي.',
+    noJs: 'الفورم محتاج JavaScript. تقدر تحجز على واتساب على طول.',
+    noJsBtn: 'احجز على واتساب'
+  },
+  en: {
+    eyebrow: '20-minute consultation',
+    title: 'Book 20 minutes to talk about your business',
+    lead: 'One short call to find what is holding your business back and what to do first. Free, and with no obligation.',
+    points: ['A look at your current social presence and where it leaks',
+      'The one problem costing you customers',
+      'One clear step you can start with tomorrow'],
+    note: 'Times are confirmed on WhatsApp, and the reply comes from me, not from a system.',
+    noJs: 'The form needs JavaScript. You can book on WhatsApp instead.',
+    noJsBtn: 'Book on WhatsApp'
+  }
+};
+const TST = {
+  ar: {title: 'آراء العملاء', lead: 'كلام من ناس اشتغلت معاهم، منشور زي ما قالوه.'},
+  en: {title: 'What clients say', lead: 'Words from people I have worked with, published as they said them.'}
+};
+const consSection = page => {
+  const c = CONS[lang] || CONS.en;
+  const w = wa(lang === 'ar' ? 'مرحبًا، عايز أحجز استشارة 20 دقيقة' : 'Hello, I would like to book the 20-minute consultation');
+  return `<section class="sec consult-sec" id="consultation"><div class="wrap"><div class="two"><div><p class="gold small">${esc(c.eyebrow)}</p><h2>${esc(c.title)}</h2><p class="lead">${esc(c.lead)}</p><ul class="feat">${c.points.map(p => `<li>${esc(p)}</li>`).join('')}</ul><p class="small mut">${esc(c.note)}</p></div><div class="cons" data-ebaa-consult data-page="${esc(page)}" data-lang="${lang}"><noscript><p class="small mut">${esc(c.noJs)}</p><p><a class="btn p" href="${esc(w)}" target="_blank" rel="noopener noreferrer">${esc(c.noJsBtn)}</a></p></noscript></div></div></div></section>`;
+};
+const tstSection = () => {
+  const c = TST[lang] || TST.en;
+  return `<section class="sec" data-ebaa-testimonials hidden><div class="wrap"><h2>${esc(c.title)}</h2><p class="lead">${esc(c.lead)}</p><div class="tst-grid" data-ebaa-testimonials-grid></div></div></section>`;
+};
+
 const pages = {
   home: () => [
     `<section class="hero"><div class="wrap"><div><p class="gold">${esc(t(P.bio.short))}</p><h1>${esc(t(P.tagline)[0])}<br>${esc(t(P.tagline)[1])}</h1><p class="lead">${esc(t(P.bio.medium))}</p><div class="cta"><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>${socialsHtml()}</div><div class="portrait"><img src="{R}assets/profile/profile-800.webp" alt="${esc(t(P.professionalName))}" width="800" height="800" loading="eager" fetchpriority="high" srcset="{R}assets/profile/profile-400.webp 400w, {R}assets/profile/profile-640.webp 640w, {R}assets/profile/profile-800.webp 800w" sizes="(max-width: 760px) 270px, (max-width: 820px) 300px, (max-width: 1200px) 40vw, 470px">${chips(['p1', 'p2', 'p3'].map(ui))}</div></div></section>`,
@@ -200,6 +246,7 @@ const pages = {
     sec(ui('who'), `<div class="two"><p class="big">${esc(t(P.bio.long))}</p>${logoHtml()}</div>`),
     sec(ui('do'), svGrid()),
     sec(ui('learn'), skGrid()),
+    tstSection(),
     sec(ui('going'), `<div><p class="big">${esc(t(P.journeyStatement))}</p><div class="cta mt"><a class="btn p" href="{R}information/">${esc(ui('information'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a><a class="btn" href="{R}social/">${esc(ui('social'))}</a></div></div>`)
   ],
   services: () => [
@@ -209,6 +256,8 @@ const pages = {
     catSection(),
     sec(ui('packages'), `<div>${pkGroup('foundation', 'pkFndTitle', 'pkFndIntro', 'pkFndNote')}${pkGroup('operations', 'pkOpsTitle', 'pkOpsIntro', 'pkOpsNote')}<p class="small mut mt">${esc(ui('estNote'))}</p></div>`),
     sec(ui('termsTitle'), `<div class="two">${tmBlk('foundation')}${tmBlk('operations')}</div>`),
+    consSection('services'),
+    tstSection(),
     sec(ui('articles'), `<p class="lead">${esc(ui('articlesIntro'))}</p><div class="cta"><a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a></div>`)
   ],
   'marketing-alexandria': () => {
@@ -288,7 +337,7 @@ const pages = {
     const byline = `<div class="byline"><img class="avatar" src="{R}assets/profile/profile-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="96" height="96" loading="eager" decoding="async"><div class="byline-txt"><a class="byline-name" href="{R}information/">${esc(tl(P.professionalName, x.lang))}</a><p class="small mut">${esc(x.byline || tl(P.bio.short, x.lang))}</p><p class="art-meta"><time datetime="${esc(a.date)}">${esc(fmtDate(a.date, x.lang))}</time><span class="dot">·</span><span>${x.minutes} ${esc(uiL('minRead', x.lang))}</span>${a.draft ? `<span class="badge">${esc(uiL('draftNote', x.lang))}</span>` : ''}</p></div></div>`;
     const cover = a.cover ? `<figure class="art-cover"><img src="{R}${esc(a.cover)}" alt="${esc(x.title)}" width="1600" height="900" loading="eager" decoding="async"></figure>` : '';
     const author = `<aside class="card author"><img class="avatar lg" src="{R}assets/profile/profile-800.webp" alt="${esc(tl(P.professionalName, x.lang))}" width="800" height="800" loading="lazy" decoding="async"><div><p class="gold small">${esc(ui('writtenBy'))}</p><h3>${esc(tl(P.professionalName, x.lang))}</h3><p class="mut small">${esc(tl(P.bio.official, x.lang))}</p><div class="cta"><a class="btn" href="{R}information/">${esc(ui('about'))}</a><a class="btn p" href="{R}contact/">${esc(ui('contactCta'))}</a></div>${socialsHtml()}</div></aside>`;
-    return [head(x.title, x.lang), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="cta mt"><a class="btn p" href="{R}services/">${esc(ui('services'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a></div><div class="art-lang">${other ? `<a class="btn sm" href="{R}${DIRS[other]}articles/${a.slug}/" hreflang="${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div><div id="ebaa-comments" data-slug="${esc(a.slug)}" data-title="${esc(x.title)}"></div><script src="/portal/assets/js/comments.js" defer></script></div>`),
+    return [head(x.title, x.lang), sec(null, `<div class="art-head" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${cover}${byline}<p class="lead">${esc(x.summary)}</p>${shareRowHtml(a, x)}<div class="prose" lang="${x.lang}" dir="${x.lang === 'ar' ? 'rtl' : 'ltr'}">${body}</div>${a.platforms?.length ? `<p class="small mut mt">${esc(ui('alsoOn'))}: ${a.platforms.map(q => esc(q.label)).join(' · ')}</p>` : ''}${author}<div class="cta mt"><a class="btn p" href="{R}services/">${esc(ui('services'))}</a><a class="btn" href="{R}portfolio/">${esc(ui('portfolio'))}</a><a class="btn" href="{R}press/">${esc(ui('press'))}</a></div><div class="art-lang">${other ? `<a class="btn sm" href="{R}${DIRS[other]}articles/${a.slug}/" hreflang="${other}">${esc(ui(other === 'ar' ? 'readInAr' : 'readInEn'))}</a>` : ''}<a class="btn" href="{R}articles/">${esc(ui('allArticles'))}</a></div><div id="ebaa-comments" data-slug="${esc(a.slug)}" data-title="${esc(x.title)}"></div><div data-ebaa-views data-slug="${esc(a.slug)}" data-lang="${x.lang}" hidden></div><script src="/portal/assets/js/comments.js" defer></script></div>`),
       rel.length ? sec(ui('moreArticles'), `<div class="art-list">${rel.map(artCardHtml).join('')}</div>`) : null];
   },
   certifications: () => {
@@ -339,8 +388,9 @@ const pages = {
       sec(null, `<div class="two"><div class="card pro"><h2 class="h3">${esc(ui('professional'))}</h2><ul class="rows">${row('email', c.professional.email, 'mailto:' + c.professional.email)}${row('phone', c.professional.whatsapp, 'tel:' + c.professional.whatsapp.replace(/\s/g, ''))}${row('whatsapp', c.professional.whatsapp, c.professional.whatsappUrl)}${c.professional.telegram ? row('telegram', c.professional.telegram, 'https://t.me/' + c.professional.telegram.slice(1)) : ''}</ul></div>${c.payment ? `<div class="card pay"><h2 class="h3">${esc(ui('paymentMethods'))}</h2><ul class="rows">${c.payment.vodafoneCash ? pRow('vodafoneCash', c.payment.vodafoneCash) : ''}${c.payment.instapay ? pRow('instapay', c.payment.instapay) : ''}</ul></div>` : ''}</div>`),
       c.address ? sec(ui('addressTitle'), `<div class="card"><p><strong>${esc(tl(c.address.venue, lang))}</strong></p><p>${esc(tl(c.address.line1, lang))}<br>${esc(tl(c.address.line2, lang))}</p><p class="mut small">${esc(tl(c.address.note, lang))}</p><p class="mt"><a class="btn" href="${esc(c.mapsUrl)}" target="_blank" rel="noopener noreferrer">${esc(ui('openMap'))}</a></p><iframe src="https://maps.google.com/maps?q=The+Circle+Roushdy+15+Syria+Street+Alexandria&z=16&output=embed" width="100%" height="320" class="map-frame" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="${esc(ui('addressTitle'))}"></iframe></div>`) : '',
       sec(null, `<p class="mut small">${lang === 'ar'
-        ? 'مفيش فورم على الصفحة دي بقصد: الرسائل بتوصل على الإيميل أو واتساب أو تليجرام، والرد بيجي من شخص مش من نظام آلي.'
-        : 'There is no form on this page on purpose: messages arrive by email, WhatsApp or Telegram, and a person replies, not a system.'}</p>`),
+        ? 'مفيش فورم تواصل على الصفحة دي بقصد: الرسائل بتوصل على الإيميل أو واتساب أو تليجرام، والرد بيجي من شخص مش من نظام آلي.'
+        : 'There is no contact form on this page on purpose: messages arrive by email, WhatsApp or Telegram, and a person replies, not a system.'}</p>`),
+      consSection('contact'),
       sec(ui('social'), `<div>${socialsHtml()}<p class="mt"><a class="btn" href="{R}social/">${esc(ui('social'))}</a></p></div>`)
     ];
   }
