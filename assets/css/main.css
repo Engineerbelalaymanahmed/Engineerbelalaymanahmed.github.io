@@ -626,3 +626,16 @@ html[lang=en] .ebc .ebc-head{flex-direction:row}
   .bar.has-navbtn[data-nav-open="1"]>nav{display:flex;order:4;width:100%;flex-wrap:wrap;overflow:visible;gap:0 2px;border-top:1px solid var(--line);margin-top:6px;padding-block:4px}
   .bar.has-navbtn[data-nav-open="1"]>nav a{padding-block:10px}
 }
+
+/* ==========================================================================
+   Phone touch targets and small type
+   Nothing here moves anything: the padding that makes a link reachable is
+   cancelled by an equal negative margin, so the text sits exactly where it was.
+   ========================================================================== */
+@media(max-width:760px){
+  p a,li a,dd a{display:inline-block;padding-block:4px;margin-block:-4px}
+  .soc a{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .btn.sm{min-height:40px}
+  a[aria-label],button[aria-label]{min-width:24px;min-height:24px;display:inline-flex;align-items:center;justify-content:center}
+  .cert-portrait figcaption{font-size:.9rem}
+}
