@@ -182,7 +182,7 @@ html[data-page=press] .two>[lang=ar],html[data-page=press] .two>[lang=en]{min-wi
 .cert-hero-in{display:grid;gap:clamp(24px,4vw,48px);grid-template-columns:minmax(0,300px) minmax(0,1fr);align-items:center}
 .cert-hero h1{font-size:clamp(2.1rem,5vw,3.4rem);margin:6px 0 14px}
 .cert-portrait{margin:0}
-.cert-portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 16%;border-radius:var(--r);border:1px solid var(--gold);box-shadow:0 0 0 1px rgba(200,151,58,.22),0 22px 60px rgba(0,0,0,.55)}
+.cert-portrait img{width:100%;aspect-ratio:auto;object-fit:contain;object-position:50% 16%;border-radius:var(--r);border:1px solid var(--gold);box-shadow:0 0 0 1px rgba(200,151,58,.22),0 22px 60px rgba(0,0,0,.55)}
 .cert-portrait figcaption{font-size:.78rem;color:var(--mut);margin-top:10px;line-height:1.5}
 .cert-stats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));margin:22px 0 16px;list-style:none}
 .cert-stat{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;background:var(--bg2)}
