@@ -638,4 +638,7 @@ html[lang=en] .ebc .ebc-head{flex-direction:row}
   .btn.sm{min-height:40px}
   a[aria-label],button[aria-label]{min-width:24px;min-height:24px;display:inline-flex;align-items:center;justify-content:center}
   .cert-portrait figcaption{font-size:.9rem}
+  /* Pages that carry no menu button (the press kit is one) wrap the links
+     instead of running them off the edge, so no label is cut in half. */
+  .bar:not(.has-navbtn)>nav{flex-wrap:wrap;overflow:visible}
 }
