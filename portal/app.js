@@ -431,29 +431,37 @@ var SEED = {
 
 SEED.orders.forEach(function (o) { o.demo = true; });
 
+/* Demo accounts exist only in memory for this page load. A password hash is
+   never written to the browser: localStorage holds orders and the session id,
+   nothing that can be used to recover or verify a password offline. */
+var demoUsers = null, demoHashes = null;
+function demoUsersReady() {
+  if (!demoHashes) {
+    demoHashes = Promise.all(SEED.users.map(function (u) { return hashPass(u.pass); })).then(function (hs) {
+      demoUsers = SEED.users.map(function (u, i) {
+        return { id: u.id, email: u.email, pass_hash: hs[i], full_name: u.full_name, phone: u.phone,
+          business: u.business, role: u.role, created_at: u.created_at };
+      });
+      return demoUsers;
+    });
+  }
+  return demoHashes;
+}
+function usersList() { return demoUsers || []; }
+
 function seedIfEmpty() {
-  if (LS.get('seeded', false)) return Promise.resolve();
-  var owner = SEED.users[0];
-  return hashPass(owner.pass).then(function (h) {
-    LS.set('users', [{ id: owner.id, email: owner.email, pass_hash: h, full_name: owner.full_name,
-      phone: owner.phone, business: owner.business, role: owner.role, created_at: owner.created_at }]);
-    LS.set('orders', []);
-    LS.set('counter', 0);
-    LS.set('seeded', true);
-  });
+  LS.del('users');                     // remove any older demo record with a stored hash
+  if (LS.get('seeded', false)) return demoUsersReady();
+  LS.set('orders', []);
+  LS.set('counter', 0);
+  LS.set('seeded', true);
+  return demoUsersReady();
 }
 
 /* Sample data is never mixed into a clean first run: the owner loads it with one
    tap, every order it creates carries demo:true, and it can be cleared again. */
 function loadDemo() {
-  var client = SEED.users[1];
-  return hashPass(client.pass).then(function (h) {
-    var users = LS.get('users', []);
-    if (!users.some(function (u) { return u.id === client.id; })) {
-      users.push({ id: client.id, email: client.email, pass_hash: h, full_name: client.full_name,
-        phone: client.phone, business: client.business, role: client.role, created_at: client.created_at });
-      LS.set('users', users);
-    }
+  return demoUsersReady().then(function () {
     var orders = LS.get('orders', []);
     SEED.orders.forEach(function (o) {
       if (!orders.some(function (x) { return x.id === o.id; })) orders.push(o);
@@ -466,8 +474,7 @@ function loadDemo() {
 }
 function clearDemo() {
   var orders = LS.get('orders', []).filter(function (o) { return !o.demo; });
-  var users = LS.get('users', []).filter(function (u) { return u.id !== 'u-client'; });
-  LS.set('orders', orders); LS.set('users', users); LS.set('demo', false);
+  LS.set('orders', orders); LS.set('demo', false);
   return Promise.resolve(true);
 }
 
@@ -480,14 +487,14 @@ var demoStore = {
   currentUser: function () {
     var uidSession = LS.get('session', null);
     if (!uidSession) return null;
-    var users = LS.get('users', []);
+    var users = usersList();
     var u = users.filter(function (x) { return x.id === uidSession.id; })[0];
     if (!u) return null;
     return { id: u.id, email: u.email, full_name: u.full_name, phone: u.phone, business: u.business, role: u.role };
   },
 
   signUp: function (payload) {
-    var users = LS.get('users', []);
+    var users = usersList();
     if (users.some(function (u) { return u.email.toLowerCase() === payload.email.toLowerCase(); })) {
       return Promise.reject(new Error('email_taken'));
     }
@@ -495,13 +502,13 @@ var demoStore = {
       var u = { id: uid('u'), email: payload.email, pass_hash: h, full_name: payload.full_name,
         phone: payload.phone || '', business: payload.business || '', role: 'client',
         created_at: new Date().toISOString() };
-      users.push(u); LS.set('users', users); LS.set('session', { id: u.id });
+      users.push(u); LS.set('session', { id: u.id });
       return { id: u.id, email: u.email, full_name: u.full_name, phone: u.phone, business: u.business, role: u.role };
     });
   },
 
   signIn: function (email, password) {
-    var users = LS.get('users', []);
+    var users = usersList();
     var u = users.filter(function (x) { return x.email.toLowerCase() === String(email).toLowerCase(); })[0];
     if (!u) return Promise.reject(new Error('login_err'));
     return hashPass(password).then(function (h) {
@@ -514,11 +521,10 @@ var demoStore = {
   signOut: function () { LS.del('session'); return Promise.resolve(); },
 
   updateProfile: function (patch) {
-    var users = LS.get('users', []);
+    var users = usersList();
     var i = users.findIndex(function (u) { return u.id === state.user.id; });
     if (i < 0) return Promise.reject(new Error('no_user'));
     ['full_name', 'phone', 'business'].forEach(function (k) { if (patch[k] != null) users[i][k] = patch[k]; });
-    LS.set('users', users);
     return Promise.resolve(Object.assign({}, state.user, patch));
   },
 
@@ -530,7 +536,7 @@ var demoStore = {
 
   listAllOrders: function () {
     var orders = LS.get('orders', []);
-    var users = LS.get('users', []);
+    var users = usersList();
     var byId = {}; users.forEach(function (u) { byId[u.id] = u; });
     return Promise.resolve(orders.map(function (o) {
       var c = byId[o.user_id] || {};
@@ -545,7 +551,7 @@ var demoStore = {
     var isOwner = state.user && state.user.role === 'owner';
     if (!isOwner && o.user_id !== (state.user && state.user.id)) return Promise.resolve(null); // ownership check
     if (isOwner) {
-      var u = LS.get('users', []).filter(function (x) { return x.id === o.user_id; })[0] || {};
+      var u = usersList().filter(function (x) { return x.id === o.user_id; })[0] || {};
       o = Object.assign({}, o, { client: { full_name: u.full_name, email: u.email, phone: u.phone, business: u.business } });
     }
     return Promise.resolve(o);
@@ -1316,7 +1322,9 @@ function parseRoute() {
   if (p[0] === 'dashboard') return { name: 'dashboard' };
   if (p[0] === 'login') return { name: 'login' };
   if (p[0] === 'register') return { name: 'register' };
-  if (p[0] === 'catalog') return p[1] ? { name: 'item', id: p[1] } : { name: 'catalog' };
+  if (p[0] === 'catalog' || p[0] === 'services' || p[0] === 'packages' || p[0] === 'pricing') {
+    return p[1] ? { name: 'item', id: p[1] } : { name: 'catalog' };
+  }
   if (p[0] === 'order' && p[1] === 'new' && p[2]) return { name: 'orderNew', id: p[2] };
   if (p[0] === 'order' && p[1] === 'success' && p[2]) return { name: 'orderSuccess', id: p[2] };
   if (p[0] === 'orders') return p[1] ? { name: 'orderDetail', id: p[1] } : { name: 'orders' };
@@ -1588,7 +1596,11 @@ var cloudStore = {
       var s = r.data && r.data.session;
       if (!s) { cloudUser = null; return null; }
       return cloud.from('profiles').select('*').eq('id', s.user.id).maybeSingle().then(function (p) {
-        var pr = p.data || {};
+        if (!p.data) {                       // account removed on the server: drop the stale session
+          cloudUser = null;
+          return cloud.auth.signOut().then(function () { return null; });
+        }
+        var pr = p.data;
         cloudUser = { id: s.user.id, email: s.user.email, full_name: pr.full_name || '', phone: pr.phone || '',
           business: pr.business || '', role: pr.role || 'client' };
         return cloudUser;
@@ -1773,16 +1785,27 @@ function initBackend() {
 function boot() {
   initBackend().then(function () {
     if (activeStore === demoStore) return seedIfEmpty();
+    ['users', 'orders', 'counter', 'seeded', 'demo', 'delivery'].forEach(function (k) { LS.del(k); });
+    return null;
   }).then(function () {
     state.user = dataAccess.currentUser();
     if (!location.hash) location.hash = state.user ? '#/dashboard' : '#/catalog';
     render();
+    if (BACKEND && activeStore === demoStore) {   // never let local sample data pass for live data
+      var banner = document.createElement('div');
+      banner.setAttribute('data-demo-banner', '1');
+      banner.style.cssText = 'position:sticky;top:0;z-index:9999;background:#3a2d12;color:#f2e6c9;padding:8px 14px;font-size:13px;text-align:center';
+      banner.textContent = state.lang === 'ar'
+        ? 'وضع تجريبي: الخادم غير متاح الآن، والبيانات المعروضة محلية وليست بيانات حسابك.'
+        : 'Demo mode: the server is unreachable right now, so this is local sample data, not your account.';
+      document.body.insertBefore(banner, document.body.firstChild);
+    }
     window.addEventListener('hashchange', render);
   });
 }
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', function () { seedIfEmpty().then(boot); });
+  document.addEventListener('DOMContentLoaded', boot);
 } else {
-  seedIfEmpty().then(boot);
+  boot();
 }
 })();
