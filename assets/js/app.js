@@ -188,7 +188,7 @@ async function portfolio(){
  const all=(await get('projects'))||[],slug=new URLSearchParams(location.search).get('p');
  if(slug){const p=all.find(x=>x.slug===slug);if(p)D.title=`${t(p.title)} - ${t(P.professionalName)}`;return[head(p?t(p.title):ui('notFound')),sec(null,h('div',{},p?detail(p):empty(ui('notFound')),h('p',{class:'mt'},btn(path('portfolio'),ui('back')))))]}
  if(!all.length)return[head(ui('portfolio')),sec(null,empty(ui('soon')))];
- const groups=WORKGROUPS.map(g=>({...g,items:all.filter(p=>p.type===g.type)})).filter(g=>g.items.length&&g.type!=='channel');
+ const groups=WORKGROUPS.map(g=>({...g,items:all.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
  const nav=tabBar(groups,'pg',1);
  return[head(ui('portfolio')),
   sec(null,h('div',{class:'work-intro'},h('p',{class:'lead'},t({en:'Work I own and work I was commissioned for. Every item below is mine or was delivered by me; nothing here is a sample.',ar:'شغل أملكه وشغل اتعملت عليه. كل حاجة تحت دي شغلي أو سلّمتها بنفسي، ومفيش نماذج وهمية.'})),nav)),
@@ -522,6 +522,19 @@ function servicesEnhance(){
   cnt.textContent=n+' / '+cards.length;if(none)none.hidden=n>0};
  q.addEventListener('input',apply);pick.addEventListener('change',apply);mdl.addEventListener('change',apply);
  apply();
+ // Phone: seven sections of eight services is a very long page, so each section folds.
+ // The markup stays prerendered and readable; this only adds the fold on small screens.
+ const narrow=()=>matchMedia('(max-width:760px)').matches;
+ const heads=[...root.querySelectorAll('.cat-h')];
+ heads.forEach((hd,i)=>{const g=hd.closest('[data-cat-group]');
+  hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded',i===0?'true':'false');
+  if(i!==0)g.setAttribute('data-fold','1');
+  const flip=()=>{if(!narrow())return;const open=g.getAttribute('data-fold')!=='1';g.setAttribute('data-fold',open?'0':'1');hd.setAttribute('aria-expanded',open?'true':'false')};
+  hd.addEventListener('click',flip);
+  hd.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
+ });
+ const sync=()=>{root.classList.toggle('cat-narrow',narrow())};
+ sync();addEventListener('resize',sync);
 }
 const pages={home,information,portfolio,certifications,'marketing-alexandria':marketingAlexandria};
 async function render(){
