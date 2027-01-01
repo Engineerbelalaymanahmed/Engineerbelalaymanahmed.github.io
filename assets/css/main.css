@@ -564,3 +564,12 @@ html[data-page=portfolio] .grid:has(> :only-child){grid-template-columns:minmax(
 
 /* small screens: links stacked in a list need a 24px touch box */
 @media(max-width:760px){.rows a,.pro .rows a{display:inline-flex;align-items:center;min-height:24px;padding-block:2px}}
+
+/* services on a phone: fold each section, and keep the search/filter row in reach */
+@media(max-width:760px){
+  #catalog .cat-h{position:relative;padding-inline-end:2.4rem;cursor:pointer}
+  #catalog .cat-h::after{content:'+';position:absolute;inset-inline-end:.2rem;top:0;color:var(--gold);font-size:1.35rem;line-height:1.4}
+  #catalog [data-cat-group][data-fold="1"] .cat-h::after{content:'\2212'}
+  #catalog [data-cat-group][data-fold="1"] .cat-grid{display:none}
+  #catalog .cat-bar{position:sticky;top:64px;z-index:6;background:var(--bg);padding-block:.5rem}
+}
