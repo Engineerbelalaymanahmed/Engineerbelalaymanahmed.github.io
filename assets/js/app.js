@@ -188,7 +188,7 @@ async function portfolio(){
  const all=(await get('projects'))||[],slug=new URLSearchParams(location.search).get('p');
  if(slug){const p=all.find(x=>x.slug===slug);if(p)D.title=`${t(p.title)} - ${t(P.professionalName)}`;return[head(p?t(p.title):ui('notFound')),sec(null,h('div',{},p?detail(p):empty(ui('notFound')),h('p',{class:'mt'},btn(path('portfolio'),ui('back')))))]}
  if(!all.length)return[head(ui('portfolio')),sec(null,empty(ui('soon')))];
- const groups=WORKGROUPS.map(g=>({...g,items:all.filter(p=>p.type===g.type)})).filter(g=>g.items.length);
+ const groups=WORKGROUPS.map(g=>({...g,items:all.filter(p=>p.type===g.type)})).filter(g=>g.items.length&&g.type!=='channel');
  const nav=tabBar(groups,'pg',1);
  return[head(ui('portfolio')),
   sec(null,h('div',{class:'work-intro'},h('p',{class:'lead'},t({en:'Work I own and work I was commissioned for. Every item below is mine or was delivered by me; nothing here is a sample.',ar:'شغل أملكه وشغل اتعملت عليه. كل حاجة تحت دي شغلي أو سلّمتها بنفسي، ومفيش نماذج وهمية.'})),nav)),
