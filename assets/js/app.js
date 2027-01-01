@@ -526,13 +526,15 @@ function servicesEnhance(){
  // The markup stays prerendered and readable; this only adds the fold on small screens.
  const narrow=()=>matchMedia('(max-width:760px)').matches;
  const heads=[...root.querySelectorAll('.cat-h')];
- heads.forEach((hd,i)=>{const g=hd.closest('[data-cat-group]');
+ heads.forEach((hd,i)=>{const g=hd.closest('[data-cat-group]');if(!g)return;
   hd.setAttribute('role','button');hd.setAttribute('tabindex','0');hd.setAttribute('aria-expanded',i===0?'true':'false');
   if(i!==0)g.setAttribute('data-fold','1');
-  const flip=()=>{if(!narrow())return;const next=g.getAttribute('data-fold')==='1';g.setAttribute('data-fold',next?'0':'1');hd.setAttribute('aria-expanded',next?'true':'false')};
-  hd.addEventListener('click',flip);
-  hd.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}});
  });
+ // One delegated handler, so a tap or Enter/Space on a section heading flips that section.
+ const flipFrom=hd=>{if(!narrow()||!hd||!root.contains(hd))return;const g=hd.closest('[data-cat-group]');if(!g)return;
+  const openNow=g.getAttribute('data-fold')!=='1';g.setAttribute('data-fold',openNow?'1':'0');hd.setAttribute('aria-expanded',openNow?'false':'true')};
+ document.addEventListener('click',e=>{const hd=e.target.closest&&e.target.closest('.cat-h');if(hd)flipFrom(hd)},true);
+ document.addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const hd=e.target.closest&&e.target.closest('.cat-h');if(hd){e.preventDefault();flipFrom(hd)}},true);
  const sync=()=>{root.classList.toggle('cat-narrow',narrow())};
  sync();addEventListener('resize',sync);
 }
