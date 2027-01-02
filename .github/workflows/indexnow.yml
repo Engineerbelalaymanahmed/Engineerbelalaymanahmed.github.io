@@ -1,0 +1,48 @@
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Ping IndexNow for changed pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          KEY="0f68b08a3726415209400b2b1fdb6a3e"
+          BASE="https://engineerbelalaymanahmed.github.io"
+          if git rev-parse HEAD^ >/dev/null 2>&1; then
+            FILES=$(git diff --name-only HEAD^ HEAD)
+          else
+            FILES=$(git ls-files)
+          fi
+          LIST=""
+          for f in $FILES; do
+            case "$f" in
+              *.html)
+                d=$(dirname "$f")
+                if [ "$d" = "." ]; then p="/"; else p="/$d/"; fi
+                LIST="${LIST}${BASE}${p}"$'\n'
+                ;;
+            esac
+          done
+          LIST=$(printf "%s" "$LIST" | sort -u | sed '/^$/d')
+          if [ -z "$LIST" ]; then
+            echo "No changed HTML pages, nothing to submit."
+            exit 0
+          fi
+          echo "Submitting:"
+          echo "$LIST"
+          JSON=$(printf "%s" "$LIST" | python3 -c "import sys,json; urls=[l.strip() for l in sys.stdin if l.strip()]; print(json.dumps({'host':'engineerbelalaymanahmed.github.io','key':'$KEY','keyLocation':'$BASE/$KEY.txt','urlList':urls}))")
+          curl -sS -o /dev/null -w "IndexNow status: %{http_code}\n" -X POST "https://api.indexnow.org/indexnow" -H "Content-Type: application/json; charset=utf-8" -d "$JSON"
